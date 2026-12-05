@@ -7,10 +7,10 @@ module BCDice
       ID = "AnCallUnEncore"
 
       # ゲームシステム名
-      NAME = "An Call Un Encore TRPG"
+      NAME = "An Call Un Encore"
 
       # ゲームシステム名の読みがな
-      SORT_KEY = "あんこおるあんあんこおるTRPG"
+      SORT_KEY = "あんこおるあんあんこおる"
 
       HELP_MESSAGE = <<~TEXT
         ■ 判定 (ACE<=判定値)
