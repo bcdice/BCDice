@@ -721,3 +721,21 @@ rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
 ]
+
+[[ test ]]
+game_system = "OneWayHeroics"
+input = "DNGNP1"
+output = "ダンジョン表プラス(2) ＞ 犬小屋（基本１５５ページ）"
+rands = [
+{ sides = 6, value = 1},
+{ sides = 6, value = 1},
+]
+
+[[ test ]]
+game_system = "OneWayHeroics"
+input = "DNGNP4"
+output = "ダンジョン表プラス(14) ＞ 砂の遺跡にたどりつき、「牢獄遭遇表」（基本１５４ページ）へ移動。モンスターが出現した場合、数が２体増加する。またイベントの【経験値】が２増加する。イベントの判定に成功すると追加で【珍しい箱】が１つ出現し、戦闘か開錠を試みられる。"
+rands = [
+{ sides = 6, value = 6},
+{ sides = 6, value = 6},
+]

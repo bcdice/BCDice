@@ -119,3 +119,19 @@ rands = [
   { sides = 20, value = 12 },
   { sides = 20, value = 3 },
 ]
+
+[[ test ]]
+game_system = "Paradiso"
+input = "EXT"
+output = "探索表(1)：クソっ！このマスに付与されていた[手がかり]を失う。"
+rands = [
+  { sides = 20, value = 1 },
+]
+
+[[ test ]]
+game_system = "Paradiso"
+input = "TOT"
+output = "移動表(3)：軽いエンジントラブル。このアクションでは移動することができない。"
+rands = [
+  { sides = 20, value = 3 },
+]

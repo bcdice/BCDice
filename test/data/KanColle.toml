@@ -689,6 +689,23 @@ rands = [
 
 [[ test ]]
 game_system = "KanColle"
+input = "ACT"
+output = "アクシデント表(1) ＞ よかったぁ。何もなし。"
+rands = [
+  { sides = 6, value = 1 },
+]
+
+[[ test ]]
+game_system = "KanColle"
+input = "ACT"
+output = "アクシデント表(6) ＞ ううう。やりすぎちゃった！自分の【行動力】が１Ｄ６点減少する。"
+rands = [
+  { sides = 6, value = 6 },
+]
+
+
+[[ test ]]
+game_system = "KanColle"
 input = "2D6>=? 目標値?でバグらない"
 output = "(2D6>=?) ＞ 7[3,4] ＞ 7"
 rands = [
