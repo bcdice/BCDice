@@ -98,6 +98,8 @@ rands = [
 game_system = "Garako"
 input = "GR+1>=10"
 output = "(1D10+1>=10) ＞ 10[10]+1 ＞ 11 ＞ クリティカル"
+success = true
+critical = true
 rands = [
   { sides = 10, value = 10 },
 ]
@@ -106,6 +108,7 @@ rands = [
 game_system = "Garako"
 input = "GR+1>=10"
 output = "(1D10+1>=10) ＞ 9[9]+1 ＞ 10 ＞ 成功"
+success = true
 rands = [
   { sides = 10, value = 9 },
 ]
@@ -114,6 +117,7 @@ rands = [
 game_system = "Garako"
 input = "GR+1>=10"
 output = "(1D10+1>=10) ＞ 8[8]+1 ＞ 9 ＞ 失敗"
+failure = true
 rands = [
   { sides = 10, value = 8 },
 ]
@@ -122,6 +126,8 @@ rands = [
 game_system = "Garako"
 input = "GR+1>=10"
 output = "(1D10+1>=10) ＞ 1[1]+1 ＞ 2 ＞ ファンブル"
+failure = true
+fumble = true
 rands = [
   { sides = 10, value = 1 },
 ]
@@ -130,6 +136,7 @@ rands = [
 game_system = "Garako"
 input = "GR+(1+2)>=10"
 output = "(1D10+3>=10) ＞ 8[8]+3 ＞ 11 ＞ 成功"
+success = true
 rands = [
   { sides = 10, value = 8 },
 ]
@@ -138,6 +145,7 @@ rands = [
 game_system = "Garako"
 input = "GR+1+3-5+4>=10"
 output = "(1D10+3>=10) ＞ 8[8]+3 ＞ 11 ＞ 成功"
+success = true
 rands = [
   { sides = 10, value = 8 },
 ]
@@ -146,6 +154,7 @@ rands = [
 game_system = "Garako"
 input = "GR+(1-1)>=10"
 output = "(1D10>=10) ＞ 8[8] ＞ 8 ＞ 失敗"
+failure = true
 rands = [
   { sides = 10, value = 8 },
 ]
@@ -154,6 +163,8 @@ rands = [
 game_system = "Garako"
 input = "GR+1"
 output = "(1D10+1) ＞ 10[10]+1 ＞ 11 ＞ クリティカル"
+success = true
+critical = true
 rands = [
   { sides = 10, value = 10 },
 ]
@@ -170,8 +181,19 @@ rands = [
 game_system = "Garako"
 input = "GR+1"
 output = "(1D10+1) ＞ 1[1]+1 ＞ 2 ＞ ファンブル"
+failure = true
+fumble = true
 rands = [
   { sides = 10, value = 1 },
+]
+
+[[ test ]]
+game_system = "Garako"
+input = "GR+5#3>=5"
+output = "(1D10+5#3>=5) ＞ 2[2]+5 ＞ 7 ＞ 自動失敗"
+failure = true
+rands = [
+  { sides = 10, value = 2 },
 ]
 
 [[ test ]]
