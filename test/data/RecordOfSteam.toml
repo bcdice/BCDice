@@ -32,6 +32,8 @@ rands = [
 game_system = "RecordOfSteam"
 input = "4S3@2"
 output = "(4S3@2) ＞ 6,6,6,6 ＞ 失敗 ＞ ファンブル"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
@@ -43,6 +45,8 @@ rands = [
 game_system = "RecordOfSteam"
 input = "1S3@2"
 output = "(1S3@2) ＞ 6 ＞ 失敗 ＞ ファンブル"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 6 },
 ]
@@ -87,6 +91,8 @@ rands = [
 game_system = "RecordOfSteam"
 input = "3S2@1"
 output = "(3S2@1) ＞ 6,6,6 ＞ 失敗 ＞ ファンブル"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
