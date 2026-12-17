@@ -71,7 +71,12 @@ module BCDice
           fate(dice_list),
         ].compact
 
-        return sequence.join(" ＞ ")
+        Result.new.tap do |r|
+          r.text = sequence.join(" ＞ ")
+          if cmd.cmp_op == :>=
+            r.condition = target == "?" ? (total + 1) / 5 > 0 : total >= target
+          end
+        end
       end
 
       def result_text(total, cmp_op, target)

@@ -2,6 +2,7 @@
 game_system = "NightmareHunterDeep"
 input = "1D6>=3"
 output = "(1D6>=3) ＞ 3 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 3 },
 ]
@@ -10,6 +11,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "1D6>=3"
 output = "(1D6>=3) ＞ 1 ＞ 失敗 ＞ 宿命獲得"
+failure = true
 rands = [
   { sides = 6, value = 1 },
 ]
@@ -18,6 +20,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "1D6>=3"
 output = "(1D6>=3) ＞ 3 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 3 },
 ]
@@ -26,6 +29,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "1D6>=3"
 output = "(1D6>=3) ＞ 6+1*4 ＞ 10 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 6 },
 ]
@@ -34,6 +38,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "1D6>=3"
 output = "(1D6>=3) ＞ 2 ＞ 失敗"
+failure = true
 rands = [
   { sides = 6, value = 2 },
 ]
@@ -42,6 +47,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "1D6>=3"
 output = "(1D6>=3) ＞ 6+1*4 ＞ 10 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 6 },
 ]
@@ -50,6 +56,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "1D6>=3"
 output = "(1D6>=3) ＞ 3 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 3 },
 ]
@@ -58,6 +65,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "1D6>=3"
 output = "(1D6>=3) ＞ 2 ＞ 失敗"
+failure = true
 rands = [
   { sides = 6, value = 2 },
 ]
@@ -66,6 +74,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "1D6>=3"
 output = "(1D6>=3) ＞ 2 ＞ 失敗"
+failure = true
 rands = [
   { sides = 6, value = 2 },
 ]
@@ -74,6 +83,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "1D6>=3"
 output = "(1D6>=3) ＞ 4 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 4 },
 ]
@@ -82,6 +92,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "10D6>=35"
 output = "(10D6>=35) ＞ 31[1,1,1,2,3,3,3,5,6,6] ＞ 31+2*4 ＞ 39 ＞ 成功 ＞ 宿命獲得"
+success = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 1 },
@@ -99,6 +110,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "10D6>=35"
 output = "(10D6>=35) ＞ 37[1,2,2,3,3,4,5,5,6,6] ＞ 37+2*4 ＞ 45 ＞ 成功 ＞ 宿命獲得"
+success = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 2 },
@@ -116,6 +128,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "10D6>=35"
 output = "(10D6>=35) ＞ 27[1,1,1,2,2,3,3,3,5,6] ＞ 27+1*4 ＞ 31 ＞ 失敗 ＞ 宿命獲得"
+failure = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -133,6 +146,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "10D6>=35"
 output = "(10D6>=35) ＞ 41[1,2,3,3,4,5,5,6,6,6] ＞ 41+3*4 ＞ 53 ＞ 成功 ＞ 宿命獲得"
+success = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 6 },
@@ -150,6 +164,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "10D6>=35"
 output = "(10D6>=35) ＞ 30[1,1,2,2,2,3,3,5,5,6] ＞ 30+1*4 ＞ 34 ＞ 失敗 ＞ 宿命獲得"
+failure = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 5 },
@@ -167,6 +182,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "10D6>=35"
 output = "(10D6>=35) ＞ 38[2,2,2,3,3,4,5,5,6,6] ＞ 38+2*4 ＞ 46 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 3 },
@@ -184,6 +200,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "10D6>=35"
 output = "(10D6>=35) ＞ 33[1,1,2,2,3,4,4,4,6,6] ＞ 33+2*4 ＞ 41 ＞ 成功 ＞ 宿命獲得"
+success = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 2 },
@@ -201,6 +218,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "10D6>=35"
 output = "(10D6>=35) ＞ 45[1,3,3,4,5,5,6,6,6,6] ＞ 45+4*4 ＞ 61 ＞ 成功 ＞ 宿命獲得"
+success = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
@@ -218,6 +236,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "10D6>=35"
 output = "(10D6>=35) ＞ 38[1,2,3,4,4,4,5,5,5,5] ＞ 38 ＞ 成功 ＞ 宿命獲得"
+success = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 4 },
@@ -235,6 +254,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "10D6>=35"
 output = "(10D6>=35) ＞ 37[1,2,2,2,3,5,5,5,6,6] ＞ 37+2*4 ＞ 45 ＞ 成功 ＞ 宿命獲得"
+success = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 3 },
@@ -252,6 +272,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "3D6>=10"
 output = "(3D6>=10) ＞ 13[3,4,6] ＞ 13+1*4 ＞ 17 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 6 },
@@ -262,6 +283,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "3D6>=10"
 output = "(3D6>=10) ＞ 5[1,1,3] ＞ 5 ＞ 失敗 ＞ 宿命獲得"
+failure = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -272,6 +294,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "3D6>=10"
 output = "(3D6>=10) ＞ 14[4,4,6] ＞ 14+1*4 ＞ 18 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 4 },
@@ -282,6 +305,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "3D6>=10"
 output = "(3D6>=10) ＞ 7[2,2,3] ＞ 7 ＞ 失敗"
+failure = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -292,6 +316,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "3D6>=10"
 output = "(3D6>=10) ＞ 11[3,4,4] ＞ 11 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 4 },
@@ -302,6 +327,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "3D6>=10"
 output = "(3D6>=10) ＞ 11[2,4,5] ＞ 11 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 4 },
@@ -312,6 +338,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "3D6>=10"
 output = "(3D6>=10) ＞ 13[3,4,6] ＞ 13+1*4 ＞ 17 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 4 },
@@ -322,6 +349,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "3D6>=10"
 output = "(3D6>=10) ＞ 10[1,3,6] ＞ 10+1*4 ＞ 14 ＞ 成功 ＞ 宿命獲得"
+success = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 3 },
@@ -332,6 +360,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "3D6>=10"
 output = "(3D6>=10) ＞ 11[3,3,5] ＞ 11 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 3 },
@@ -342,6 +371,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "3D6>=10"
 output = "(3D6>=10) ＞ 10[1,4,5] ＞ 10 ＞ 成功 ＞ 宿命獲得"
+success = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 1 },
@@ -352,6 +382,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "4D6>=Lv3"
 output = "(4D6>=14) ＞ 20[4,5,5,6] ＞ 20+1*4 ＞ 24 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 4 },
@@ -363,6 +394,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "4D6>=Lv3"
 output = "(4D6>=14) ＞ 14[1,3,4,6] ＞ 14+1*4 ＞ 18 ＞ 成功 ＞ 宿命獲得"
+success = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 3 },
@@ -374,6 +406,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "4D6>=Lv3"
 output = "(4D6>=14) ＞ 11[2,2,3,4] ＞ 11 ＞ 失敗"
+failure = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -385,6 +418,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "4D6>=Lv3"
 output = "(4D6>=14) ＞ 10[1,2,3,4] ＞ 10 ＞ 失敗 ＞ 宿命獲得"
+failure = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 2 },
@@ -396,6 +430,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "4D6>=Lv3"
 output = "(4D6>=14) ＞ 16[1,4,5,6] ＞ 16+1*4 ＞ 20 ＞ 成功 ＞ 宿命獲得"
+success = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 1 },
@@ -407,6 +442,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "4D6>=Lv3"
 output = "(4D6>=14) ＞ 14[2,3,4,5] ＞ 14 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 5 },
@@ -418,6 +454,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "4D6>=Lv3"
 output = "(4D6>=14) ＞ 13[1,2,4,6] ＞ 13+1*4 ＞ 17 ＞ 成功 ＞ 宿命獲得"
+success = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 1 },
@@ -429,6 +466,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "4D6>=Lv3"
 output = "(4D6>=14) ＞ 9[1,1,3,4] ＞ 9 ＞ 失敗 ＞ 宿命獲得"
+failure = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 4 },
@@ -440,6 +478,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "4D6>=Lv3"
 output = "(4D6>=14) ＞ 11[1,2,2,6] ＞ 11+1*4 ＞ 15 ＞ 成功 ＞ 宿命獲得"
+success = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 2 },
@@ -451,6 +490,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "4D6>=Lv3"
 output = "(4D6>=14) ＞ 15[2,3,5,5] ＞ 15 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 5 },
@@ -462,6 +502,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "4D6>=NL2"
 output = "(4D6>=15) ＞ 14[2,3,3,6] ＞ 14+1*4 ＞ 18 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 6 },
@@ -473,6 +514,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "4D6>=NL2"
 output = "(4D6>=15) ＞ 12[1,2,4,5] ＞ 12 ＞ 失敗 ＞ 宿命獲得"
+failure = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 5 },
@@ -484,6 +526,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "4D6>=NL2"
 output = "(4D6>=15) ＞ 14[1,3,4,6] ＞ 14+1*4 ＞ 18 ＞ 成功 ＞ 宿命獲得"
+success = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 6 },
@@ -495,6 +538,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "4D6>=NL2"
 output = "(4D6>=15) ＞ 10[1,1,4,4] ＞ 10 ＞ 失敗 ＞ 宿命獲得"
+failure = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 4 },
@@ -506,6 +550,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "4D6>=NL2"
 output = "(4D6>=15) ＞ 10[1,2,3,4] ＞ 10 ＞ 失敗 ＞ 宿命獲得"
+failure = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 2 },
@@ -517,6 +562,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "4D6>=NL2"
 output = "(4D6>=15) ＞ 14[2,3,4,5] ＞ 14 ＞ 失敗"
+failure = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 4 },
@@ -528,6 +574,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "4D6>=NL2"
 output = "(4D6>=15) ＞ 17[3,4,5,5] ＞ 17 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 5 },
@@ -539,6 +586,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "4D6>=NL2"
 output = "(4D6>=15) ＞ 11[1,1,4,5] ＞ 11 ＞ 失敗 ＞ 宿命獲得"
+failure = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -550,6 +598,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "4D6>=NL2"
 output = "(4D6>=15) ＞ 17[3,4,4,6] ＞ 17+1*4 ＞ 21 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 6 },
@@ -561,6 +610,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "4D6>=NL2"
 output = "(4D6>=15) ＞ 17[2,5,5,5] ＞ 17 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 5 },
@@ -572,6 +622,7 @@ rands = [
 game_system = "NightmareHunterDeep"
 input = "3D6>=? 目標値?でバグらない"
 output = "(3D6>=?) ＞ 9[3,3,3] ＞ 9 ＞ Lv2/NL0成功"
+success = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 3 },
