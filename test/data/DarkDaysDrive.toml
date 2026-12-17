@@ -477,6 +477,39 @@ rands = [
 
 [[ test ]]
 game_system = "DarkDaysDrive"
+input = "CAC"
+output = "センターの行動決定表(1) ＞ 逃走"
+rands = [
+  { sides = 6, value = 1 },
+]
+
+[[ test ]]
+game_system = "DarkDaysDrive"
+input = "CAC"
+output = "センターの行動決定表(6) ＞ 攻撃"
+rands = [
+  { sides = 6, value = 6 },
+]
+
+[[ test ]]
+game_system = "DarkDaysDrive"
+input = "DDC"
+output = "対話ダメージ表(1) ＞ 焦り"
+rands = [
+  { sides = 6, value = 1 },
+]
+
+[[ test ]]
+game_system = "DarkDaysDrive"
+input = "DDC"
+output = "対話ダメージ表(6) ＞ ショック"
+rands = [
+  { sides = 6, value = 6 },
+]
+
+
+[[ test ]]
+game_system = "DarkDaysDrive"
 input = "2D6>=? 目標値?でバグらない"
 output = "(2D6>=?) ＞ 7[3,4] ＞ 7"
 rands = [
