@@ -62,15 +62,6 @@ module BCDice
         end
       end
 
-      def result_1d100_text(total, dice_total, cmp_op, target)
-        result = result_1d100(total, dice_total, cmp_op, target)&.text
-        if result.nil?
-          ""
-        else
-          " ＞ #{result}"
-        end
-      end
-
       ####################            WHFRP関連          ########################
       def getCriticalResult(string)
         # クリティカル効果データ
@@ -330,15 +321,17 @@ module BCDice
 
         total_n = @randomizer.roll_once(100)
 
-        output = "(#{string}) ＞ #{total_n}"
-        output += result_1d100_text(total_n, total_n, :<=, diff)
+        result = result_1d100(total_n, total_n, :<=, diff)
+
+        output = "(#{string}) ＞ #{total_n} ＞ #{result.text}"
 
         pos_num = (total_n % 10) * 10 + (total_n / 10).to_i
         pos_num = 100 if total_n >= 100
 
         output += wh_atpos(pos_num, pos_type) if total_n <= diff
 
-        return output
+        result.text = output
+        return result
       end
     end
   end
