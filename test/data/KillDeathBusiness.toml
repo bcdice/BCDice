@@ -1507,3 +1507,21 @@ output = "ヘル司会者 リアクション表(不満ver)(6) ＞ 「つまら�
 rands = [
   { sides = 6, value = 6 },
 ]
+
+[[ test ]]
+game_system = "KillDeathBusiness"
+input = "PCDT"
+output = "製作委員決定表(11) ＞ ヘルライオン"
+rands = [
+  { sides = 6, value = 1 },
+  { sides = 6, value = 1 },
+]
+
+[[ test ]]
+game_system = "KillDeathBusiness"
+input = "PCDT"
+output = "製作委員決定表(66) ＞ ヘルベア"
+rands = [
+  { sides = 6, value = 6 },
+  { sides = 6, value = 6 },
+]
