@@ -206,7 +206,19 @@ module BCDice
           additional_result(@count_6)
         ].compact
 
-        return sequence.join(" ＞ ")
+        condition =
+          if @dice_total == 3
+            false
+          elsif target == "?"
+            (total - 15) / 5 > 0
+          elsif !target.nil?
+            total >= target
+          end
+
+        Result.new.tap do |r|
+          r.text = sequence.join(" ＞ ")
+          r.condition = condition unless condition.nil?
+        end
       end
 
       def roll_action_dice(times)
