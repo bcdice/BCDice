@@ -372,3 +372,43 @@ rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 3 },
 ]
+
+[[ test ]]
+game_system = "GurpsFW"
+input = "HCRT"
+output = "頭部打撃クリティカル表(3)：敵は即死する"
+rands = [
+  { sides = 6, value = 1 },
+  { sides = 6, value = 1 },
+  { sides = 6, value = 1 },
+]
+
+[[ test ]]
+game_system = "GurpsFW"
+input = "HCRT"
+output = "頭部打撃クリティカル表(18)：敵は通常のダメージを受け、朦朧状態になる。"
+rands = [
+  { sides = 6, value = 6 },
+  { sides = 6, value = 6 },
+  { sides = 6, value = 6 },
+]
+
+[[ test ]]
+game_system = "GurpsFW"
+input = "HIT"
+output = "命中部位表(3)：脳"
+rands = [
+  { sides = 6, value = 1 },
+  { sides = 6, value = 1 },
+  { sides = 6, value = 1 },
+]
+
+[[ test ]]
+game_system = "GurpsFW"
+input = "HIT"
+output = "命中部位表(18)：武器"
+rands = [
+  { sides = 6, value = 6 },
+  { sides = 6, value = 6 },
+  { sides = 6, value = 6 },
+]
