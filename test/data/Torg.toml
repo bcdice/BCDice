@@ -742,3 +742,75 @@ game_system = "Torg"
 input = "BT31"
 output = "ボーナス表[31] ＞ 10"
 rands = []
+
+[[ test ]]
+game_system = "Torg"
+input = "Result13"
+output = "一般結果表[13] ＞ すごい"
+rands = []
+
+[[ test ]]
+game_system = "Torg"
+input = "Intimidate16"
+output = "威圧/威嚇表[16] ＞ モラル崩壊"
+rands = []
+
+[[ test ]]
+game_system = "Torg"
+input = "Test16"
+output = "威圧/威嚇表[16] ＞ モラル崩壊"
+rands = []
+
+[[ test ]]
+game_system = "Torg"
+input = "Taunt6"
+output = "挑発/トリック表[6] ＞ 萎縮"
+rands = []
+
+[[ test ]]
+game_system = "Torg"
+input = "Trick6"
+output = "挑発/トリック表[6] ＞ 萎縮"
+rands = []
+
+[[ test ]]
+game_system = "Torg"
+input = "CT6"
+output = "挑発/トリック表[6] ＞ 萎縮"
+rands = []
+
+[[ test ]]
+game_system = "Torg"
+input = "Maneuver3"
+output = "間合い表[3] ＞ 技能なし"
+rands = []
+
+[[ test ]]
+game_system = "Torg"
+input = "ords13"
+output = "オーズダメージ表[13] ＞ 3レベル負傷  KO13"
+rands = []
+
+[[ test ]]
+game_system = "Torg"
+input = "odamage13"
+output = "オーズダメージ表[13] ＞ 3レベル負傷  KO13"
+rands = []
+
+[[ test ]]
+game_system = "Torg"
+input = "damage6"
+output = "ポシビリティ能力者ダメージ表[6] ＞ 転倒 O2"
+rands = []
+
+[[ test ]]
+game_system = "Torg"
+input = "bonus53"
+output = "ボーナス表[53] ＞ 14"
+rands = []
+
+[[ test ]]
+game_system = "Torg"
+input = "total53"
+output = "ボーナス表[53] ＞ 14"
+rands = []
