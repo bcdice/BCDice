@@ -591,3 +591,167 @@ rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
 ]
+
+[[ test ]]
+game_system = "Insane"
+input = "CNT1"
+output = "社名決定表1(1) ＞ フライング"
+rands = [
+  { sides = 6, value = 1 },
+]
+
+[[ test ]]
+game_system = "Insane"
+input = "CNT1"
+output = "社名決定表1(6) ＞ ボンバー"
+rands = [
+  { sides = 6, value = 6 },
+]
+
+[[ test ]]
+game_system = "Insane"
+input = "CNT2"
+output = "社名決定表2(1) ＞ ウィッチ―ズ"
+rands = [
+  { sides = 6, value = 1 },
+]
+
+[[ test ]]
+game_system = "Insane"
+input = "CNT2"
+output = "社名決定表2(6) ＞ インセイン"
+rands = [
+  { sides = 6, value = 6 },
+]
+
+[[ test ]]
+game_system = "Insane"
+input = "CNT3"
+output = "社名決定表3(1) ＞ (株)"
+rands = [
+  { sides = 6, value = 1 },
+]
+
+[[ test ]]
+game_system = "Insane"
+input = "CNT3"
+output = "社名決定表3(6) ＞ (有)"
+rands = [
+  { sides = 6, value = 6 },
+]
+
+[[ test ]]
+game_system = "Insane"
+input = "EAT"
+output = "遭遇表・海辺(1) ＞ 人魂×3　デッドループｐ190"
+rands = [
+  { sides = 6, value = 1 },
+]
+
+[[ test ]]
+game_system = "Insane"
+input = "EAT"
+output = "遭遇表・海辺(6) ＞ 這いずるもの×1　基本ｐ261"
+rands = [
+  { sides = 6, value = 6 },
+]
+
+[[ test ]]
+game_system = "Insane"
+input = "ECT"
+output = "遭遇表・都市(1) ＞ できそこない×3　基本ｐ246"
+rands = [
+  { sides = 6, value = 1 },
+]
+
+[[ test ]]
+game_system = "Insane"
+input = "ECT"
+output = "遭遇表・都市(6) ＞ 怨霊×1　基本ｐ245"
+rands = [
+  { sides = 6, value = 6 },
+]
+
+[[ test ]]
+game_system = "Insane"
+input = "EMT"
+output = "遭遇表・山林(1) ＞ のっぺらぼう×3　デッドループｐ190"
+rands = [
+  { sides = 6, value = 1 },
+]
+
+[[ test ]]
+game_system = "Insane"
+input = "EMT"
+output = "遭遇表・山林(6) ＞ くねくね×1　デッドループｐ193"
+rands = [
+  { sides = 6, value = 6 },
+]
+
+[[ test ]]
+game_system = "Insane"
+input = "OHT"
+output = "残業ホラースケープ表(1) ＞ 指定特技：死\n窓に目をやったとき、窓の外を落下する人影と目が合った！慌てて窓辺に駆け寄るが、下には何もない。幻覚だったのだろうか……？"
+rands = [
+  { sides = 6, value = 1 },
+]
+
+[[ test ]]
+game_system = "Insane"
+input = "OHT"
+output = "残業ホラースケープ表(6) ＞ 指定特技：暗黒\nバツン！突然の停電でフロアが闇に沈んだ。驚いて顔を上げると、闇の中にたくさんの人影が佇んで、じっとあなたを見ている……！"
+rands = [
+  { sides = 6, value = 6 },
+]
+
+[[ test ]]
+game_system = "Insane"
+input = "OPT"
+output = "残業電話表(1) ＞ 「進捗どうですか？」クライアントからの進捗確認の電話。今やってるよ！電話の時間がもったいないんだよ！ストレスで胃が痛い。【生命力】マイナス1。"
+rands = [
+  { sides = 6, value = 1 },
+]
+
+[[ test ]]
+game_system = "Insane"
+input = "OPT"
+output = "残業電話表(6) ＞ 「……ねばいいのに。」電話の向こうから地獄のような声が囁く。ぞっとして反射的に電話を切る。着信履歴は残っていない……なんだ今の！？《電子機器》で恐怖判定。"
+rands = [
+  { sides = 6, value = 6 },
+]
+
+[[ test ]]
+game_system = "Insane"
+input = "OWT"
+output = "残業シーン表(2) ＞ ジジッ……不意に蛍光灯がちらつく。電気系統がおかしいのだろうか？停電は勘弁してほしいのだが…。"
+rands = [
+  { sides = 6, value = 1 },
+  { sides = 6, value = 1 },
+]
+
+[[ test ]]
+game_system = "Insane"
+input = "OWT"
+output = "残業シーン表(12) ＞ ガクンと船を漕いで、ハッと目を覚ました。慌てて時計を見る……えっ、もうこんな時間なの！？"
+rands = [
+  { sides = 6, value = 6 },
+  { sides = 6, value = 6 },
+]
+
+[[ test ]]
+game_system = "Insane"
+input = "RET"
+output = "反応表(2) ＞ 「ちょっとこちらにきてもらえますか。」いきなり逮捕、拘束される。「反応表」を使用したキャラクターは、このシーンが終わってから2シーンの間、自分がシーンプレイヤーでないシーンに登場することができなくなる（マスターシーンには登場可能）。"
+rands = [
+  { sides = 6, value = 1 },
+  { sides = 6, value = 1 },
+]
+
+[[ test ]]
+game_system = "Insane"
+input = "RET"
+output = "反応表(12) ＞ 「……なんじゃこりゃぁっ！？」助けを求めた相手が突然死亡する。ヤツらの手は、こんなところまで及んでいるのか？「反応表」を使用したキャラクターは、暴力の特技分野からランダムに一つを選んで恐怖判定を行う。"
+rands = [
+  { sides = 6, value = 6 },
+  { sides = 6, value = 6 },
+]
