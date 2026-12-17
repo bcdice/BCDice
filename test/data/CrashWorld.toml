@@ -56,6 +56,8 @@ rands = [
 game_system = "CrashWorld"
 input = "CW0"
 output = "(11, 11, 11, 11, 11, 11, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 12)  成功度 : 0 ファンブル"
+failure = true
+fumble = true
 rands = [
   { sides = 12, value = 11 },
   { sides = 12, value = 11 },
@@ -124,6 +126,8 @@ rands = [
 game_system = "CrashWorld"
 input = "CW0"
 output = "(12)  成功度 : 0 ファンブル"
+failure = true
+fumble = true
 rands = [
   { sides = 12, value = 12 },
 ]

@@ -212,48 +212,56 @@ rands = [
 game_system = "TorgEternity"
 input = "RT0"
 output = "成功レベル表[0] ＞ Success - Standard."
+success = true
 rands = []
 
 [[ test ]]
 game_system = "TorgEternity"
 input = "Result4"
 output = "成功レベル表[4] ＞ Success - Standard."
+success = true
 rands = []
 
 [[ test ]]
 game_system = "TorgEternity"
 input = "Result5"
 output = "成功レベル表[5] ＞ Success - Good!"
+success = true
 rands = []
 
 [[ test ]]
 game_system = "TorgEternity"
 input = "RT9"
 output = "成功レベル表[9] ＞ Success - Good!"
+success = true
 rands = []
 
 [[ test ]]
 game_system = "TorgEternity"
 input = "RT10"
 output = "成功レベル表[10] ＞ Success - Outstanding!!"
+success = true
 rands = []
 
 [[ test ]]
 game_system = "TorgEternity"
 input = "Result1-2"
 output = "成功レベル表[-1] ＞ Failure."
+failure = true
 rands = []
 
 [[ test ]]
 game_system = "TorgEternity"
 input = "Result-5"
 output = "成功レベル表[-5] ＞ Failure."
+failure = true
 rands = []
 
 [[ test ]]
 game_system = "TorgEternity"
 input = "RT9-2+4"
 output = "成功レベル表[11] ＞ Success - Outstanding!!"
+success = true
 rands = []
 
 [[ test ]]
@@ -490,6 +498,8 @@ rands = []
 game_system = "TorgEternity"
 input = "TE"
 output = "d20ロール（通常） ＞ 1d20[1] ＞ Mishap!　絶対失敗！"
+failure = true
+fumble = true
 rands = [
   { sides = 20, value = 1 },
 ]
@@ -599,6 +609,8 @@ rands = []
 game_system = "TorgEternity"
 input = "UP"
 output = "d20ロール（高揚） ＞ 1d20[1] ＞ Mishap!　絶対失敗！"
+failure = true
+fumble = true
 rands = [
   { sides = 20, value = 1 },
 ]
