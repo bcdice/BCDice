@@ -45,7 +45,6 @@ input = "R8,6>=13"
 output = "(R8,6>=13) ＞ 6(8)+6(6) ＞ 12 ＞ クリティカル成功"
 success = true
 critical = true
-failure = true
 rands = [
   { sides = 8, value = 6 },
   { sides = 6, value = 6 },
@@ -153,7 +152,6 @@ input = "R4,4>=9"
 output = "(R4,4>=9) ＞ 4(4)+4(4) ＞ 8 ＞ クリティカル成功"
 success = true
 critical = true
-failure = true
 rands = [
   { sides = 4, value = 4 },
   { sides = 4, value = 4 },
@@ -195,7 +193,6 @@ input = "R4,6>=12"
 output = "(R4,6>=12) ＞ 4(4)+6(6) ＞ 10 ＞ クリティカル成功"
 success = true
 critical = true
-failure = true
 rands = [
   { sides = 4, value = 4 },
   { sides = 6, value = 6 },
@@ -207,7 +204,6 @@ input = "R4,6>=2"
 output = "(R4,6>=2) ＞ 1(4)+1(6) ＞ 2 ＞ １ゾロ【１ゾロポイント＋１】"
 failure = true
 fumble = true
-success = true
 rands = [
   { sides = 4, value = 1 },
   { sides = 6, value = 1 },

@@ -70,7 +70,13 @@ module BCDice
           r.text = output
           r.fumble = famble?(value1, value2)
           r.critical = !r.fumble? && critical?(value1, value2, dice1, dice2)
-          r.condition = total >= difficulty unless difficulty.nil?
+          if r.fumble?
+            r.condition = false
+          elsif r.critical?
+            r.condition = true
+          elsif !difficulty.nil?
+            r.condition = total >= difficulty
+          end
         end
       end
 
