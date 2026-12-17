@@ -220,3 +220,21 @@ success = true
 rands = [
   { sides = 10, value = 6 },
 ]
+
+[[ test ]]
+game_system = "TokyoGhostResearch"
+input = "TK>=5"
+output = "(1D10>=5) ＞ 7 ＞ 成功"
+success = true
+rands = [
+  { sides = 10, value = 7 },
+]
+
+[[ test ]]
+game_system = "TokyoGhostResearch"
+input = "TK>=5"
+output = "(1D10>=5) ＞ 3 ＞ 失敗"
+failure = true
+rands = [
+  { sides = 10, value = 3 },
+]
