@@ -63,6 +63,8 @@ module BCDice
       # 電子戦の正規表現
       EL_RE = /\AEL(\d+)#{DIFFICULTY_RE}?\z/io.freeze
 
+      # 通常判定のノード
+      NJ = Struct.new(:num, :difficulty)
       # 回避判定のノード
       EV = Struct.new(:num, :difficulty, :targetValue)
       # 近接攻撃のノード
@@ -79,14 +81,6 @@ module BCDice
         'UH' => 6
       }.freeze
 
-      def change_text(str)
-        m = NJ_RE.match(str)
-        return str unless m
-
-        b_roll = bRollCommand(m[2], integerValueOfDifficulty(m[3] || m[4]))
-        return "#{m[1]}#{b_roll}"
-      end
-
       def eval_game_system_specific_command(command)
         debug('eval_game_system_specific_command begin string', command)
 
@@ -95,6 +89,8 @@ module BCDice
         end
 
         case node = parse(command)
+        when NJ
+          return executeNJ(node)
         when EV
           return executeEV(node)
         when AT
@@ -113,6 +109,8 @@ module BCDice
       # @return [EV, AT, EL, nil]
       def parse(command)
         case command
+        when NJ_RE
+          return parseNJ(Regexp.last_match)
         when EV_RE
           return parseEV(Regexp.last_match)
         when AT_RE
@@ -122,6 +120,16 @@ module BCDice
         else
           return nil
         end
+      end
+
+      # 正規表現のマッチ情報から通常判定ノードを作る
+      # @param [MatchData] m 正規表現のマッチ情報
+      # @return [NJ]
+      def parseNJ(m)
+        num = m[2].to_i
+        difficulty = integerValueOfDifficulty(m[3] || m[4])
+
+        return NJ.new(num, difficulty)
       end
 
       # 正規表現のマッチ情報から回避判定ノードを作る
@@ -155,6 +163,17 @@ module BCDice
         return EL.new(num, difficulty)
       end
 
+      # 通常判定を行う
+      # @param [NJ] nj 通常判定ノード
+      # @return [Result] 通常判定結果
+      def executeNJ(nj)
+        command = bRollCommand(nj.num, nj.difficulty)
+        roll_result = BCDice::CommonCommand::BarabaraDice.eval(command, self, @randomizer)
+        roll_result.condition = roll_result.success_num.positive?
+
+        return roll_result
+      end
+
       # 回避判定を行う
       # @param [EV] ev 回避判定ノード
       # @return [String] 回避判定結果
@@ -168,7 +187,10 @@ module BCDice
           parts.push("カウンターカラテ!!")
         end
 
-        return parts.join(" ＞ ")
+        roll_result.text = parts.join(" ＞ ")
+        roll_result.condition = roll_result.success_num.positive?
+
+        return roll_result
       end
 
       # 近接攻撃を行う
@@ -186,7 +208,10 @@ module BCDice
           parts.push("サツバツ!!")
         end
 
-        return parts.join(" ＞ ")
+        roll_result.text = parts.join(" ＞ ")
+        roll_result.condition = roll_result.success_num.positive?
+
+        return roll_result
       end
 
       # 電子戦を行う
@@ -201,13 +226,15 @@ module BCDice
         sum_of_true_values = values.count { |v| v >= el.difficulty }
 
         if num_of_max_values >= 1
-          return [
+          roll_result.text = [
             "#{roll_result.text} + #{num_of_max_values}",
             sum_of_true_values + num_of_max_values
           ].join(" ＞ ")
         end
 
-        return roll_result.text
+        roll_result.condition = roll_result.success_num.positive?
+
+        return roll_result
       end
 
       # 難易度の整数値を返す

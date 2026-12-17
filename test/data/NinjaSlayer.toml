@@ -2,6 +2,7 @@
 game_system = "NinjaSlayer"
 input = "NJ4[N]"
 output = "(4B6>=4) ＞ 2,3,6,4 ＞ 成功数2"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -13,6 +14,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "NJ4[N]"
 output = "(4B6>=4) ＞ 2,3,2,1 ＞ 成功数0"
+failure = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -24,6 +26,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "NJ4[n]"
 output = "(4B6>=4) ＞ 2,3,6,4 ＞ 成功数2"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -35,6 +38,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "NJ4[4]"
 output = "(4B6>=4) ＞ 2,3,6,4 ＞ 成功数2"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -46,6 +50,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "NJ4"
 output = "(4B6>=4) ＞ 2,3,6,4 ＞ 成功数2"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -57,6 +62,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "SNJ4"
 output = "(4B6>=4) ＞ 2,3,6,4 ＞ 成功数2"
+success = true
 secret = true
 rands = [
   { sides = 6, value = 2 },
@@ -69,6 +75,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "NJ4@N"
 output = "(4B6>=4) ＞ 2,3,6,4 ＞ 成功数2"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -80,6 +87,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "NJ4@n"
 output = "(4B6>=4) ＞ 2,3,6,4 ＞ 成功数2"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -91,6 +99,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "NJ4@4"
 output = "(4B6>=4) ＞ 2,3,6,4 ＞ 成功数2"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -102,6 +111,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "NJ4[H]"
 output = "(4B6>=5) ＞ 2,3,6,4 ＞ 成功数1"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -113,6 +123,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "NJ4[H]"
 output = "(4B6>=5) ＞ 2,3,3,4 ＞ 成功数0"
+failure = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -124,6 +135,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "NJ4[UH]"
 output = "(4B6>=6) ＞ 2,3,6,4 ＞ 成功数1"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -135,6 +147,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "NJ4[UH]"
 output = "(4B6>=6) ＞ 2,3,5,4 ＞ 成功数0"
+failure = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -146,6 +159,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "NJ4[K]"
 output = "(4B6>=2) ＞ 2,3,6,4 ＞ 成功数4"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -157,6 +171,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "NJ4[k]"
 output = "(4B6>=2) ＞ 2,3,6,4 ＞ 成功数4"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -168,6 +183,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "NJ4@K"
 output = "(4B6>=2) ＞ 2,3,6,4 ＞ 成功数4"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -179,6 +195,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "NJ4[2]"
 output = "(4B6>=2) ＞ 2,3,6,4 ＞ 成功数4"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -190,6 +207,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "NJ4@2"
 output = "(4B6>=2) ＞ 2,3,6,4 ＞ 成功数4"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -201,6 +219,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "NJ4[E]"
 output = "(4B6>=3) ＞ 2,3,6,4 ＞ 成功数3"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -212,6 +231,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "NJ4[e]"
 output = "(4B6>=3) ＞ 2,3,6,4 ＞ 成功数3"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -223,6 +243,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "NJ4@E"
 output = "(4B6>=3) ＞ 2,3,6,4 ＞ 成功数3"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -234,6 +255,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "NJ4[3]"
 output = "(4B6>=3) ＞ 2,3,6,4 ＞ 成功数3"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -245,6 +267,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "NJ4@3"
 output = "(4B6>=3) ＞ 2,3,6,4 ＞ 成功数3"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -256,6 +279,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "EV4[N]/2"
 output = "(4B6>=4) ＞ 2,5,6,4 ＞ 成功数3 ＞ カウンターカラテ!!"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 5 },
@@ -267,6 +291,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "EV4[N]/2"
 output = "(4B6>=4) ＞ 2,5,3,1 ＞ 成功数1"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 5 },
@@ -278,6 +303,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "EV4[n]/2"
 output = "(4B6>=4) ＞ 2,5,6,4 ＞ 成功数3 ＞ カウンターカラテ!!"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 5 },
@@ -289,6 +315,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "EV4[4]/2"
 output = "(4B6>=4) ＞ 2,5,6,4 ＞ 成功数3 ＞ カウンターカラテ!!"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 5 },
@@ -300,6 +327,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "EV4@N/2"
 output = "(4B6>=4) ＞ 2,5,6,4 ＞ 成功数3 ＞ カウンターカラテ!!"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 5 },
@@ -311,6 +339,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "EV4[H]/2"
 output = "(4B6>=5) ＞ 2,5,6,4 ＞ 成功数2"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 5 },
@@ -322,6 +351,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "EV4[UH]/2"
 output = "(4B6>=6) ＞ 6,5,6,4 ＞ 成功数2"
+success = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 5 },
@@ -333,6 +363,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "EV4[K]/2"
 output = "(4B6>=2) ＞ 2,5,6,4 ＞ 成功数4 ＞ カウンターカラテ!!"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 5 },
@@ -344,6 +375,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "EV4[N]"
 output = "(4B6>=4) ＞ 2,5,6,4 ＞ 成功数3"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 5 },
@@ -355,6 +387,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "EV4"
 output = "(4B6>=4) ＞ 2,5,6,4 ＞ 成功数3"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 5 },
@@ -364,8 +397,21 @@ rands = [
 
 [[ test ]]
 game_system = "NinjaSlayer"
+input = "EV4[N]/2"
+output = "(4B6>=4) ＞ 2,3,2,1 ＞ 成功数0"
+failure = true
+rands = [
+  { sides = 6, value = 2 },
+  { sides = 6, value = 3 },
+  { sides = 6, value = 2 },
+  { sides = 6, value = 1 },
+]
+
+[[ test ]]
+game_system = "NinjaSlayer"
 input = "AT4[N]"
 output = "(4B6>=4) ＞ 2,2,6,6 ＞ 成功数2 ＞ サツバツ!!"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 2 },
@@ -377,6 +423,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "AT4"
 output = "(4B6>=4) ＞ 1,1,1,1 ＞ 成功数0"
+failure = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -388,6 +435,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "AT4"
 output = "(4B6>=4) ＞ 2,2,6,6 ＞ 成功数2 ＞ サツバツ!!"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 2 },
@@ -422,6 +470,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "AT4[n]"
 output = "(4B6>=4) ＞ 2,2,6,6 ＞ 成功数2 ＞ サツバツ!!"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 2 },
@@ -433,6 +482,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "AT4[4]"
 output = "(4B6>=4) ＞ 2,2,6,6 ＞ 成功数2 ＞ サツバツ!!"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 2 },
@@ -444,6 +494,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "AT4@N"
 output = "(4B6>=4) ＞ 2,2,6,6 ＞ 成功数2 ＞ サツバツ!!"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 2 },
@@ -455,6 +506,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "AT4[K]"
 output = "(4B6>=2) ＞ 2,1,3,2 ＞ 成功数3"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 1 },
@@ -466,6 +518,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "AT4[H]"
 output = "(4B6>=5) ＞ 2,2,6,6 ＞ 成功数2 ＞ サツバツ!!"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 2 },
@@ -477,6 +530,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "AT4[UH]"
 output = "(4B6>=6) ＞ 2,2,6,6 ＞ 成功数2 ＞ サツバツ!!"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 2 },
@@ -488,6 +542,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "EL4[N]"
 output = "(4B6>=4) ＞ 2,2,6,6 ＞ 成功数2 + 2 ＞ 4"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 2 },
@@ -499,6 +554,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "EL4"
 output = "(4B6>=4) ＞ 1,1,1,1 ＞ 成功数0"
+failure = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -510,6 +566,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "EL4"
 output = "(4B6>=4) ＞ 2,2,2,6 ＞ 成功数1 + 1 ＞ 2"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 2 },
@@ -544,6 +601,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "EL4[n]"
 output = "(4B6>=4) ＞ 2,2,2,2 ＞ 成功数0"
+failure = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 2 },
@@ -555,6 +613,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "EL4[4]"
 output = "(4B6>=4) ＞ 2,6,6,6 ＞ 成功数3 + 3 ＞ 6"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 6 },
@@ -566,6 +625,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "EL4@N"
 output = "(4B6>=4) ＞ 6,6,6,6 ＞ 成功数4 + 4 ＞ 8"
+success = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
@@ -577,6 +637,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "EL4[K]"
 output = "(4B6>=2) ＞ 2,1,3,2 ＞ 成功数3"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 1 },
@@ -588,6 +649,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "EL4[H]"
 output = "(4B6>=5) ＞ 2,2,6,6 ＞ 成功数2 + 2 ＞ 4"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 2 },
@@ -599,6 +661,7 @@ rands = [
 game_system = "NinjaSlayer"
 input = "EL4[UH]"
 output = "(4B6>=6) ＞ 2,2,6,6 ＞ 成功数2 + 2 ＞ 4"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 2 },
@@ -621,3 +684,5 @@ output = "サツバツ表(6) ＞ 「イイイヤアアアアーーーーッ！�
 rands = [
   { sides = 6, value = 6 },
 ]
+
+
