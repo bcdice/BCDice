@@ -72,7 +72,10 @@ module BCDice
         end
 
         result += focusText.to_s
-        return result
+        Result.new.tap do |r|
+          r.text = result
+          r.condition = successValue >= target if target > 0
+        end
       end
 
       def getValue(text)
