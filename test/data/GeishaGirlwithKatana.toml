@@ -2,12 +2,16 @@
 game_system = "GeishaGirlwithKatana"
 input = "GL"
 output = "(3B6) ＞ チョムバ！！"
+failure = true
+fumble = true
 rands = []
 
 [[ test ]]
 game_system = "GeishaGirlwithKatana"
 input = "GK"
 output = "(3B6) ＞ チョムバ！！"
+failure = true
+fumble = true
 rands = [
   { sides = 100, value = 5 },
 ]
@@ -16,6 +20,7 @@ rands = [
 game_system = "GeishaGirlwithKatana"
 input = "GK"
 output = "(3B6) ＞ 2,5,6 ＞ 失敗"
+failure = true
 rands = [
   { sides = 100, value = 6 },
   { sides = 6, value = 2 },
@@ -27,6 +32,8 @@ rands = [
 game_system = "GeishaGirlwithKatana"
 input = "GK#6"
 output = "(3B6) ＞ チョムバ！！"
+failure = true
+fumble = true
 rands = [
   { sides = 100, value = 6 },
 ]
@@ -35,6 +42,7 @@ rands = [
 game_system = "GeishaGirlwithKatana"
 input = "GK"
 output = "(3B6) ＞ 2,5,6 ＞ 失敗"
+failure = true
 rands = [
   { sides = 100, value = 99 },
   { sides = 6, value = 2 },
@@ -79,6 +87,7 @@ rands = [
 game_system = "GeishaGirlwithKatana"
 input = "GK"
 output = "(3B6) ＞ 1,2,3 ＞ 【役】自動失敗／自分の装甲効果無しでダメージを受けてしまう"
+failure = true
 rands = [
   { sides = 100, value = 99 },
   { sides = 6, value = 1 },
@@ -90,6 +99,7 @@ rands = [
 game_system = "GeishaGirlwithKatana"
 input = "GK"
 output = "(3B6) ＞ 4,5,6 ＞ 【役】自動成功／敵の装甲を無視してダメージを与える"
+success = true
 rands = [
   { sides = 100, value = 99 },
   { sides = 6, value = 4 },
@@ -101,6 +111,8 @@ rands = [
 game_system = "GeishaGirlwithKatana"
 input = "GK"
 output = "(3B6) ＞ 1,1,1 ＞ 【役】10倍成功 YPが10増加／10倍ダメージ YPが10増加"
+success = true
+critical = true
 rands = [
   { sides = 100, value = 99 },
   { sides = 6, value = 1 },
@@ -112,6 +124,8 @@ rands = [
 game_system = "GeishaGirlwithKatana"
 input = "GK"
 output = "(3B6) ＞ 2,2,2 ＞ 【役】2倍成功／2倍ダメージ"
+success = true
+critical = true
 rands = [
   { sides = 100, value = 99 },
   { sides = 6, value = 2 },
@@ -123,6 +137,8 @@ rands = [
 game_system = "GeishaGirlwithKatana"
 input = "GK"
 output = "(3B6) ＞ 3,3,3 ＞ 【役】3倍成功／3倍ダメージ"
+success = true
+critical = true
 rands = [
   { sides = 100, value = 99 },
   { sides = 6, value = 3 },
@@ -134,6 +150,8 @@ rands = [
 game_system = "GeishaGirlwithKatana"
 input = "GK"
 output = "(3B6) ＞ 4,4,4 ＞ 【役】4倍成功／4倍ダメージ"
+success = true
+critical = true
 rands = [
   { sides = 100, value = 99 },
   { sides = 6, value = 4 },
@@ -145,6 +163,8 @@ rands = [
 game_system = "GeishaGirlwithKatana"
 input = "GK"
 output = "(3B6) ＞ 5,5,5 ＞ 【役】5倍成功／5倍ダメージ"
+success = true
+critical = true
 rands = [
   { sides = 100, value = 99 },
   { sides = 6, value = 5 },
@@ -156,6 +176,8 @@ rands = [
 game_system = "GeishaGirlwithKatana"
 input = "GK"
 output = "(3B6) ＞ 6,6,6 ＞ 【役】6倍成功／6倍ダメージ"
+success = true
+critical = true
 rands = [
   { sides = 100, value = 99 },
   { sides = 6, value = 6 },
