@@ -100,7 +100,18 @@ module BCDice
         end
         basis_str = basis == 0 ? "" : "#{basis} + "
 
-        return "(#{command}) ＞ #{basis_str}#{total}[#{diceText}] ＞ #{achievement}#{result}"
+        Result.new.tap do |r|
+          r.text = "(#{command}) ＞ #{basis_str}#{total}[#{diceText}] ＞ #{achievement}#{result}"
+          r.fumble = fumble
+          r.critical = !fumble && critical
+          if fumble
+            r.failure = true
+          elsif critical
+            r.success = true
+          elsif !without_compare
+            r.condition = cmp_op == ">=" ? achievement >= target : achievement > target
+          end
+        end
       end
 
       CRITICAL = 12
