@@ -124,6 +124,8 @@ module BCDice
           end
         end
 
+        return Result.fumble(output) if mishap == 1
+
         return output
       end
 
@@ -185,6 +187,8 @@ module BCDice
         end
 
         output = sequence.join(" ＞ ")
+
+        return Result.fumble(output) if mishap == 1
 
         return output
       end
@@ -272,7 +276,10 @@ module BCDice
         end
         output = "成功レベル表[#{value}] ＞ #{output}"
         debug(output)
-        return output
+        Result.new.tap do |r|
+          r.text = output
+          r.condition = value >= 0
+        end
       end
 
       # ダメージ結果表コマンド
