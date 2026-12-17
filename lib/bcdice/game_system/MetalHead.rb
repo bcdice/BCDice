@@ -78,7 +78,21 @@ module BCDice
 
         text = "(1D100<=#{target}) ＞ #{total}#{resultText}"
 
-        return text
+        return Result.new.tap do |r|
+          r.text = text
+          case resultText
+          when ' ＞ 成功（クリティカル）'
+            r.success = true
+            r.critical = true
+          when ' ＞ 失敗（アクシデント）'
+            r.failure = true
+            r.fumble = true
+          when ' ＞ 成功'
+            r.success = true
+          else
+            r.failure = true
+          end
+        end
       end
 
       def result_1d100(_total, dice_total, cmp_op, _target)

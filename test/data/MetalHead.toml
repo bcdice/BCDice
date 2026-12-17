@@ -144,6 +144,7 @@ rands = [
 game_system = "MetalHead"
 input = "HR<=50 成功"
 output = "(1D100<=50) ＞ 49 ＞ 成功"
+success = true
 rands = [
   { sides = 100, value = 49 },
 ]
@@ -152,6 +153,7 @@ rands = [
 game_system = "MetalHead"
 input = "HR<=(59-10) 成功"
 output = "(1D100<=49) ＞ 49 ＞ 成功"
+success = true
 rands = [
   { sides = 100, value = 49 },
 ]
@@ -160,6 +162,7 @@ rands = [
 game_system = "MetalHead"
 input = "HR<=50 失敗"
 output = "(1D100<=50) ＞ 51 ＞ 失敗"
+failure = true
 rands = [
   { sides = 100, value = 51 },
 ]
@@ -168,6 +171,7 @@ rands = [
 game_system = "MetalHead"
 input = "HR<=(59-10) 失敗"
 output = "(1D100<=49) ＞ 50 ＞ 失敗"
+failure = true
 rands = [
   { sides = 100, value = 50 },
 ]
@@ -176,6 +180,8 @@ rands = [
 game_system = "MetalHead"
 input = "HR<=50 成功＋クリティカル"
 output = "(1D100<=50) ＞ 41 ＞ 成功（クリティカル）"
+success = true
+critical = true
 rands = [
   { sides = 100, value = 41 },
 ]
@@ -184,6 +190,8 @@ rands = [
 game_system = "MetalHead"
 input = "HR<=50 アクシデント"
 output = "(1D100<=50) ＞ 50 ＞ 失敗（アクシデント）"
+failure = true
+fumble = true
 rands = [
   { sides = 100, value = 50 },
 ]
@@ -192,6 +200,8 @@ rands = [
 game_system = "MetalHead"
 input = "HR<=50"
 output = "(1D100<=50) ＞ 1 ＞ 成功（クリティカル）"
+success = true
+critical = true
 rands = [
   { sides = 100, value = 1 },
 ]
@@ -200,6 +210,7 @@ rands = [
 game_system = "MetalHead"
 input = "HR<=50"
 output = "(1D100<=50) ＞ 100 ＞ 失敗"
+failure = true
 rands = [
   { sides = 100, value = 100 },
 ]
@@ -208,6 +219,7 @@ rands = [
 game_system = "MetalHead"
 input = "SHR<=50"
 output = "(1D100<=50) ＞ 48 ＞ 成功"
+success = true
 secret = true
 rands = [
   { sides = 100, value = 48 },
