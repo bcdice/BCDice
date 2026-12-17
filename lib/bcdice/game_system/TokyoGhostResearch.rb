@@ -18,6 +18,7 @@ module BCDice
         ・タスク処理は目標値以上の値で成功となります。
           1d10>={目標値}
           例：目標値「5」の場合、5～0で成功
+        ・タスク処理判定は TK>={目標値} でも行えます。
         各種表
           ・導入表  OP
           ・一般トラブル表  TB
@@ -45,21 +46,20 @@ module BCDice
       end
 
       def getCheckResult(command)
-        output = ""
-        diff = 0
+        m = /TK>=(\d+)/i.match(command)
+        return nil unless m
 
-        if /TK?<=(\d+)/i =~ command
-          diff = Regexp.last_match(2).to_i
+        diff = m[1].to_i
+        total_n = @randomizer.roll_once(10)
+        success = total_n >= diff
+        judge_text = success ? "成功" : "失敗"
+        text = "(1D10>=#{diff}) ＞ #{total_n} ＞ #{judge_text}"
+
+        if success
+          return Result.success(text)
         end
 
-        if diff > 0
-          output += "(1D10<=#{diff})"
-
-          total_n = @randomizer.roll_once(10)
-          output += ' ＞ ' + total_n.to_s
-          output += ' ＞ ' + getCheckResultText(total_n, diff)
-        end
-        return output
+        return Result.failure(text)
       end
 
       def getCheckResultText(total_n, diff)
