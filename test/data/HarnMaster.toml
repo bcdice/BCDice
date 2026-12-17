@@ -124,6 +124,7 @@ rands = [
 game_system = "HarnMaster"
 input = "SHK12,3"
 output = "ショック判定(ダメージ:3, 耐久力:12) ＞ (11[3,4,4]) ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 4 },
@@ -134,6 +135,7 @@ rands = [
 game_system = "HarnMaster"
 input = "SHK12,3"
 output = "ショック判定(ダメージ:3, 耐久力:12) ＞ (12[4,4,4]) ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 4 },
@@ -144,6 +146,7 @@ rands = [
 game_system = "HarnMaster"
 input = "SHK12,3"
 output = "ショック判定(ダメージ:3, 耐久力:12) ＞ (13[5,4,4]) ＞ 失敗"
+failure = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 4 },
