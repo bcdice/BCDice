@@ -135,7 +135,7 @@ module BCDice
         rollTarget = (target * modify / advancedRoll * (2**luckPoint)).to_i
 
         dice = @randomizer.roll_once(100)
-        resultText, successValue = getRollResultTextAndSuccesValue(dice, advancedRoll, rollTarget, accidentValue, isMuse)
+        resultText, successValue, status = getRollResultTextAndSuccesValue(dice, advancedRoll, rollTarget, accidentValue, isMuse)
 
         resultText += " 達成値：#{successValue}"
 
@@ -154,7 +154,16 @@ module BCDice
         result = "#{rollText}R#{modifyText}(#{complementText})：1D100<=#{rollTarget}#{formulaText} ＞ [#{dice}] #{resultText}"
         result += " 《ミューズ》" if isMuse
 
-        return result
+        case status
+        when :critical
+          return Result.critical(result)
+        when :success
+          return Result.success(result)
+        when :fumble
+          return Result.fumble(result)
+        else
+          return Result.failure(result)
+        end
       end
 
       def get_roll_parameter(accident, advanced, luck, marker, value)
@@ -177,12 +186,12 @@ module BCDice
 
         if dice >= accidentValue
           resultText = "失敗（アクシデント）"
-          return resultText, successValue
+          return resultText, successValue, :fumble
         end
 
         if dice > rollTarget
           resultText = "失敗"
-          return resultText, successValue
+          return resultText, successValue, :failure
         end
 
         dig1 = dice - ((dice / 10).to_i * 10)
@@ -198,7 +207,7 @@ module BCDice
 
         successValue = dice * advancedRoll
 
-        return resultText, successValue
+        return resultText, successValue, isCritical ? :critical : :success
       end
 
       def getFormulaText(target, modify, advancedRoll, luckPoint)
