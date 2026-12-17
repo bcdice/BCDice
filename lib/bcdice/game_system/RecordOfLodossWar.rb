@@ -52,7 +52,17 @@ module BCDice
           result
         ].compact
 
-        return sequence.join(" ＞ ")
+        Result.new.tap do |r|
+          r.text = sequence.join(" ＞ ")
+          r.critical = dice_value < auto_failure && dice_value <= critical
+          if dice_value >= auto_failure
+            r.failure = true
+          elsif r.critical? || dice_value <= 10
+            r.success = true
+          elsif cmd.cmp_op
+            r.condition = dice_value <= cmd.target_number
+          end
+        end
       end
     end
   end

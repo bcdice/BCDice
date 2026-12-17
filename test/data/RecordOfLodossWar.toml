@@ -2,6 +2,7 @@
 game_system = "RecordOfLodossWar"
 input = "LW<=68"
 output = "(1D100<=68) ＞ 100 ＞ 自動失敗(91)"
+failure = true
 rands = [
   { sides = 100, value = 100 },
 ]
@@ -10,6 +11,8 @@ rands = [
 game_system = "RecordOfLodossWar"
 input = "LW<=68"
 output = "(1D100<=68) ＞ 1 ＞ 大成功(7)"
+success = true
+critical = true
 rands = [
   { sides = 100, value = 1 },
 ]
@@ -18,6 +21,7 @@ rands = [
 game_system = "RecordOfLodossWar"
 input = "LW"
 output = "(1D100) ＞ 10 ＞ 自動成功"
+success = true
 rands = [
   { sides = 100, value = 10 },
 ]
@@ -34,6 +38,7 @@ rands = [
 game_system = "RecordOfLodossWar"
 input = "LW"
 output = "(1D100) ＞ 91 ＞ 自動失敗(91)"
+failure = true
 rands = [
   { sides = 100, value = 91 },
 ]
@@ -50,14 +55,34 @@ rands = [
 game_system = "RecordOfLodossWar"
 input = "LWD"
 output = "(1D100) ＞ 51 ＞ 自動失敗(51)"
+failure = true
 rands = [
   { sides = 100, value = 51 },
 ]
 
 [[ test ]]
 game_system = "RecordOfLodossWar"
+input = "LWD<=68"
+output = "(1D100<=68) ＞ 50 ＞ 成功"
+success = true
+rands = [
+  { sides = 100, value = 50 },
+]
+
+[[ test ]]
+game_system = "RecordOfLodossWar"
+input = "LWD<=40"
+output = "(1D100<=40) ＞ 45 ＞ 失敗"
+failure = true
+rands = [
+  { sides = 100, value = 45 },
+]
+
+[[ test ]]
+game_system = "RecordOfLodossWar"
 input = "LW<=51 MurMurChantPrayInvoke!!"
 output = "(1D100<=51) ＞ 25 ＞ 成功"
+success = true
 rands = [
   { sides = 100, value = 25 },
 ]
@@ -66,6 +91,7 @@ rands = [
 game_system = "RecordOfLodossWar"
 input = "LW<=75 ささやきえいしょういのいねんじよ！"
 output = "(1D100<=75) ＞ 81 ＞ 失敗"
+failure = true
 rands = [
   { sides = 100, value = 81 },
 ]
