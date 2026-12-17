@@ -95,7 +95,18 @@ module BCDice
         result = getJudgeReusltText(dice, total, target)
         text += " ＞ #{result}" unless result.empty?
 
-        return text
+        Result.new.tap do |r|
+          r.text = text
+          r.fumble = dice == 2
+          r.critical = dice == 12
+          if r.fumble?
+            r.failure = true
+          elsif r.critical?
+            r.success = true
+          elsif !target.nil?
+            r.condition = total >= target
+          end
+        end
       end
 
       def rollJudgeDice(diceCount)
