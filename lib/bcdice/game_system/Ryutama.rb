@@ -66,7 +66,12 @@ module BCDice
 
         base_text = get_base_text(dice1, dice2, modify, difficulty)
         output = "(#{base_text}) ＞ #{value1_text}#{value2_text}#{modify_text} ＞ #{total}#{result}"
-        return output
+        Result.new.tap do |r|
+          r.text = output
+          r.fumble = famble?(value1, value2)
+          r.critical = !r.fumble? && critical?(value1, value2, dice1, dice2)
+          r.condition = total >= difficulty unless difficulty.nil?
+        end
       end
 
       def get_dice_type(dice1, dice2)
