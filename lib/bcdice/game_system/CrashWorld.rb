@@ -74,6 +74,8 @@ module BCDice
           output = "#{output} ファンブル"
         end
 
+        return Result.fumble(output) if num == 12
+
         return output
       end
     end
