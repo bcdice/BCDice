@@ -71,6 +71,7 @@ rands = [
 game_system = "Illusio"
 input = "5IL3P"
 output = "5D6(Parry:3) ＞ 1,1,1,1,1 ＞ 1,1,1,1,1 ＞ 成功数：5　パリィ失敗"
+failure = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -83,6 +84,7 @@ rands = [
 game_system = "Illusio"
 input = "5IL3P"
 output = "5D6(Parry:3) ＞ 1,2,3,4,5 ＞ 1,2,×,4,5 ＞ パリィ成立！　次の非ダメージ2倍。"
+success = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 2 },

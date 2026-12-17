@@ -69,10 +69,13 @@ module BCDice
         result = "#{dice_count}D6(#{block_text2}:#{block_text}) ＞ #{dice_text} ＞ #{result_text} ＞ "
         return "#{result}成功数：#{success}" unless is_parry
 
-        if success < dice_count
-          "#{result}パリィ成立！　次の非ダメージ2倍。"
-        else
-          "#{result}成功数：#{success}　パリィ失敗"
+        Result.new.tap do |r|
+          r.text = if success < dice_count
+                     "#{result}パリィ成立！　次の非ダメージ2倍。"
+                   else
+                     "#{result}成功数：#{success}　パリィ失敗"
+                   end
+          r.condition = success < dice_count
         end
       end
     end
