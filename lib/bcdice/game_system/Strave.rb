@@ -97,7 +97,11 @@ module BCDice
           end
         end
 
-        return result
+        return result if isDamage
+
+        Result.new(result).tap do |r|
+          r.condition = successCount > 0
+        end
       end
 
       def get_affiliation_table

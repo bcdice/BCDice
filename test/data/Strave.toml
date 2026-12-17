@@ -2,6 +2,7 @@
 game_system = "Strave"
 input = "MP6"
 output = "(2D10<=6) ＞ 1,1 ＞ 【成功】"
+success = true
 rands = [
   { sides = 10, value = 1 },
   { sides = 10, value = 1 },
@@ -11,6 +12,7 @@ rands = [
 game_system = "Strave"
 input = "MP6"
 output = "(2D10<=6) ＞ 1,10 ＞ 【成功】"
+success = true
 rands = [
   { sides = 10, value = 1 },
   { sides = 10, value = 10 },
@@ -20,6 +22,7 @@ rands = [
 game_system = "Strave"
 input = "MP6"
 output = "(2D10<=6) ＞ 10,10 ＞ 【失敗】"
+failure = true
 rands = [
   { sides = 10, value = 10 },
   { sides = 10, value = 10 },
@@ -29,6 +32,7 @@ rands = [
 game_system = "Strave"
 input = "MP0"
 output = "(2D10<=1) ＞ 1,10 ＞ 【成功】"
+success = true
 rands = [
   { sides = 10, value = 1 },
   { sides = 10, value = 10 },
@@ -38,6 +42,7 @@ rands = [
 game_system = "Strave"
 input = "MP11"
 output = "(2D10<=10) ＞ 1,10 ＞ 【成功】"
+success = true
 rands = [
   { sides = 10, value = 1 },
   { sides = 10, value = 10 },
