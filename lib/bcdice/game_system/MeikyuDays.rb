@@ -103,13 +103,22 @@ module BCDice
           output = "(#{string}) ＞ #{total_n}"
         end
 
+        judge_result = nil
         if signOfInequality != "" # 成功度判定処理
           cmp_op = Normalize.comparison_operator(signOfInequality)
-          result = result_2d6(total_n, dice_now, dice_num, cmp_op, diff)
-          output += " ＞ #{result.text}" if result
+          judge_result = result_2d6(total_n, dice_now, dice_num, cmp_op, diff)
+          output += " ＞ #{judge_result.text}" if judge_result
         end
 
-        return output
+        return Result.new.tap do |r|
+          r.text = output
+          if judge_result
+            r.success = judge_result.success?
+            r.failure = judge_result.failure?
+            r.critical = judge_result.critical?
+            r.fumble = judge_result.fumble?
+          end
+        end
       end
 
       ####################           迷宮デイズ          ########################

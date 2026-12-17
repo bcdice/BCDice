@@ -356,6 +356,7 @@ rands = [
 game_system = "MeikyuDays"
 input = "4MD+1>=8"
 output = "(4R6+1>=8) ＞ 11[1,1,5,6]+1 ＞ 12 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 5 },
@@ -367,6 +368,7 @@ rands = [
 game_system = "MeikyuDays"
 input = "4MD+1>=8"
 output = "(4R6+1>=8) ＞ 11[4,5,5,6]+1 ＞ 12 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 6 },
@@ -378,6 +380,7 @@ rands = [
 game_system = "MeikyuDays"
 input = "4MD+1>=8"
 output = "(4R6+1>=8) ＞ 7[1,1,2,5]+1 ＞ 8 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 5 },
@@ -389,6 +392,7 @@ rands = [
 game_system = "MeikyuDays"
 input = "4MD+1>=8"
 output = "(4R6+1>=8) ＞ 10[1,2,5,5]+1 ＞ 11 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 1 },
@@ -400,6 +404,7 @@ rands = [
 game_system = "MeikyuDays"
 input = "4MD+1>=8"
 output = "(4R6+1>=8) ＞ 11[2,3,5,6]+1 ＞ 12 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 3 },
@@ -411,6 +416,7 @@ rands = [
 game_system = "MeikyuDays"
 input = "4MD+1>=8"
 output = "(4R6+1>=8) ＞ 8[1,2,3,5]+1 ＞ 9 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 3 },
@@ -422,6 +428,7 @@ rands = [
 game_system = "MeikyuDays"
 input = "4MD+1>=8"
 output = "(4R6+1>=8) ＞ 9[1,2,3,6]+1 ＞ 10 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 6 },
@@ -433,6 +440,7 @@ rands = [
 game_system = "MeikyuDays"
 input = "4MD+1>=8"
 output = "(4R6+1>=8) ＞ 10[4,5,5,5]+1 ＞ 11 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 5 },
@@ -444,6 +452,7 @@ rands = [
 game_system = "MeikyuDays"
 input = "4MD+1>=8"
 output = "(4R6+1>=8) ＞ 9[1,2,4,5]+1 ＞ 10 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 2 },
@@ -455,11 +464,44 @@ rands = [
 game_system = "MeikyuDays"
 input = "4MD+1>=8"
 output = "(4R6+1>=8) ＞ 10[2,3,4,6]+1 ＞ 11 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 6 },
   { sides = 6, value = 3 },
   { sides = 6, value = 4 },
+]
+
+[[ test ]]
+game_system = "MeikyuDays"
+input = "2MD>=7"
+output = "(2R6>=7) ＞ 12[6,6] ＞ 12 ＞ 絶対成功"
+success = true
+critical = true
+rands = [
+  { sides = 6, value = 6 },
+  { sides = 6, value = 6 },
+]
+
+[[ test ]]
+game_system = "MeikyuDays"
+input = "2MD>=7"
+output = "(2R6>=7) ＞ 6[2,4] ＞ 6 ＞ 失敗"
+failure = true
+rands = [
+  { sides = 6, value = 4 },
+  { sides = 6, value = 2 },
+]
+
+[[ test ]]
+game_system = "MeikyuDays"
+input = "2MD>=7"
+output = "(2R6>=7) ＞ 2[1,1] ＞ 2 ＞ 絶対失敗"
+failure = true
+fumble = true
+rands = [
+  { sides = 6, value = 1 },
+  { sides = 6, value = 1 },
 ]
 
 [[ test ]]
