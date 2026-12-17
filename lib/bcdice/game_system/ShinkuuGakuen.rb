@@ -75,7 +75,16 @@ module BCDice
 
         debug("check_1D100 result", result)
 
-        return result
+        return Result.new.tap do |r|
+          r.text = result
+          first = diceList.first
+          if first && first <= 9
+            r.fumble = true
+            r.failure = true
+          elsif !diff.nil? && !(first == 10 && !weaponTable)
+            r.condition = allTotal >= diff.to_i
+          end
+        end
       end
 
       def getJudgeDiceList
