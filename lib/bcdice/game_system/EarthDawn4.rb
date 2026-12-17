@@ -59,7 +59,9 @@ module BCDice
 
         output = "#{stepText}>=#{targetNumber} ＞ #{calcText} ＞ #{stepTotal} ＞ #{successText}"
 
-        return output
+        Result.new(output).tap do |r|
+          r.condition = !@isFailed && stepTotal >= targetNumber
+        end
       end
 
       def getStepResultInfos(str)
