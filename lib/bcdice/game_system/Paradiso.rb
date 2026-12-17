@@ -104,7 +104,18 @@ module BCDice
 
         text = "(#{number}D20 目標値#{target}) ＞ (#{dicetext}) ＞ #{result}"
 
-        return text
+        Result.new.tap do |r|
+          r.text = text
+          r.critical = crit_flg
+          r.fumble = !crit_flg && fumb_flg
+          if crit_flg
+            r.success = true
+          elsif fumb_flg
+            r.failure = true
+          else
+            r.condition = succ_flg
+          end
+        end
       end
 
       # ダメージチェック　DCa[20,30]
