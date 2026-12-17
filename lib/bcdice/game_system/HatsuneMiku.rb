@@ -111,7 +111,21 @@ module BCDice
           message += "\n" + texts.join("\n")
         end
 
-        return message
+        Result.new.tap do |r|
+          r.text = message
+          if diceList.length <= 1
+            r.fumble = dice == 1
+            r.critical = !r.fumble? && dice >= specialNum
+            if r.fumble?
+              r.failure = true
+            elsif r.critical?
+              r.success = true
+            else
+              cmp_op = Normalize.comparison_operator(signOfInequality)
+              r.condition = total.send(cmp_op, target)
+            end
+          end
+        end
       end
 
       def getChangedModifyText(text)
