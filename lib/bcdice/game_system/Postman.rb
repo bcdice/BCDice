@@ -123,6 +123,18 @@ module BCDice
         text += "#{operatorText}#{target} " if target > 0
         text += resultText.to_s
 
+        if criticalCount >= 2
+          return Result.critical(text)
+        elsif dice == diceCount
+          return Result.fumble(text)
+        elsif type != ''
+          success = type == '>' ? result > target : result >= target
+          return Result.new.tap do |r|
+            r.text = text
+            r.condition = success
+          end
+        end
+
         return text
       end
 
