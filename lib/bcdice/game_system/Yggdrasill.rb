@@ -230,7 +230,9 @@ module BCDice
             "気絶【#{fell}R行動不能】"
           end
 
-        "気絶判定 ＞ #{dice} ＞ #{result}"
+        Result.new("気絶判定 ＞ #{dice} ＞ #{result}").tap do |r|
+          r.condition = dice.even?
+        end
       end
 
       def roll_cond(command)
@@ -253,7 +255,9 @@ module BCDice
         dice = @randomizer.roll_once(6)
         result = dice.even? ? "成功" : "失敗"
 
-        "(GUKI) ＞ #{dice} ＞ #{result}"
+        Result.new("(GUKI) ＞ #{dice} ＞ #{result}").tap do |r|
+          r.condition = dice.even?
+        end
       end
 
       def roll_cont(command)
@@ -276,7 +280,9 @@ module BCDice
             "発動成功"
           end
 
-        "オールレンジ判定 ＞ #{dice} ＞ #{text}"
+        Result.new("オールレンジ判定 ＞ #{dice} ＞ #{text}").tap do |r|
+          r.condition = dice != 1
+        end
       end
 
       def roll_pafe(command)
@@ -290,7 +296,9 @@ module BCDice
             "発動成功"
           end
 
-        "発動ロール ＞ #{dice} ＞ #{text}"
+        Result.new("発動ロール ＞ #{dice} ＞ #{text}").tap do |r|
+          r.condition = dice != 1
+        end
       end
 
       class YggTable < DiceTable::Table
