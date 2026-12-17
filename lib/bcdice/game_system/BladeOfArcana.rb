@@ -229,7 +229,18 @@ module BCDice
         else
           text += '成功'
         end
-        return text
+        Result.new.tap do |r|
+          r.text = text
+          r.fumble = value >= fumble
+          r.critical = !r.fumble? && value <= critical
+          if r.fumble?
+            r.failure = true
+          elsif r.critical?
+            r.success = true
+          else
+            r.condition = value <= judgment
+          end
+        end
       end
 
       def tableText(title, table, sign = '')
