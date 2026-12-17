@@ -97,22 +97,19 @@ module BCDice
           output = "(#{string}) ＞ #{output}"
         end
         # 成功度判定
-        judge_result = nil
         if dice_now <= fumble
           output += " ＞ ファンブル"
-          judge_result = Result.fumble(output)
+          return Result.fumble(output)
         elsif dice_now >= crit
           output += " ＞ クリティカル ＞ " + get_hit_level_table(big_dice) + "(ダメージ+10) ＞ [#{dice_loc}]#{get_hit_location_table(dice_loc)}"
-          judge_result = Result.critical(output)
+          return Result.critical(output)
         elsif total_n >= diff
           output += " ＞ 成功 ＞ " + get_hit_level_table(big_dice) + " ＞ [#{dice_loc}]#{get_hit_location_table(dice_loc)}"
-          judge_result = Result.success(output)
+          return Result.success(output)
         else
           output += " ＞ 失敗"
-          judge_result = Result.failure(output)
+          return Result.failure(output)
         end
-
-        return judge_result
       end
 
       def eval_game_system_specific_command(command)
