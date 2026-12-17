@@ -223,3 +223,59 @@ output = "FT(5) ＞ 1点のダメージ（軽減無効）を受ける。"
 rands = [
   { sides = 12, value = 5 },
 ]
+
+[[ test ]]
+game_system = "WoW"
+input = "GGB"
+output = "ランダムギフトガチャ B-1 ＞ 百科全書"
+rands = [
+  { sides = 12, value = 1 },
+]
+
+[[ test ]]
+game_system = "WoW"
+input = "GGC"
+output = "ランダムギフトガチャ C-1 ＞ 慈愛"
+rands = [
+  { sides = 12, value = 1 },
+]
+
+[[ test ]]
+game_system = "WoW"
+input = "GGD"
+output = "ランダムギフトガチャ D-1 ＞ 転禍為福"
+rands = [
+  { sides = 12, value = 1 },
+]
+
+[[ test ]]
+game_system = "WoW"
+input = "GGE"
+output = "ランダムギフトガチャ E-1 ＞ ゴッドハンド"
+rands = [
+  { sides = 12, value = 1 },
+]
+
+[[ test ]]
+game_system = "WoW"
+input = "GGF"
+output = "ランダムギフトガチャ F-1 ＞ 叱咤激励"
+rands = [
+  { sides = 12, value = 1 },
+]
+
+[[ test ]]
+game_system = "WoW"
+input = "GGG"
+output = "ランダムギフトガチャ G-1 ＞ ヒット＆アウェイ"
+rands = [
+  { sides = 12, value = 1 },
+]
+
+[[ test ]]
+game_system = "WoW"
+input = "GGH"
+output = "ランダムギフトガチャ H-1 ＞ 怒髪天"
+rands = [
+  { sides = 12, value = 1 },
+]
