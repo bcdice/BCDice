@@ -133,7 +133,18 @@ module BCDice
         skillText += "［重撃］" if isHeavyAttack
         result += " #{skillText}" if skillText != ""
 
-        return result
+        Result.new.tap do |r|
+          r.text = result
+          r.critical = isCritical
+          r.fumble = isFumble
+          if target > 0
+            r.condition = isCritical || total >= target
+          elsif isCritical
+            r.success = true
+          elsif isFumble
+            r.failure = true
+          end
+        end
       end
 
       def get_value(text)
