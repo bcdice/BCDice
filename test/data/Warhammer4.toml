@@ -200,6 +200,8 @@ rands = [
 game_system = "Warhammer4"
 input = "WH10       # 戦闘用コマンドによるクリティカル・ファンブルの表示テスト"
 output = "(WH10) ＞ 22 ＞ 失敗(SL-1) ＞ 小失敗 ＞ ファンブル"
+failure = true
+fumble = true
 rands = [
   { sides = 100, value = 22 }
 ]
@@ -208,6 +210,8 @@ rands = [
 game_system = "Warhammer4"
 input = "WH10"
 output = "(WH10) ＞ 99 ＞ 自動失敗(SL-8) ＞ 超大失敗 ＞ ファンブル"
+failure = true
+fumble = true
 rands = [
   { sides = 100, value = 99 }
 ]
@@ -216,6 +220,8 @@ rands = [
 game_system = "Warhammer4"
 input = "WH90       # クリティカル時に命中部位が表示抑制されているか？"
 output = "(WH90) ＞ 55 ＞ 成功(SL+4) ＞ 大成功 ＞ クリティカル"
+success = true
+critical = true
 rands = [
   { sides = 100, value = 55 }
 ]
@@ -224,6 +230,7 @@ rands = [
 game_system = "Warhammer4"
 input = "WH90       # 戦闘用コマンドの成功時に命中部位が表示されるか？"
 output = "(WH90) ＞ 70 ＞ 成功(SL+2) ＞ 成功 ＞ 頭部"
+success = true
 rands = [
   { sides = 100, value = 70 }
 ]
@@ -232,6 +239,7 @@ rands = [
 game_system = "Warhammer4"
 input = "WH90"
 output = "(WH90) ＞ 32 ＞ 成功(SL+6) ＞ 超大成功 ＞ 左腕(逆腕)"
+success = true
 rands = [
   { sides = 100, value = 32 }
 ]
@@ -240,6 +248,7 @@ rands = [
 game_system = "Warhammer4"
 input = "WH90"
 output = "(WH90) ＞ 62 ＞ 成功(SL+3) ＞ 成功 ＞ 右腕(利腕)"
+success = true
 rands = [
   { sides = 100, value = 62 }
 ]
@@ -248,6 +257,7 @@ rands = [
 game_system = "Warhammer4"
 input = "WH90"
 output = "(WH90) ＞ 47 ＞ 成功(SL+5) ＞ 大成功 ＞ 胴体"
+success = true
 rands = [
   { sides = 100, value = 47 }
 ]
@@ -256,6 +266,7 @@ rands = [
 game_system = "Warhammer4"
 input = "WH90"
 output = "(WH90) ＞ 28 ＞ 成功(SL+7) ＞ 超大成功 ＞ 左脚"
+success = true
 rands = [
   { sides = 100, value = 28 }
 ]
@@ -264,6 +275,7 @@ rands = [
 game_system = "Warhammer4"
 input = "WH90"
 output = "(WH90) ＞ 19 ＞ 成功(SL+8) ＞ 超大成功 ＞ 右脚"
+success = true
 rands = [
   { sides = 100, value = 19 }
 ]
@@ -272,6 +284,7 @@ rands = [
 game_system = "Warhammer4"
 input = "WH60       # 戦闘用コマンドの失敗時に命中部位が表示されるか？"
 output = "(WH60) ＞ 70 ＞ 失敗(SL-1) ＞ 小失敗 ＞ (頭部)"
+failure = true
 rands = [
   { sides = 100, value = 70 }
 ]
