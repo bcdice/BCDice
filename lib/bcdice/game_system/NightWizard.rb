@@ -56,7 +56,12 @@ module BCDice
           total.to_s,
           result,
         ].compact
-        return sequence.join(" ＞ ")
+        Result.new.tap do |r|
+          r.text = sequence.join(" ＞ ")
+          r.critical = status == "クリティカル"
+          r.fumble = status == "ファンブル"
+          r.condition = total.send(cmd.cmp_op, cmd.target_number) if cmd.cmp_op
+        end
       end
 
       private

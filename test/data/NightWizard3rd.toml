@@ -2,6 +2,7 @@
 game_system = "NightWizard3rd"
 input = "0nw+5@8#6+3"
 output = "(NW+5@8#6+3) ＞ 8-10[5,1] ＞ ファンブル ＞ -2"
+fumble = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 1 },
@@ -20,6 +21,7 @@ rands = [
 game_system = "NightWizard3rd"
 input = "0nw+5@8#6+3"
 output = "(NW+5@8#6+3) ＞ 8+10[5,3]+7[5,2] ＞ クリティカル ＞ 25"
+critical = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 3 },
