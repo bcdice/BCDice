@@ -178,13 +178,22 @@ module BCDice
           output = "(#{string}) ＞ #{total_n}"
         end
 
+        judge_result = nil
         if signOfInequality != "" # 成功度判定処理
           cmp_op = Normalize.comparison_operator(signOfInequality)
-          output += result_2d6_text(total_n, dice_now, cmp_op, diff)
+          judge_result = result_nd6_only(total_n, dice_now, cmp_op, diff)
+          output += " ＞ #{judge_result.text}" if judge_result
           output += kiryoku_result(total_n, dice_list, diff)
         end
-
-        return output
+        return Result.new.tap do |r|
+          r.text = output
+          if judge_result
+            r.success = judge_result.success?
+            r.failure = judge_result.failure?
+            r.critical = judge_result.critical?
+            r.fumble = judge_result.fumble?
+          end
+        end
       end
 
       def eval_game_system_specific_command(command)
