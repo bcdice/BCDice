@@ -150,7 +150,12 @@ MESSAGETEXT
           result_r(dice_total, total)
         ]
 
-        return sequence.join(' ＞ ')
+        Result.new.tap do |r|
+          r.text = sequence.join(' ＞ ')
+          r.fumble = dice_total <= @fumble
+          r.critical = !r.fumble? && dice_total >= @critical
+          r.condition = total >= @cmd.target_number if @cmd.cmp_op == :>=
+        end
       end
 
       def expr_r()
