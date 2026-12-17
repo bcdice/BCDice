@@ -2,6 +2,8 @@
 game_system = "BBN"
 input = "1BN クリティカル"
 output = "(1BN) ＞ 6[6] ＞ 6 ＞ クリティカル！ ＞ 6+4[4] ＞ 10"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 4 },
@@ -11,6 +13,8 @@ rands = [
 game_system = "BBN"
 input = "1BN ファンブル"
 output = "(1BN) ＞ 1[1] ＞ 1 ＞ ファンブル！"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 1 },
 ]
@@ -27,6 +31,8 @@ rands = [
 game_system = "BBN"
 input = "2BN クリティカル"
 output = "(2BN) ＞ 12[6,6] ＞ 12 ＞ クリティカル！ ＞ 12+2[1,1] ＞ 14"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
@@ -47,6 +53,8 @@ rands = [
 game_system = "BBN"
 input = "2BN ファンブル"
 output = "(2BN) ＞ 2[1,1] ＞ 2 ＞ ファンブル！"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -65,6 +73,8 @@ rands = [
 game_system = "BBN"
 input = "3BN クリティカル"
 output = "(3BN) ＞ 13[6,6,1] ＞ 13 ＞ クリティカル！ ＞ 13+2[1,1] ＞ 15"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
@@ -77,6 +87,8 @@ rands = [
 game_system = "BBN"
 input = "3BN ファンブル"
 output = "(3BN) ＞ 8[6,1,1] ＞ 8 ＞ ファンブル！"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 1 },
@@ -97,6 +109,8 @@ rands = [
 game_system = "BBN"
 input = "4BN クリティカル"
 output = "(4BN) ＞ 21[6,6,4,5] ＞ 21 ＞ クリティカル！ ＞ 21+5[2,3] ＞ 26"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
@@ -110,6 +124,8 @@ rands = [
 game_system = "BBN"
 input = "4BN ファンブル"
 output = "(4BN) ＞ 11[1,1,4,5] ＞ 11 ＞ ファンブル！"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -132,6 +148,8 @@ rands = [
 game_system = "BBN"
 input = "4BN クリティカルとファンブルはクリティカルが優先"
 output = "(4BN) ＞ 14[6,6,1,1] ＞ 14 ＞ クリティカル！ ＞ 14+6[2,4] ＞ 20"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
@@ -145,6 +163,8 @@ rands = [
 game_system = "BBN"
 input = "2BN 追加クリティカル1回"
 output = "(2BN) ＞ 12[6,6] ＞ 12 ＞ クリティカル！ ＞ 12+7[6,1] ＞ 追加クリティカル！ ＞ 19+1[1] ＞ 20"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
@@ -157,6 +177,8 @@ rands = [
 game_system = "BBN"
 input = "2BN 追加クリティカル1回"
 output = "(2BN) ＞ 12[6,6] ＞ 12 ＞ クリティカル！ ＞ 12+12[6,6] ＞ 追加クリティカル！ ＞ 24+2[1,1] ＞ 26"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
@@ -170,6 +192,8 @@ rands = [
 game_system = "BBN"
 input = "2BN 追加クリティカル3回"
 output = "(2BN) ＞ 12[6,6] ＞ 12 ＞ クリティカル！ ＞ 12+7[6,1] ＞ 追加クリティカル！ ＞ 19+6[6] ＞ 追加クリティカル！ ＞ 25+6[6] ＞ 追加クリティカル！ ＞ 31+1[1] ＞ 32"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
@@ -184,6 +208,8 @@ rands = [
 game_system = "BBN"
 input = "2BN[-1]"
 output = "(2BN[-1]) ＞ 8[6,2] ＞ 8 ＞ クリティカル！ ＞ 8+2[2] ＞ 10"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 2 },
@@ -194,6 +220,8 @@ rands = [
 game_system = "BBN"
 input = "2BN[1,-1]"
 output = "(2BN[1,-1]) ＞ 6[5,1] ＞ 6 ＞ ファンブル！"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 1 },
@@ -203,6 +231,8 @@ rands = [
 game_system = "BBN"
 input = "2BN[,-1]"
 output = "(2BN[,-1]) ＞ 6[5,1] ＞ 6 ＞ ファンブル！"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 1 },
@@ -223,6 +253,8 @@ rands = [
 game_system = "BBN"
 input = "4BN[1,1] クリティカル"
 output = "(4BN[1,1]) ＞ 19[6,6,6,1] ＞ 19 ＞ クリティカル！ ＞ 19+6[4,1,1] ＞ 25"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
@@ -237,6 +269,8 @@ rands = [
 game_system = "BBN"
 input = "4BN[1,2] ファンブル"
 output = "(4BN[1,2]) ＞ 4[1,1,1,1] ＞ 4 ＞ ファンブル！"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -248,6 +282,8 @@ rands = [
 game_system = "BBN"
 input = "1BN 無限ループ防止のため追加クリティカルは10回まで"
 output = "(1BN) ＞ 6[6] ＞ 6 ＞ クリティカル！ ＞ 6+6[6] ＞ 追加クリティカル！ ＞ 12+6[6] ＞ 追加クリティカル！ ＞ 18+6[6] ＞ 追加クリティカル！ ＞ 24+6[6] ＞ 追加クリティカル！ ＞ 30+6[6] ＞ 追加クリティカル！ ＞ 36+6[6] ＞ 追加クリティカル！ ＞ 42+6[6] ＞ 追加クリティカル！ ＞ 48+6[6] ＞ 追加クリティカル！ ＞ 54+6[6] ＞ 追加クリティカル！ ＞ 60+6[6] ＞ 追加クリティカル！ ＞ 無限ループ防止のため中断 ＞ 66"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
@@ -266,6 +302,7 @@ rands = [
 game_system = "BBN"
 input = "3BN+3>=10[-1,-1]"
 output = "(3BN+3>=10[-1,-1]) ＞ 7[2,3,2]+3 ＞ 10 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -276,6 +313,7 @@ rands = [
 game_system = "BBN"
 input = "3BN+3>=10[-1,-1]"
 output = "(3BN+3>=10[-1,-1]) ＞ 6[2,2,2]+3 ＞ 9 ＞ 失敗"
+failure = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 2 },
@@ -286,6 +324,8 @@ rands = [
 game_system = "BBN"
 input = "3BN-2>=10[-1,-1] クリティカルによって成功"
 output = "(3BN-2>=10[-1,-1]) ＞ 8[6,1,1]-2 ＞ 6 ＞ クリティカル！ ＞ 6+5[5] ＞ 11 ＞ 成功"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 1 },
@@ -297,6 +337,8 @@ rands = [
 game_system = "BBN"
 input = "3BN-2>=10[-1,-1] クリティカルしたけど失敗"
 output = "(3BN-2>=10[-1,-1]) ＞ 8[6,1,1]-2 ＞ 6 ＞ クリティカル！ ＞ 6+2[2] ＞ 8 ＞ 失敗"
+failure = true
+critical = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 1 },
@@ -308,6 +350,8 @@ rands = [
 game_system = "BBN"
 input = "3BN+3>=10[-1,-1] 目標値は超えてるけどファンブル"
 output = "(3BN+3>=10[-1,-1]) ＞ 11[1,5,5]+3 ＞ 14 ＞ ファンブル！"
+success = true
+fumble = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 5 },

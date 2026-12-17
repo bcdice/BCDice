@@ -46,15 +46,28 @@ module BCDice
         ]
 
         # クリティカルとファンブルが同時に発生した時にはクリティカルが優先
+        final_total = total
         if critical_?(dice_list)
-          sequence.push("クリティカル！", *additional_roll(dice_list.count(6), total))
+          additional_sequence, final_total = additional_roll(dice_list.count(6), total)
+          sequence.push("クリティカル！", *additional_sequence)
         elsif fumble_?(dice_list)
           sequence.push("ファンブル！")
         elsif @difficulty
           sequence.push(total >= @difficulty ? "成功" : "失敗")
         end
 
-        return sequence.join(" ＞ ")
+        Result.new.tap do |r|
+          r.text = sequence.join(" ＞ ")
+          r.critical = critical_?(dice_list)
+          r.fumble = !r.critical? && fumble_?(dice_list)
+          if @difficulty
+            r.condition = final_total >= @difficulty
+          elsif r.critical?
+            r.success = true
+          elsif r.fumble?
+            r.failure = true
+          end
+        end
       end
 
       private
@@ -138,7 +151,7 @@ module BCDice
           sequence.push(total >= @difficulty ? "成功" : "失敗")
         end
 
-        return sequence
+        return sequence, total
       end
     end
   end
