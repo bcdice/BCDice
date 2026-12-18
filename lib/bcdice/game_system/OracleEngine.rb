@@ -82,7 +82,12 @@ MESSAGETEXT
           result_clutch(dice_list.last)
         ]
 
-        return sequence.join(' ＞ ')
+        output = sequence.join(' ＞ ')
+        return output if @cmd.cmp_op != :>=
+
+        Result.new(output).tap do |r|
+          r.condition = dice_list.last >= @cmd.target_number
+        end
       end
 
       def expr_clutch()
