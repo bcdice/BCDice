@@ -110,6 +110,9 @@ module BCDice
           dice_str = dice_list.join(",")
           expr = "#{total}[#{dice_str}]#{explicit_sign corr}"
           crit = critical(total)
+          is_critical = total == 12
+          is_fumble = total == 2
+
           sequence = [parentheses(dice_command), expr, crit, total + corr].compact
         when /\AFD/
           # 武器防具ロール
@@ -140,10 +143,10 @@ module BCDice
         end
 
         result = sequence.join(' ＞ ')
-        return result if condition.nil?
+        return result if condition.nil? && !is_critical && !is_fumble
 
         Result.new(result).tap do |r|
-          r.condition = condition
+          r.condition = condition unless condition.nil?
           r.critical = is_critical
           r.fumble = is_fumble
         end
