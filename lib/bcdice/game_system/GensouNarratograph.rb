@@ -39,7 +39,7 @@ module BCDice
       register_prefix('\d+GN>=\d+', TABLES.keys)
 
       def eval_game_system_specific_command(command)
-        return roll_gn(command) || roll_tables(command, TABLES)
+        roll_gn(command) || roll_tables(command, TABLES)
       end
 
       private
@@ -55,16 +55,18 @@ module BCDice
 
         result =
           if dice_list.count(6) >= 1
-            "スペシャル"
+            Result.critical("スペシャル")
           elsif dice_list.count(1) == times
-            "ファンブル"
+            Result.fumble("ファンブル")
           elsif dice_list.count { |dice| dice >= target } >= 1
-            "成功"
+            Result.success("成功")
           else
-            "失敗"
+            Result.failure("失敗")
           end
 
-        return "(#{command}) ＞ [#{dice_list.join(', ')}] ＞ #{result}"
+        result.text = "(#{command}) ＞ [#{dice_list.join(', ')}] ＞ #{result.text}"
+
+        return result
       end
     end
   end
