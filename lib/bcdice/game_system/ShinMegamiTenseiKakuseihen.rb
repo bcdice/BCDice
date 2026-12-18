@@ -20,9 +20,10 @@ module BCDice
       INFO_MESSAGE_TEXT
 
       # ゲーム別成功度判定(1d100)
-      def check_1D100(total, dice_total, cmp_op, target)
-        return '' if target == '?'
-        return '' unless cmp_op == :<=
+      # ゲーム別成功度判定(1d100)
+      def result_1d100(total, dice_total, cmp_op, target)
+        return nil if target == '?'
+        return nil unless cmp_op == :<=
 
         dice1, dice2 = split_tens(dice_total)
 
@@ -32,14 +33,25 @@ module BCDice
         # ゾロ目
         isRepdigit = (dice1 == dice2)
 
-        result = " ＞ スワップ"
-        result += getCheckResultText(target, [total1, total2].min, isRepdigit)
-        result += "／通常"
-        result += getCheckResultText(target, total % 100, isRepdigit)
-        result += "／逆スワップ"
-        result += getCheckResultText(target, [total1, total2].max, isRepdigit)
+        branch_totals = [[total1, total2].min, total % 100, [total1, total2].max]
+        branch_results = branch_totals.map { |branch_total| getCheckResult(target, branch_total, isRepdigit) }
 
-        return result
+        result = "スワップ"
+        result += getCheckResultText(target, branch_totals[0], isRepdigit)
+        result += "／通常"
+        result += getCheckResultText(target, branch_totals[1], isRepdigit)
+        result += "／逆スワップ"
+        result += getCheckResultText(target, branch_totals[2], isRepdigit)
+
+        Result.new(result).tap do |r|
+          if branch_results.all? { |branch_result| ["成功", "絶対成功"].include?(branch_result) }
+            r.success = true
+            r.critical = branch_results.all? { |branch_result| branch_result == "絶対成功" }
+          elsif branch_results.all? { |branch_result| ["失敗", "絶対失敗"].include?(branch_result) }
+            r.failure = true
+            r.fumble = branch_results.all? { |branch_result| branch_result == "絶対失敗" }
+          end
+        end
       end
 
       def split_tens(value)
