@@ -144,7 +144,11 @@ module BCDice
         result = " ＞ #{resultStr(achievement, volition, '>=', false, false)}"
         luck_str = luck == 0 ? "" : "+#{luck}"
 
-        return "祈念(2d6#{luck_str}) ＞ #{total}[#{diceText}]#{luck_str} ＞ #{achievement}#{result}, 因果点：#{volition}点 → #{volition + 1}点"
+        output = "祈念(2d6#{luck_str}) ＞ #{total}[#{diceText}]#{luck_str} ＞ #{achievement}#{result}, 因果点：#{volition}点 → #{volition + 1}点"
+
+        Result.new(output).tap do |r|
+          r.condition = achievement >= volition
+        end
       end
 
       def damageBonus(command)
