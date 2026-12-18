@@ -89,12 +89,14 @@ module BCDice
           message += "#{total}:#{result}"
         else
           texts = []
+          branch_results = []
           diceList.each_with_index do |pickup_dice, index|
             rests = diceList.clone
             rests.delete_at(index)
             dice = rests.max
             total = dice + modify
             result = check_success(total, dice, signOfInequality, target, specialNum)
+            branch_results << result
 
             colorList = [
               translate('HatsuneMiku.color_black'),
@@ -123,6 +125,17 @@ module BCDice
             else
               cmp_op = Normalize.comparison_operator(signOfInequality)
               r.condition = total.send(cmp_op, target)
+            end
+          else
+            success_results = [translate('success'), translate('HatsuneMiku.special')]
+            failure_results = [translate('failure'), translate('fumble')]
+
+            if branch_results.all? { |branch_result| success_results.include?(branch_result) }
+              r.success = true
+              r.critical = branch_results.all? { |branch_result| branch_result == translate('HatsuneMiku.special') }
+            elsif branch_results.all? { |branch_result| failure_results.include?(branch_result) }
+              r.failure = true
+              r.fumble = branch_results.all? { |branch_result| branch_result == translate('fumble') }
             end
           end
         end

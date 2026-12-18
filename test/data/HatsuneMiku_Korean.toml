@@ -29,6 +29,7 @@ rands = [
 game_system = "HatsuneMiku:Korean"
 input = "R6"
 output = "(R6>=4) ＞ [2,2,3,3,5,5] ＞ \n　음색에 2(적)를 취득한 경우 5:성공\n　음색에 3(청)를 취득한 경우 5:성공\n　음색에 5(백)를 취득한 경우 5:성공"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 5 },
@@ -89,6 +90,7 @@ rands = [
 game_system = "HatsuneMiku:Korean"
 input = "RB+,+1"
 output = "(RB+1+1>=4) ＞ [2,5]+1+1 ＞ \n　음색에 2(적)를 취득한 경우 7:성공\n　음색에 5(백)를 취득한 경우 4:성공"
+success = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 2 },
@@ -179,6 +181,7 @@ rands = [
 game_system = "HatsuneMiku:Korean"
 input = "RA-1"
 output = "(RA-1>=4) ＞ [1,5,6]-1 ＞ \n　음색에 1(흑)를 취득한 경우 5:스페셜\n　음색에 5(백)를 취득한 경우 5:스페셜\n　음색에 6(임의)를 취득한 경우 4:성공"
+success = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 5 },
@@ -189,6 +192,7 @@ rands = [
 game_system = "HatsuneMiku:Korean"
 input = "RS"
 output = "(RS>=4) ＞ [1,2,5,6] ＞ \n　음색에 1(흑)를 취득한 경우 6:스페셜\n　음색에 2(적)를 취득한 경우 6:스페셜\n　음색에 5(백)를 취득한 경우 6:스페셜\n　음색에 6(임의)를 취득한 경우 5:성공"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 1 },
@@ -219,6 +223,7 @@ rands = [
 game_system = "HatsuneMiku:Korean"
 input = "RB+2@5"
 output = "(RB+2@5>=4) ＞ [2,5]+2 ＞ \n　음색에 2(적)를 취득한 경우 7:스페셜\n　음색에 5(백)를 취득한 경우 4:성공"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 5 },
@@ -257,6 +262,7 @@ rands = [
 game_system = "HatsuneMiku:Korean"
 input = "RS"
 output = "(RS>=4) ＞ [2,3,5,5] ＞ \n　음색에 2(적)를 취득한 경우 5:성공\n　음색에 3(청)를 취득한 경우 5:성공\n　음색에 5(백)를 취득한 경우 5:성공"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 5 },

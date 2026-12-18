@@ -29,6 +29,7 @@ rands = [
 game_system = "HatsuneMiku"
 input = "R6"
 output = "(R6>=4) ＞ [2,2,3,3,5,5] ＞ \n　ネイロに2(赤)を取得した場合 5:成功\n　ネイロに3(青)を取得した場合 5:成功\n　ネイロに5(白)を取得した場合 5:成功"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 5 },
@@ -89,6 +90,7 @@ rands = [
 game_system = "HatsuneMiku"
 input = "RB+,+1"
 output = "(RB+1+1>=4) ＞ [2,5]+1+1 ＞ \n　ネイロに2(赤)を取得した場合 7:成功\n　ネイロに5(白)を取得した場合 4:成功"
+success = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 2 },
@@ -179,6 +181,7 @@ rands = [
 game_system = "HatsuneMiku"
 input = "RA-1"
 output = "(RA-1>=4) ＞ [1,5,6]-1 ＞ \n　ネイロに1(黒)を取得した場合 5:スペシャル\n　ネイロに5(白)を取得した場合 5:スペシャル\n　ネイロに6(任意)を取得した場合 4:成功"
+success = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 5 },
@@ -189,6 +192,7 @@ rands = [
 game_system = "HatsuneMiku"
 input = "RS"
 output = "(RS>=4) ＞ [1,2,5,6] ＞ \n　ネイロに1(黒)を取得した場合 6:スペシャル\n　ネイロに2(赤)を取得した場合 6:スペシャル\n　ネイロに5(白)を取得した場合 6:スペシャル\n　ネイロに6(任意)を取得した場合 5:成功"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 1 },
@@ -219,6 +223,7 @@ rands = [
 game_system = "HatsuneMiku"
 input = "RB+2@5"
 output = "(RB+2@5>=4) ＞ [2,5]+2 ＞ \n　ネイロに2(赤)を取得した場合 7:スペシャル\n　ネイロに5(白)を取得した場合 4:成功"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 5 },
@@ -257,6 +262,7 @@ rands = [
 game_system = "HatsuneMiku"
 input = "RS"
 output = "(RS>=4) ＞ [2,3,5,5] ＞ \n　ネイロに2(赤)を取得した場合 5:成功\n　ネイロに3(青)を取得した場合 5:成功\n　ネイロに5(白)を取得した場合 5:成功"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 5 },
