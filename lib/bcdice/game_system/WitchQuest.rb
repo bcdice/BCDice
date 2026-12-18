@@ -53,7 +53,9 @@ module BCDice
         end
 
         successText = "(#{results.join(' / ')}) ＞ " + getSuccessText(success)
-        return successText
+        Result.new(successText).tap do |r|
+          r.condition = success > 0
+        end
       end
 
       def getSuccessText(success)
