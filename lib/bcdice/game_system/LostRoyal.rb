@@ -89,7 +89,12 @@ module BCDice
           end
         end
 
-        return text
+        Result.new(text).tap do |r|
+          unless chained_sequence.nil? || chained_sequence.empty?
+            r.critical = chained_sequence.size >= 3
+            r.fumble = fumble_?(keys, chained_sequence)
+          end
+        end
       end
 
       def find_sequence(keys)
