@@ -41,6 +41,7 @@ rands = [
 game_system = "LostRoyal"
 input = "LR[1,3,2,0,1,3]"
 output = "3D6 => [1,2,2] => (1+3+3) => 7 | 2 chain! (1,2) => 10 [ファンブル]"
+fumble = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 2 },
@@ -61,6 +62,7 @@ rands = [
 game_system = "LostRoyal"
 input = "LR[1,3,2,0,1,3]"
 output = "3D6 => [5,5,6] => (1+1+3) => 5 | 2 chain! (5,6) => 8 [ファンブル]"
+fumble = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 5 },
@@ -91,6 +93,7 @@ rands = [
 game_system = "LostRoyal"
 input = "LR[1,3,2,0,1,3]"
 output = "3D6 => [6,1,1] => (3+1+1) => 5 | 2 chain! (6,1) => 8 [ファンブル]"
+fumble = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 1 },
@@ -101,6 +104,7 @@ rands = [
 game_system = "LostRoyal"
 input = "LR[1,3,2,0,1,3]"
 output = "3D6 => [1,2,3] => (1+3+2) => 6 | 3 chain! (1,2,3) => 9 [スペシャル]"
+critical = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 2 },
@@ -111,6 +115,7 @@ rands = [
 game_system = "LostRoyal"
 input = "LR[1,3,2,0,1,3]"
 output = "3D6 => [2,3,4] => (3+2+0) => 5 | 3 chain! (2,3,4) => 8 [スペシャル]"
+critical = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -121,6 +126,7 @@ rands = [
 game_system = "LostRoyal"
 input = "LR[1,3,2,0,1,3]"
 output = "3D6 => [1,5,6] => (1+1+3) => 5 | 3 chain! (5,6,1) => 8 [スペシャル]"
+critical = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 5 },
@@ -131,6 +137,7 @@ rands = [
 game_system = "LostRoyal"
 input = "LR[1,3,2,0,1,3]"
 output = "3D6 => [1,2,6] => (1+3+3) => 7 | 3 chain! (6,1,2) => 10 [スペシャル]"
+critical = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 2 },
@@ -141,6 +148,7 @@ rands = [
 game_system = "LostRoyal"
 input = "LR[1,3,2,0,1,3]"
 output = "3D6 => [6,2,1] => (3+3+1) => 7 | 3 chain! (6,1,2) => 10 [スペシャル]"
+critical = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 2 },
