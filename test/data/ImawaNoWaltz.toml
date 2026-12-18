@@ -93,6 +93,17 @@ rands = [
 
 [[ test ]]
 game_system = "ImawaNoWaltz"
+input = "2D6+3>=8[11,3]"
+output = "(2D6+3>=8) ＞ 11[5,6]+3 ＞ 14 ＞ クリティカル（自動成功）"
+critical = true
+success = true
+rands = [
+  { sides = 6, value = 5 },
+  { sides = 6, value = 6 },
+]
+
+[[ test ]]
+game_system = "ImawaNoWaltz"
 input = "LFT"
 output = "ファンブルチャート（生者）(1) ＞ 【HP】を1D6点失う"
 rands = [
