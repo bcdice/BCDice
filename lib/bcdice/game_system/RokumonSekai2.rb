@@ -61,7 +61,9 @@ module BCDice
 
         output = "(#{string}) ＞ #{output}"
 
-        return output
+        Result.new(output).tap do |r|
+          r.condition = suc > 0
+        end
       end
 
       def rokumon2_roll(mod, target, abl)
