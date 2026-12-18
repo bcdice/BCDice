@@ -102,7 +102,10 @@ module BCDice
 
         debug("eval_game_system_specific_command result")
 
-        return "(#{command}) ＞ [#{results.join(', ')}] ＞ #{message}#{computer_dice_message}"
+        Result.new.tap do |r|
+          r.text = "(#{command}) ＞ [#{results.join(', ')}] ＞ #{message}#{computer_dice_message}"
+          r.condition = failure_rate == 0
+        end
       end
     end
   end

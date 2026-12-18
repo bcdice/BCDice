@@ -67,7 +67,7 @@ module BCDice
           diff = m[9].to_i
         end
 
-        total, out_str = get_dice(mod, abl, skl)
+        total, out_str, is_critical, is_fumble = get_dice(mod, abl, skl)
         output = "(#{string}) ＞ #{out_str}"
 
         if signOfInequality != "" # 成功度判定処理
@@ -80,7 +80,19 @@ module BCDice
             end
         end
 
-        return output
+        Result.new.tap do |r|
+          r.text = output
+          r.critical = is_critical
+          r.fumble = is_fumble
+          if signOfInequality != ""
+            cmp_op = Normalize.comparison_operator(signOfInequality)
+            r.condition = total.send(cmp_op, diff)
+          elsif is_fumble
+            r.failure = true
+          elsif is_critical
+            r.success = true
+          end
+        end
       end
 
       def get_dice(mod, abl, skl)
@@ -119,7 +131,7 @@ module BCDice
 
         output = "#{total}[#{dice_str}]#{resultText}"
 
-        return total, output
+        return total, output, crit >= 3, fumble >= 3
       end
 
       def eval_game_system_specific_command(command)

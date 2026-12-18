@@ -512,6 +512,7 @@ rands = [
 game_system = "Warhammer"
 input = "wh60"
 output = "(WH60) ＞ 56 ＞ 成功(成功度0) 二足:胴体"
+success = true
 rands = [
   { sides = 100, value = 56 },
 ]
@@ -520,6 +521,7 @@ rands = [
 game_system = "Warhammer"
 input = "wh60"
 output = "(WH60) ＞ 8 ＞ 成功(成功度5) 二足:胴体"
+success = true
 rands = [
   { sides = 100, value = 8 },
 ]
@@ -528,6 +530,7 @@ rands = [
 game_system = "Warhammer"
 input = "wh60"
 output = "(WH60) ＞ 26 ＞ 成功(成功度3) 二足:胴体"
+success = true
 rands = [
   { sides = 100, value = 26 },
 ]
@@ -536,6 +539,7 @@ rands = [
 game_system = "Warhammer"
 input = "wh60"
 output = "(WH60) ＞ 37 ＞ 成功(成功度2) 二足:胴体"
+success = true
 rands = [
   { sides = 100, value = 37 },
 ]
@@ -544,6 +548,7 @@ rands = [
 game_system = "Warhammer"
 input = "wh60"
 output = "(WH60) ＞ 15 ＞ 成功(成功度4) 二足:左腕"
+success = true
 rands = [
   { sides = 100, value = 15 },
 ]
@@ -552,6 +557,7 @@ rands = [
 game_system = "Warhammer"
 input = "wh60"
 output = "(WH60) ＞ 92 ＞ 失敗(失敗度3)"
+failure = true
 rands = [
   { sides = 100, value = 92 },
 ]
@@ -560,6 +566,7 @@ rands = [
 game_system = "Warhammer"
 input = "wh60"
 output = "(WH60) ＞ 32 ＞ 成功(成功度2) 二足:右腕"
+success = true
 rands = [
   { sides = 100, value = 32 },
 ]
@@ -568,6 +575,7 @@ rands = [
 game_system = "Warhammer"
 input = "wh60"
 output = "(WH60) ＞ 22 ＞ 成功(成功度3) 二足:右腕"
+success = true
 rands = [
   { sides = 100, value = 22 },
 ]
@@ -576,6 +584,7 @@ rands = [
 game_system = "Warhammer"
 input = "wh60"
 output = "(WH60) ＞ 15 ＞ 成功(成功度4) 二足:左腕"
+success = true
 rands = [
   { sides = 100, value = 15 },
 ]
@@ -584,6 +593,7 @@ rands = [
 game_system = "Warhammer"
 input = "wh60"
 output = "(WH60) ＞ 20 ＞ 成功(成功度4) 二足:頭部"
+success = true
 rands = [
   { sides = 100, value = 20 },
 ]
@@ -592,6 +602,7 @@ rands = [
 game_system = "Warhammer"
 input = "wh43@4W"
 output = "(WH43) ＞ 74 ＞ 失敗(失敗度3)"
+failure = true
 rands = [
   { sides = 100, value = 74 },
 ]
@@ -600,6 +611,7 @@ rands = [
 game_system = "Warhammer"
 input = "wh43@4W"
 output = "(WH43) ＞ 3 ＞ 成功(成功度4) 有翼四足:左翼"
+success = true
 rands = [
   { sides = 100, value = 3 },
 ]
@@ -608,6 +620,7 @@ rands = [
 game_system = "Warhammer"
 input = "wh43@4W"
 output = "(WH43) ＞ 8 ＞ 成功(成功度3) 有翼四足:左前脚"
+success = true
 rands = [
   { sides = 100, value = 8 },
 ]
@@ -616,6 +629,7 @@ rands = [
 game_system = "Warhammer"
 input = "wh43@4W"
 output = "(WH43) ＞ 63 ＞ 失敗(失敗度2)"
+failure = true
 rands = [
   { sides = 100, value = 63 },
 ]
@@ -624,6 +638,7 @@ rands = [
 game_system = "Warhammer"
 input = "wh43@4W"
 output = "(WH43) ＞ 7 ＞ 成功(成功度3) 有翼四足:右前脚"
+success = true
 rands = [
   { sides = 100, value = 7 },
 ]
@@ -632,6 +647,7 @@ rands = [
 game_system = "Warhammer"
 input = "wh43@4W"
 output = "(WH43) ＞ 51 ＞ 失敗(失敗度0)"
+failure = true
 rands = [
   { sides = 100, value = 51 },
 ]
@@ -640,6 +656,7 @@ rands = [
 game_system = "Warhammer"
 input = "wh43@4W"
 output = "(WH43) ＞ 20 ＞ 成功(成功度2) 有翼四足:頭部"
+success = true
 rands = [
   { sides = 100, value = 20 },
 ]
@@ -648,6 +665,7 @@ rands = [
 game_system = "Warhammer"
 input = "wh43@4W"
 output = "(WH43) ＞ 62 ＞ 失敗(失敗度1)"
+failure = true
 rands = [
   { sides = 100, value = 62 },
 ]
@@ -656,6 +674,7 @@ rands = [
 game_system = "Warhammer"
 input = "wh43@4W"
 output = "(WH43) ＞ 88 ＞ 失敗(失敗度4)"
+failure = true
 rands = [
   { sides = 100, value = 88 },
 ]
@@ -664,6 +683,7 @@ rands = [
 game_system = "Warhammer"
 input = "wh43@4W"
 output = "(WH43) ＞ 12 ＞ 成功(成功度3) 有翼四足:左翼"
+success = true
 rands = [
   { sides = 100, value = 12 },
 ]
@@ -672,6 +692,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH65@"
 output = "(WH65) ＞ 18 ＞ 成功(成功度4) 二足:右脚 有翼二足:右脚 四足:右後脚 半人四足:右後脚 有翼四足:右後脚 鳥:右脚"
+success = true
 rands = [
   { sides = 100, value = 18 },
 ]
@@ -680,6 +701,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH65@"
 output = "(WH65) ＞ 55 ＞ 成功(成功度1) 二足:左腕 有翼二足:左翼 四足:胴体 半人四足:胴体 有翼四足:胴体 鳥:左翼"
+success = true
 rands = [
   { sides = 100, value = 55 },
 ]
@@ -688,6 +710,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH65@"
 output = "(WH65) ＞ 50 ＞ 成功(成功度1) 二足:頭部 有翼二足:頭部 四足:頭部 半人四足:頭部 有翼四足:頭部 鳥:頭部"
+success = true
 rands = [
   { sides = 100, value = 50 },
 ]
@@ -696,6 +719,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH65@"
 output = "(WH65) ＞ 90 ＞ 失敗(失敗度2)"
+failure = true
 rands = [
   { sides = 100, value = 90 },
 ]
@@ -704,6 +728,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH65@"
 output = "(WH65) ＞ 23 ＞ 成功(成功度4) 二足:右腕 有翼二足:左腕 四足:胴体 半人四足:胴体 有翼四足:胴体 鳥:右翼"
+success = true
 rands = [
   { sides = 100, value = 23 },
 ]
@@ -712,6 +737,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH65@"
 output = "(WH65) ＞ 34 ＞ 成功(成功度3) 二足:左腕 有翼二足:右翼 四足:胴体 半人四足:胴体 有翼四足:胴体 鳥:左翼"
+success = true
 rands = [
   { sides = 100, value = 34 },
 ]
@@ -720,6 +746,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH65@"
 output = "(WH65) ＞ 98 ＞ 失敗(失敗度3)"
+failure = true
 rands = [
   { sides = 100, value = 98 },
 ]
@@ -728,6 +755,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH65@"
 output = "(WH65) ＞ 80 ＞ 失敗(失敗度1)"
+failure = true
 rands = [
   { sides = 100, value = 80 },
 ]
@@ -736,6 +764,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH65@"
 output = "(WH65) ＞ 67 ＞ 失敗(失敗度0)"
+failure = true
 rands = [
   { sides = 100, value = 67 },
 ]
@@ -744,6 +773,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH65@"
 output = "(WH65) ＞ 96 ＞ 失敗(失敗度3)"
+failure = true
 rands = [
   { sides = 100, value = 96 },
 ]
@@ -1072,6 +1102,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH1@"
 output = "(WH1) ＞ 57 ＞ 失敗(失敗度5)"
+failure = true
 rands = [
   { sides = 100, value = 57 },
 ]
@@ -1080,6 +1111,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH1@"
 output = "(WH1) ＞ 70 ＞ 失敗(失敗度6)"
+failure = true
 rands = [
   { sides = 100, value = 70 },
 ]
@@ -1088,6 +1120,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH1@"
 output = "(WH1) ＞ 4 ＞ 失敗(失敗度0)"
+failure = true
 rands = [
   { sides = 100, value = 4 },
 ]
@@ -1096,6 +1129,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH1@"
 output = "(WH1) ＞ 50 ＞ 失敗(失敗度4)"
+failure = true
 rands = [
   { sides = 100, value = 50 },
 ]
@@ -1104,6 +1138,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH1@"
 output = "(WH1) ＞ 26 ＞ 失敗(失敗度2)"
+failure = true
 rands = [
   { sides = 100, value = 26 },
 ]
@@ -1112,6 +1147,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH1@"
 output = "(WH1) ＞ 37 ＞ 失敗(失敗度3)"
+failure = true
 rands = [
   { sides = 100, value = 37 },
 ]
@@ -1120,6 +1156,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH1@"
 output = "(WH1) ＞ 93 ＞ 失敗(失敗度9)"
+failure = true
 rands = [
   { sides = 100, value = 93 },
 ]
@@ -1128,6 +1165,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH1@"
 output = "(WH1) ＞ 89 ＞ 失敗(失敗度8)"
+failure = true
 rands = [
   { sides = 100, value = 89 },
 ]
@@ -1136,6 +1174,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH1@"
 output = "(WH1) ＞ 64 ＞ 失敗(失敗度6)"
+failure = true
 rands = [
   { sides = 100, value = 64 },
 ]
@@ -1144,6 +1183,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH1@"
 output = "(WH1) ＞ 41 ＞ 失敗(失敗度4)"
+failure = true
 rands = [
   { sides = 100, value = 41 },
 ]
@@ -1152,6 +1192,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50"
 output = "(WH50) ＞ 71 ＞ 失敗(失敗度2)"
+failure = true
 rands = [
   { sides = 100, value = 71 },
 ]
@@ -1160,6 +1201,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50"
 output = "(WH50) ＞ 39 ＞ 成功(成功度1) 二足:左脚"
+success = true
 rands = [
   { sides = 100, value = 39 },
 ]
@@ -1168,6 +1210,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50"
 output = "(WH50) ＞ 94 ＞ 失敗(失敗度4)"
+failure = true
 rands = [
   { sides = 100, value = 94 },
 ]
@@ -1176,6 +1219,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50"
 output = "(WH50) ＞ 97 ＞ 失敗(失敗度4)"
+failure = true
 rands = [
   { sides = 100, value = 97 },
 ]
@@ -1184,6 +1228,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50"
 output = "(WH50) ＞ 9 ＞ 成功(成功度4) 二足:右脚"
+success = true
 rands = [
   { sides = 100, value = 9 },
 ]
@@ -1192,6 +1237,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50"
 output = "(WH50) ＞ 88 ＞ 失敗(失敗度3)"
+failure = true
 rands = [
   { sides = 100, value = 88 },
 ]
@@ -1200,6 +1246,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50"
 output = "(WH50) ＞ 16 ＞ 成功(成功度3) 二足:胴体"
+success = true
 rands = [
   { sides = 100, value = 16 },
 ]
@@ -1208,6 +1255,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50"
 output = "(WH50) ＞ 68 ＞ 失敗(失敗度1)"
+failure = true
 rands = [
   { sides = 100, value = 68 },
 ]
@@ -1216,6 +1264,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50"
 output = "(WH50) ＞ 62 ＞ 失敗(失敗度1)"
+failure = true
 rands = [
   { sides = 100, value = 62 },
 ]
@@ -1224,6 +1273,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50"
 output = "(WH50) ＞ 84 ＞ 失敗(失敗度3)"
+failure = true
 rands = [
   { sides = 100, value = 84 },
 ]
@@ -1232,6 +1282,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@"
 output = "(WH50) ＞ 72 ＞ 失敗(失敗度2)"
+failure = true
 rands = [
   { sides = 100, value = 72 },
 ]
@@ -1240,6 +1291,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@"
 output = "(WH50) ＞ 3 ＞ 成功(成功度4) 二足:右腕 有翼二足:左腕 四足:胴体 半人四足:左腕 有翼四足:左翼 鳥:右翼"
+success = true
 rands = [
   { sides = 100, value = 3 },
 ]
@@ -1248,6 +1300,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@"
 output = "(WH50) ＞ 19 ＞ 成功(成功度3) 二足:左脚 有翼二足:左脚 四足:左後脚 半人四足:左後脚 有翼四足:左後脚 鳥:左脚"
+success = true
 rands = [
   { sides = 100, value = 19 },
 ]
@@ -1256,6 +1309,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@"
 output = "(WH50) ＞ 23 ＞ 成功(成功度2) 二足:右腕 有翼二足:左腕 四足:胴体 半人四足:胴体 有翼四足:胴体 鳥:右翼"
+success = true
 rands = [
   { sides = 100, value = 23 },
 ]
@@ -1264,6 +1318,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@"
 output = "(WH50) ＞ 69 ＞ 失敗(失敗度1)"
+failure = true
 rands = [
   { sides = 100, value = 69 },
 ]
@@ -1272,6 +1327,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@"
 output = "(WH50) ＞ 70 ＞ 失敗(失敗度2)"
+failure = true
 rands = [
   { sides = 100, value = 70 },
 ]
@@ -1280,6 +1336,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@"
 output = "(WH50) ＞ 53 ＞ 失敗(失敗度0)"
+failure = true
 rands = [
   { sides = 100, value = 53 },
 ]
@@ -1288,6 +1345,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@"
 output = "(WH50) ＞ 78 ＞ 失敗(失敗度2)"
+failure = true
 rands = [
   { sides = 100, value = 78 },
 ]
@@ -1296,6 +1354,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@"
 output = "(WH50) ＞ 26 ＞ 成功(成功度2) 二足:胴体 有翼二足:胴体 四足:右前脚 半人四足:右前脚 有翼四足:右前脚 鳥:胴体"
+success = true
 rands = [
   { sides = 100, value = 26 },
 ]
@@ -1304,6 +1363,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@"
 output = "(WH50) ＞ 30 ＞ 成功(成功度2) 二足:頭部 有翼二足:頭部 四足:頭部 半人四足:頭部 有翼四足:頭部 鳥:頭部"
+success = true
 rands = [
   { sides = 100, value = 30 },
 ]
@@ -1312,6 +1372,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@W"
 output = "(WH50) ＞ 80 ＞ 失敗(失敗度3)"
+failure = true
 rands = [
   { sides = 100, value = 80 },
 ]
@@ -1320,6 +1381,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@W"
 output = "(WH50) ＞ 70 ＞ 失敗(失敗度2)"
+failure = true
 rands = [
   { sides = 100, value = 70 },
 ]
@@ -1328,6 +1390,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@W"
 output = "(WH50) ＞ 46 ＞ 成功(成功度0) 鳥:胴体"
+success = true
 rands = [
   { sides = 100, value = 46 },
 ]
@@ -1336,6 +1399,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@W"
 output = "(WH50) ＞ 33 ＞ 成功(成功度1) 鳥:右翼"
+success = true
 rands = [
   { sides = 100, value = 33 },
 ]
@@ -1344,6 +1408,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@W"
 output = "(WH50) ＞ 22 ＞ 成功(成功度2) 鳥:右翼"
+success = true
 rands = [
   { sides = 100, value = 22 },
 ]
@@ -1352,6 +1417,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@W"
 output = "(WH50) ＞ 68 ＞ 失敗(失敗度1)"
+failure = true
 rands = [
   { sides = 100, value = 68 },
 ]
@@ -1360,6 +1426,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@W"
 output = "(WH50) ＞ 66 ＞ 失敗(失敗度1)"
+failure = true
 rands = [
   { sides = 100, value = 66 },
 ]
@@ -1368,6 +1435,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@W"
 output = "(WH50) ＞ 84 ＞ 失敗(失敗度3)"
+failure = true
 rands = [
   { sides = 100, value = 84 },
 ]
@@ -1376,6 +1444,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@W"
 output = "(WH50) ＞ 74 ＞ 失敗(失敗度2)"
+failure = true
 rands = [
   { sides = 100, value = 74 },
 ]
@@ -1384,6 +1453,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@W"
 output = "(WH50) ＞ 4 ＞ 成功(成功度4) 鳥:左翼"
+success = true
 rands = [
   { sides = 100, value = 4 },
 ]
@@ -1392,6 +1462,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@H"
 output = "(WH50) ＞ 85 ＞ 失敗(失敗度3)"
+failure = true
 rands = [
   { sides = 100, value = 85 },
 ]
@@ -1400,6 +1471,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@H"
 output = "(WH50) ＞ 64 ＞ 失敗(失敗度1)"
+failure = true
 rands = [
   { sides = 100, value = 64 },
 ]
@@ -1408,6 +1480,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@H"
 output = "(WH50) ＞ 1 ＞ 成功(成功度4) 二足:頭部 有翼二足:頭部 四足:頭部 半人四足:頭部 有翼四足:頭部 鳥:頭部"
+success = true
 rands = [
   { sides = 100, value = 1 },
 ]
@@ -1416,6 +1489,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@H"
 output = "(WH50) ＞ 100 ＞ 失敗(失敗度5)"
+failure = true
 rands = [
   { sides = 100, value = 100 },
 ]
@@ -1424,6 +1498,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@H"
 output = "(WH50) ＞ 28 ＞ 成功(成功度2) 二足:右脚 有翼二足:右脚 四足:右後脚 半人四足:右後脚 有翼四足:右後脚 鳥:右脚"
+success = true
 rands = [
   { sides = 100, value = 28 },
 ]
@@ -1432,6 +1507,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@H"
 output = "(WH50) ＞ 55 ＞ 失敗(失敗度0)"
+failure = true
 rands = [
   { sides = 100, value = 55 },
 ]
@@ -1440,6 +1516,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@H"
 output = "(WH50) ＞ 33 ＞ 成功(成功度1) 二足:右腕 有翼二足:左腕 四足:胴体 半人四足:胴体 有翼四足:胴体 鳥:右翼"
+success = true
 rands = [
   { sides = 100, value = 33 },
 ]
@@ -1448,6 +1525,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@H"
 output = "(WH50) ＞ 94 ＞ 失敗(失敗度4)"
+failure = true
 rands = [
   { sides = 100, value = 94 },
 ]
@@ -1456,6 +1534,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@H"
 output = "(WH50) ＞ 48 ＞ 成功(成功度0) 二足:右脚 有翼二足:右脚 四足:右後脚 半人四足:右後脚 有翼四足:右後脚 鳥:右脚"
+success = true
 rands = [
   { sides = 100, value = 48 },
 ]
@@ -1464,6 +1543,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@H"
 output = "(WH50) ＞ 48 ＞ 成功(成功度0) 二足:右脚 有翼二足:右脚 四足:右後脚 半人四足:右後脚 有翼四足:右後脚 鳥:右脚"
+success = true
 rands = [
   { sides = 100, value = 48 },
 ]
@@ -1472,6 +1552,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@2H"
 output = "(WH50) ＞ 95 ＞ 失敗(失敗度4)"
+failure = true
 rands = [
   { sides = 100, value = 95 },
 ]
@@ -1480,6 +1561,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@2H"
 output = "(WH50) ＞ 63 ＞ 失敗(失敗度1)"
+failure = true
 rands = [
   { sides = 100, value = 63 },
 ]
@@ -1488,6 +1570,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@2H"
 output = "(WH50) ＞ 15 ＞ 成功(成功度3) 二足:左腕"
+success = true
 rands = [
   { sides = 100, value = 15 },
 ]
@@ -1496,6 +1579,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@2H"
 output = "(WH50) ＞ 87 ＞ 失敗(失敗度3)"
+failure = true
 rands = [
   { sides = 100, value = 87 },
 ]
@@ -1504,6 +1588,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@2H"
 output = "(WH50) ＞ 47 ＞ 成功(成功度0) 二足:胴体"
+success = true
 rands = [
   { sides = 100, value = 47 },
 ]
@@ -1512,6 +1597,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@2H"
 output = "(WH50) ＞ 15 ＞ 成功(成功度3) 二足:左腕"
+success = true
 rands = [
   { sides = 100, value = 15 },
 ]
@@ -1520,6 +1606,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@2H"
 output = "(WH50) ＞ 2 ＞ 成功(成功度4) 二足:右腕"
+success = true
 rands = [
   { sides = 100, value = 2 },
 ]
@@ -1528,6 +1615,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@2H"
 output = "(WH50) ＞ 27 ＞ 成功(成功度2) 二足:胴体"
+success = true
 rands = [
   { sides = 100, value = 27 },
 ]
@@ -1536,6 +1624,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@2H"
 output = "(WH50) ＞ 61 ＞ 失敗(失敗度1)"
+failure = true
 rands = [
   { sides = 100, value = 61 },
 ]
@@ -1544,6 +1633,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@2H"
 output = "(WH50) ＞ 63 ＞ 失敗(失敗度1)"
+failure = true
 rands = [
   { sides = 100, value = 63 },
 ]
@@ -1552,6 +1642,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@2W"
 output = "(WH50) ＞ 11 ＞ 成功(成功度3) 有翼二足:頭部"
+success = true
 rands = [
   { sides = 100, value = 11 },
 ]
@@ -1560,6 +1651,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@2W"
 output = "(WH50) ＞ 59 ＞ 失敗(失敗度0)"
+failure = true
 rands = [
   { sides = 100, value = 59 },
 ]
@@ -1568,6 +1660,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@2W"
 output = "(WH50) ＞ 17 ＞ 成功(成功度3) 有翼二足:胴体"
+success = true
 rands = [
   { sides = 100, value = 17 },
 ]
@@ -1576,6 +1669,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@2W"
 output = "(WH50) ＞ 62 ＞ 失敗(失敗度1)"
+failure = true
 rands = [
   { sides = 100, value = 62 },
 ]
@@ -1584,6 +1678,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@2W"
 output = "(WH50) ＞ 56 ＞ 失敗(失敗度0)"
+failure = true
 rands = [
   { sides = 100, value = 56 },
 ]
@@ -1592,6 +1687,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@2W"
 output = "(WH50) ＞ 82 ＞ 失敗(失敗度3)"
+failure = true
 rands = [
   { sides = 100, value = 82 },
 ]
@@ -1600,6 +1696,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@2W"
 output = "(WH50) ＞ 44 ＞ 成功(成功度0) 有翼二足:右翼"
+success = true
 rands = [
   { sides = 100, value = 44 },
 ]
@@ -1608,6 +1705,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@2W"
 output = "(WH50) ＞ 92 ＞ 失敗(失敗度4)"
+failure = true
 rands = [
   { sides = 100, value = 92 },
 ]
@@ -1616,6 +1714,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@2W"
 output = "(WH50) ＞ 42 ＞ 成功(成功度0) 有翼二足:右腕"
+success = true
 rands = [
   { sides = 100, value = 42 },
 ]
@@ -1624,6 +1723,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@2W"
 output = "(WH50) ＞ 73 ＞ 失敗(失敗度2)"
+failure = true
 rands = [
   { sides = 100, value = 73 },
 ]
@@ -1632,6 +1732,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4"
 output = "(WH50) ＞ 79 ＞ 失敗(失敗度2)"
+failure = true
 rands = [
   { sides = 100, value = 79 },
 ]
@@ -1640,6 +1741,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4"
 output = "(WH50) ＞ 90 ＞ 失敗(失敗度4)"
+failure = true
 rands = [
   { sides = 100, value = 90 },
 ]
@@ -1648,6 +1750,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4"
 output = "(WH50) ＞ 57 ＞ 失敗(失敗度0)"
+failure = true
 rands = [
   { sides = 100, value = 57 },
 ]
@@ -1656,6 +1759,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4"
 output = "(WH50) ＞ 33 ＞ 成功(成功度1) 四足:胴体"
+success = true
 rands = [
   { sides = 100, value = 33 },
 ]
@@ -1664,6 +1768,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4"
 output = "(WH50) ＞ 85 ＞ 失敗(失敗度3)"
+failure = true
 rands = [
   { sides = 100, value = 85 },
 ]
@@ -1672,6 +1777,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4"
 output = "(WH50) ＞ 20 ＞ 成功(成功度3) 四足:頭部"
+success = true
 rands = [
   { sides = 100, value = 20 },
 ]
@@ -1680,6 +1786,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4"
 output = "(WH50) ＞ 13 ＞ 成功(成功度3) 四足:胴体"
+success = true
 rands = [
   { sides = 100, value = 13 },
 ]
@@ -1688,6 +1795,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4"
 output = "(WH50) ＞ 63 ＞ 失敗(失敗度1)"
+failure = true
 rands = [
   { sides = 100, value = 63 },
 ]
@@ -1696,6 +1804,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4"
 output = "(WH50) ＞ 89 ＞ 失敗(失敗度3)"
+failure = true
 rands = [
   { sides = 100, value = 89 },
 ]
@@ -1704,6 +1813,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4"
 output = "(WH50) ＞ 57 ＞ 失敗(失敗度0)"
+failure = true
 rands = [
   { sides = 100, value = 57 },
 ]
@@ -1712,6 +1822,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4H"
 output = "(WH50) ＞ 59 ＞ 失敗(失敗度0)"
+failure = true
 rands = [
   { sides = 100, value = 59 },
 ]
@@ -1720,6 +1831,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4H"
 output = "(WH50) ＞ 50 ＞ 成功(成功度0) 半人四足:頭部"
+success = true
 rands = [
   { sides = 100, value = 50 },
 ]
@@ -1728,6 +1840,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4H"
 output = "(WH50) ＞ 85 ＞ 失敗(失敗度3)"
+failure = true
 rands = [
   { sides = 100, value = 85 },
 ]
@@ -1736,6 +1849,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4H"
 output = "(WH50) ＞ 100 ＞ 失敗(失敗度5)"
+failure = true
 rands = [
   { sides = 100, value = 100 },
 ]
@@ -1744,6 +1858,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4H"
 output = "(WH50) ＞ 100 ＞ 失敗(失敗度5)"
+failure = true
 rands = [
   { sides = 100, value = 100 },
 ]
@@ -1752,6 +1867,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4H"
 output = "(WH50) ＞ 12 ＞ 成功(成功度3) 半人四足:左腕"
+success = true
 rands = [
   { sides = 100, value = 12 },
 ]
@@ -1760,6 +1876,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4H"
 output = "(WH50) ＞ 70 ＞ 失敗(失敗度2)"
+failure = true
 rands = [
   { sides = 100, value = 70 },
 ]
@@ -1768,6 +1885,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4H"
 output = "(WH50) ＞ 80 ＞ 失敗(失敗度3)"
+failure = true
 rands = [
   { sides = 100, value = 80 },
 ]
@@ -1776,6 +1894,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4H"
 output = "(WH50) ＞ 42 ＞ 成功(成功度0) 半人四足:左腕"
+success = true
 rands = [
   { sides = 100, value = 42 },
 ]
@@ -1784,6 +1903,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4H"
 output = "(WH50) ＞ 80 ＞ 失敗(失敗度3)"
+failure = true
 rands = [
   { sides = 100, value = 80 },
 ]
@@ -1792,6 +1912,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4W"
 output = "(WH50) ＞ 37 ＞ 成功(成功度1) 有翼四足:左前脚"
+success = true
 rands = [
   { sides = 100, value = 37 },
 ]
@@ -1800,6 +1921,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4W"
 output = "(WH50) ＞ 77 ＞ 失敗(失敗度2)"
+failure = true
 rands = [
   { sides = 100, value = 77 },
 ]
@@ -1808,6 +1930,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4W"
 output = "(WH50) ＞ 5 ＞ 成功(成功度4) 有翼四足:胴体"
+success = true
 rands = [
   { sides = 100, value = 5 },
 ]
@@ -1816,6 +1939,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4W"
 output = "(WH50) ＞ 80 ＞ 失敗(失敗度3)"
+failure = true
 rands = [
   { sides = 100, value = 80 },
 ]
@@ -1824,6 +1948,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4W"
 output = "(WH50) ＞ 23 ＞ 成功(成功度2) 有翼四足:胴体"
+success = true
 rands = [
   { sides = 100, value = 23 },
 ]
@@ -1832,6 +1957,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4W"
 output = "(WH50) ＞ 10 ＞ 成功(成功度4) 有翼四足:頭部"
+success = true
 rands = [
   { sides = 100, value = 10 },
 ]
@@ -1840,6 +1966,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4W"
 output = "(WH50) ＞ 7 ＞ 成功(成功度4) 有翼四足:右前脚"
+success = true
 rands = [
   { sides = 100, value = 7 },
 ]
@@ -1848,6 +1975,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4W"
 output = "(WH50) ＞ 78 ＞ 失敗(失敗度2)"
+failure = true
 rands = [
   { sides = 100, value = 78 },
 ]
@@ -1856,6 +1984,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4W"
 output = "(WH50) ＞ 11 ＞ 成功(成功度3) 有翼四足:右翼"
+success = true
 rands = [
   { sides = 100, value = 11 },
 ]
@@ -1864,6 +1993,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@4W"
 output = "(WH50) ＞ 20 ＞ 成功(成功度3) 有翼四足:頭部"
+success = true
 rands = [
   { sides = 100, value = 20 },
 ]
@@ -1872,6 +2002,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@W"
 output = "(WH50) ＞ 81 ＞ 失敗(失敗度3)"
+failure = true
 rands = [
   { sides = 100, value = 81 },
 ]
@@ -1880,6 +2011,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@W"
 output = "(WH50) ＞ 50 ＞ 成功(成功度0) 鳥:頭部"
+success = true
 rands = [
   { sides = 100, value = 50 },
 ]
@@ -1888,6 +2020,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@W"
 output = "(WH50) ＞ 96 ＞ 失敗(失敗度4)"
+failure = true
 rands = [
   { sides = 100, value = 96 },
 ]
@@ -1896,6 +2029,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@W"
 output = "(WH50) ＞ 10 ＞ 成功(成功度4) 鳥:頭部"
+success = true
 rands = [
   { sides = 100, value = 10 },
 ]
@@ -1904,6 +2038,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@W"
 output = "(WH50) ＞ 20 ＞ 成功(成功度3) 鳥:頭部"
+success = true
 rands = [
   { sides = 100, value = 20 },
 ]
@@ -1912,6 +2047,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@W"
 output = "(WH50) ＞ 60 ＞ 失敗(失敗度1)"
+failure = true
 rands = [
   { sides = 100, value = 60 },
 ]
@@ -1920,6 +2056,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@W"
 output = "(WH50) ＞ 12 ＞ 成功(成功度3) 鳥:右翼"
+success = true
 rands = [
   { sides = 100, value = 12 },
 ]
@@ -1928,6 +2065,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@W"
 output = "(WH50) ＞ 57 ＞ 失敗(失敗度0)"
+failure = true
 rands = [
   { sides = 100, value = 57 },
 ]
@@ -1936,6 +2074,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@W"
 output = "(WH50) ＞ 6 ＞ 成功(成功度4) 鳥:胴体"
+success = true
 rands = [
   { sides = 100, value = 6 },
 ]
@@ -1944,6 +2083,7 @@ rands = [
 game_system = "Warhammer"
 input = "WH50@W"
 output = "(WH50) ＞ 80 ＞ 失敗(失敗度3)"
+failure = true
 rands = [
   { sides = 100, value = 80 },
 ]

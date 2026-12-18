@@ -116,7 +116,10 @@ module BCDice
         difficulty = match_data[3].to_i
         output += achievement >= difficulty ? SUCCESS_STR : FAILURE_STR
 
-        return output
+        Result.new.tap do |r|
+          r.text = output
+          r.condition = achievement >= difficulty
+        end
       end
 
       SKILL_CHART = ['左に3マス、上に3マス動かす', '左に2マス、上に2マス動かす', '右か下に1マス動かしてもよい', '右に1マス、下に1マス動かす', '好きな方向に最大で3マス動かしてもよい（1マスでも良い）', '好きな方向に最大で5マス動かしてもよい（1〜3マスでもよい）'].freeze
@@ -153,7 +156,11 @@ module BCDice
         output = "(#{command}) ＞ [#{dice_str}]"
         output += is_successful ? SUCCESS_STR : FAILURE_STR
 
-        return output, is_successful
+        result = Result.new.tap do |r|
+          r.text = output
+          r.condition = is_successful
+        end
+        return result, is_successful
       end
 
       LEAST_MINING_SUCCESS_ROLL = 5
@@ -161,11 +168,12 @@ module BCDice
 
       def resolute_mining_action(command)
         num_dices = command.match(/(\d+)VM/)[1].to_i
-        output, is_successful = resolute_difficult_action(num_dices, LEAST_MINING_SUCCESS_ROLL, command)
-        return output unless is_successful
+        result, is_successful = resolute_difficult_action(num_dices, LEAST_MINING_SUCCESS_ROLL, command)
+        return result unless is_successful
 
         roll_result = @randomizer.roll_once(D6)
-        "#{output} ＞ (1D6) ＞ [#{roll_result}] ＞ アイテムを#{roll_result}個獲得"
+        result.text = "#{result.text} ＞ (1D6) ＞ [#{roll_result}] ＞ アイテムを#{roll_result}個獲得"
+        return result
       end
 
       def resolute_cutting_gem_action(command)

@@ -121,7 +121,12 @@ module BCDice
           result += "【失敗】" if  success < target
         end
 
-        return result
+        return Result.new.tap do |r|
+                 r.text = result
+                 r.critical = true if !isFunble && critical > 0
+                 r.fumble = true if isFunble
+                 r.condition = success >= target if target > 0
+               end
       end
 
       def checkDamage(diceCount, armor)

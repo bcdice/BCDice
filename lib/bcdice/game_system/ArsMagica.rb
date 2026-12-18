@@ -106,7 +106,11 @@ module BCDice
           output += (total >= diff ? " ＞ 成功" : " ＞ 失敗")
         end
 
-        return output.to_s
+        return output.to_s unless cmp_op == :>=
+
+        Result.new(output.to_s).tap do |r|
+          r.condition = total >= diff
+        end
       end
 
       private

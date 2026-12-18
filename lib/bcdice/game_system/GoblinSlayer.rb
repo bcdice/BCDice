@@ -100,7 +100,18 @@ module BCDice
         end
         basis_str = basis == 0 ? "" : "#{basis} + "
 
-        return "(#{command}) ＞ #{basis_str}#{total}[#{diceText}] ＞ #{achievement}#{result}"
+        Result.new.tap do |r|
+          r.text = "(#{command}) ＞ #{basis_str}#{total}[#{diceText}] ＞ #{achievement}#{result}"
+          r.fumble = fumble
+          r.critical = !fumble && critical
+          if fumble
+            r.failure = true
+          elsif critical
+            r.success = true
+          elsif !without_compare
+            r.condition = cmp_op == ">=" ? achievement >= target : achievement > target
+          end
+        end
       end
 
       CRITICAL = 12
@@ -133,7 +144,11 @@ module BCDice
         result = " ＞ #{resultStr(achievement, volition, '>=', false, false)}"
         luck_str = luck == 0 ? "" : "+#{luck}"
 
-        return "祈念(2d6#{luck_str}) ＞ #{total}[#{diceText}]#{luck_str} ＞ #{achievement}#{result}, 因果点：#{volition}点 → #{volition + 1}点"
+        output = "祈念(2d6#{luck_str}) ＞ #{total}[#{diceText}]#{luck_str} ＞ #{achievement}#{result}, 因果点：#{volition}点 → #{volition + 1}点"
+
+        Result.new(output).tap do |r|
+          r.condition = achievement >= volition
+        end
       end
 
       def damageBonus(command)

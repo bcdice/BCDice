@@ -302,6 +302,7 @@ rands = [
 game_system = "ArsMagica"
 input = "Ars10>=7"
 output = "(1R10[10]>=7) ＞ 2 ＞ 失敗"
+failure = true
 rands = [
   { sides = 10, value = 3 },
 ]
@@ -310,6 +311,7 @@ rands = [
 game_system = "ArsMagica"
 input = "Ars10>=7"
 output = "(1R10[10]>=7) ＞ 9 ＞ 成功"
+success = true
 rands = [
   { sides = 10, value = 10 },
 ]
@@ -318,6 +320,7 @@ rands = [
 game_system = "ArsMagica"
 input = "Ars10>=7"
 output = "(1R10[10]>=7) ＞ 7 ＞ 成功"
+success = true
 rands = [
   { sides = 10, value = 8 },
 ]

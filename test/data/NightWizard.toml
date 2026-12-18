@@ -2,6 +2,7 @@
 game_system = "NightWizard"
 input = "12NW-5@7#2"
 output = "(12NW-5@7#2) ＞ 7-10[1,1] ＞ ファンブル ＞ -3"
+fumble = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -29,6 +30,7 @@ rands = [
 game_system = "NightWizard"
 input = "12NW-5@7#2"
 output = "(12NW-5@7#2) ＞ 7+10[5,2]+10[5,5] ＞ クリティカル ＞ 27"
+critical = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 2 },
@@ -85,6 +87,7 @@ rands = [
 game_system = "NightWizard"
 input = "1NW"
 output = "(1NW@10#5) ＞ 1+10[5,5]+3[1,2] ＞ クリティカル ＞ 14"
+critical = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 5 },
@@ -114,6 +117,7 @@ rands = [
 game_system = "NightWizard"
 input = "1NW"
 output = "(1NW@10#5) ＞ 1+10[5,5]+3[2,1] ＞ クリティカル ＞ 14"
+critical = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 5 },
@@ -161,6 +165,7 @@ rands = [
 game_system = "NightWizard"
 input = "50nw+5@7,10#2,5"
 output = "(50NW+5@7,10#2,5) ＞ 55-10[3,2] ＞ ファンブル ＞ 45"
+fumble = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 2 },
@@ -206,6 +211,7 @@ rands = [
 game_system = "NightWizard"
 input = "50nw+5@7,10#2,5"
 output = "(50NW+5@7,10#2,5) ＞ 55-10[1,1] ＞ ファンブル ＞ 45"
+fumble = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -215,6 +221,7 @@ rands = [
 game_system = "NightWizard"
 input = "50nw+5@7,10#2,5"
 output = "(50NW+5@7,10#2,5) ＞ 55-10[1,4] ＞ ファンブル ＞ 45"
+fumble = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 4 },
@@ -278,6 +285,7 @@ rands = [
 game_system = "NightWizard"
 input = "10NW+1@7#10"
 output = "(10NW+1@7#10) ＞ 11+10[1,6]+6[4,2] ＞ クリティカル ＞ 27"
+critical = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 6 },
@@ -316,6 +324,7 @@ rands = [
 game_system = "NightWizard"
 input = "10NW+1@7#10"
 output = "(10NW+1@7#10) ＞ 11+10[3,4]+6[3,3] ＞ クリティカル ＞ 27"
+critical = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 4 },
@@ -363,6 +372,7 @@ rands = [
 game_system = "NightWizard"
 input = "50nw+5@10,11,12#5"
 output = "(50NW+5@10,11,12#5) ＞ 55+10[5,5]+10[5,6]+10[6,6]+6[3,3] ＞ クリティカル ＞ 91"
+critical = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 5 },
@@ -423,6 +433,7 @@ rands = [
 game_system = "NightWizard"
 input = "0nw+5@8#6+3"
 output = "(NW+5@8#6+3) ＞ 5-10[5,1] ＞ ファンブル ＞ -5"
+fumble = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 1 },
@@ -441,6 +452,7 @@ rands = [
 game_system = "NightWizard"
 input = "0nw+5@8#6+3"
 output = "(NW+5@8#6+3) ＞ 8+10[5,3]+7[5,2] ＞ クリティカル ＞ 25"
+critical = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 3 },
@@ -452,6 +464,8 @@ rands = [
 game_system = "NightWizard"
 input = "50nw+5@7,10#2,5>=66"
 output = "(50NW+5@7,10#2,5>=66) ＞ 55-10[3,2] ＞ ファンブル ＞ 45 ＞ 失敗"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 2 },
@@ -461,6 +475,7 @@ rands = [
 game_system = "NightWizard"
 input = "50nw+5@7,10#2,5>=66"
 output = "(50NW+5@7,10#2,5>=66) ＞ 55+11[5,6] ＞ 66 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 6 },
@@ -482,6 +497,7 @@ rands = [
 game_system = "NightWizard"
 input = "12NW-5@7#2$3 プラーナ補正 ファンブル時"
 output = "(12NW-5@7#2$3) ＞ 7-10[1,1] ＞ ファンブル ＞ -3"
+fumble = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -491,6 +507,7 @@ rands = [
 game_system = "NightWizard"
 input = "12NW-5@7#2$3 プラーナ補正 クリティカル時"
 output = "(12NW-5@7#2$3) ＞ 7+10[5,2]+10[5,5]+6[1,2,3] ＞ クリティカル ＞ 33"
+critical = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 2 },
@@ -503,8 +520,33 @@ rands = [
 
 [[ test ]]
 game_system = "NightWizard"
+input = "1NW>=20"
+output = "(1NW@10#5>=20) ＞ 1+10[5,5]+3[1,2] ＞ クリティカル ＞ 14 ＞ 失敗"
+failure = true
+critical = true
+rands = [
+  { sides = 6, value = 5 },
+  { sides = 6, value = 5 },
+  { sides = 6, value = 1 },
+  { sides = 6, value = 2 },
+]
+
+[[ test ]]
+game_system = "NightWizard"
+input = "50NW>=40"
+output = "(50NW@10#5>=40) ＞ 50-10[3,2] ＞ ファンブル ＞ 40 ＞ 成功"
+success = true
+fumble = true
+rands = [
+  { sides = 6, value = 3 },
+  { sides = 6, value = 2 },
+]
+
+[[ test ]]
+game_system = "NightWizard"
 input = "2R6M[12-5]C[7]F[2]"
 output = "(2R6M[7,0]C[7]F[2]) ＞ 7-10[1,1] ＞ ファンブル ＞ -3"
+fumble = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -532,6 +574,7 @@ rands = [
 game_system = "NightWizard"
 input = "2R6M[12-5]C[7]F[2]"
 output = "(2R6M[7,0]C[7]F[2]) ＞ 7+10[5,2]+10[5,5] ＞ クリティカル ＞ 27"
+critical = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 2 },
@@ -588,6 +631,7 @@ rands = [
 game_system = "NightWizard"
 input = "2R6M[1]"
 output = "(2R6M[1,0]C[10]F[5]) ＞ 1+10[5,5]+3[1,2] ＞ クリティカル ＞ 14"
+critical = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 5 },
@@ -617,6 +661,7 @@ rands = [
 game_system = "NightWizard"
 input = "2R6M[1]"
 output = "(2R6M[1,0]C[10]F[5]) ＞ 1+10[5,5]+3[2,1] ＞ クリティカル ＞ 14"
+critical = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 5 },
@@ -664,6 +709,7 @@ rands = [
 game_system = "NightWizard"
 input = "2R6M[50+5]C[7,10]F[2,5]"
 output = "(2R6M[55,0]C[7,10]F[2,5]) ＞ 55-10[3,2] ＞ ファンブル ＞ 45"
+fumble = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 2 },
@@ -709,6 +755,7 @@ rands = [
 game_system = "NightWizard"
 input = "2R6M[50+5]C[7,10]F[2,5]"
 output = "(2R6M[55,0]C[7,10]F[2,5]) ＞ 55-10[1,1] ＞ ファンブル ＞ 45"
+fumble = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -718,6 +765,7 @@ rands = [
 game_system = "NightWizard"
 input = "2R6M[50+5]C[7,10]F[2,5]"
 output = "(2R6M[55,0]C[7,10]F[2,5]) ＞ 55-10[1,4] ＞ ファンブル ＞ 45"
+fumble = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 4 },
@@ -781,6 +829,7 @@ rands = [
 game_system = "NightWizard"
 input = "2R6M[10+1]C[7]F[10]"
 output = "(2R6M[11,0]C[7]F[10]) ＞ 11+10[1,6]+6[4,2] ＞ クリティカル ＞ 27"
+critical = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 6 },
@@ -819,6 +868,7 @@ rands = [
 game_system = "NightWizard"
 input = "2R6M[10+1]C[7]F[10]"
 output = "(2R6M[11,0]C[7]F[10]) ＞ 11+10[3,4]+6[3,3] ＞ クリティカル ＞ 27"
+critical = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 4 },
@@ -866,6 +916,7 @@ rands = [
 game_system = "NightWizard"
 input = "2R6M[50+5]C[10,11,12]F[5]"
 output = "(2R6M[55,0]C[10,11,12]F[5]) ＞ 55+10[5,5]+10[5,6]+10[6,6]+6[3,3] ＞ クリティカル ＞ 91"
+critical = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 5 },
@@ -917,6 +968,7 @@ rands = [
 game_system = "NightWizard"
 input = "2R6M[0+5,+3]C[8]F[6]"
 output = "(2R6M[5,3]C[8]F[6]) ＞ 5-10[5,1] ＞ ファンブル ＞ -5"
+fumble = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 1 },
@@ -935,6 +987,7 @@ rands = [
 game_system = "NightWizard"
 input = "2R6M[0+5,+3]C[8]F[6]"
 output = "(2R6M[5,3]C[8]F[6]) ＞ 8+10[5,3]+7[5,2] ＞ クリティカル ＞ 25"
+critical = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 3 },
@@ -946,6 +999,8 @@ rands = [
 game_system = "NightWizard"
 input = "2R6M[50+5]C[7,10]F[2,5]>=66"
 output = "(2R6M[55,0]C[7,10]F[2,5]>=66) ＞ 55-10[3,2] ＞ ファンブル ＞ 45 ＞ 失敗"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 2 },
@@ -955,6 +1010,7 @@ rands = [
 game_system = "NightWizard"
 input = "2R6M[50+5]C[7,10]F[2,5]>=66"
 output = "(2R6M[55,0]C[7,10]F[2,5]>=66) ＞ 55+11[5,6] ＞ 66 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 6 },

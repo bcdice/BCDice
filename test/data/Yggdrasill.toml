@@ -1403,6 +1403,7 @@ rands = [
 game_system = "Yggdrasill"
 input = "down"
 output = "気絶判定 ＞ 4 ＞ 回避"
+success = true
 rands = [
   { sides = 6, value = 4 },
 ]
@@ -1411,6 +1412,7 @@ rands = [
 game_system = "Yggdrasill"
 input = "down"
 output = "気絶判定 ＞ 3 ＞ 気絶【6R行動不能】"
+failure = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 6 },
@@ -1452,6 +1454,7 @@ rands = [
 game_system = "Yggdrasill"
 input = "guki"
 output = "(GUKI) ＞ 1 ＞ 失敗"
+failure = true
 rands = [
   { sides = 6, value = 1 },
 ]
@@ -1460,6 +1463,7 @@ rands = [
 game_system = "Yggdrasill"
 input = "guki"
 output = "(GUKI) ＞ 2 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 2 },
 ]
@@ -1468,6 +1472,7 @@ rands = [
 game_system = "Yggdrasill"
 input = "guki"
 output = "(GUKI) ＞ 3 ＞ 失敗"
+failure = true
 rands = [
   { sides = 6, value = 3 },
 ]
@@ -1476,6 +1481,7 @@ rands = [
 game_system = "Yggdrasill"
 input = "guki"
 output = "(GUKI) ＞ 4 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 4 },
 ]
@@ -1484,6 +1490,7 @@ rands = [
 game_system = "Yggdrasill"
 input = "guki"
 output = "(GUKI) ＞ 5 ＞ 失敗"
+failure = true
 rands = [
   { sides = 6, value = 5 },
 ]
@@ -1492,6 +1499,7 @@ rands = [
 game_system = "Yggdrasill"
 input = "guki"
 output = "(GUKI) ＞ 6 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 6 },
 ]
@@ -1652,6 +1660,7 @@ rands = [
 game_system = "Yggdrasill"
 input = "allr"
 output = "オールレンジ判定 ＞ 1 ＞ 発動失敗【技対象が敵味方含めた全員となる】"
+failure = true
 rands = [
   { sides = 6, value = 1 },
 ]
@@ -1660,6 +1669,7 @@ rands = [
 game_system = "Yggdrasill"
 input = "allr"
 output = "オールレンジ判定 ＞ 2 ＞ 発動成功"
+success = true
 rands = [
   { sides = 6, value = 2 },
 ]
@@ -1668,6 +1678,7 @@ rands = [
 game_system = "Yggdrasill"
 input = "allr"
 output = "オールレンジ判定 ＞ 3 ＞ 発動成功"
+success = true
 rands = [
   { sides = 6, value = 3 },
 ]
@@ -1676,6 +1687,7 @@ rands = [
 game_system = "Yggdrasill"
 input = "allr"
 output = "オールレンジ判定 ＞ 4 ＞ 発動成功"
+success = true
 rands = [
   { sides = 6, value = 4 },
 ]
@@ -1684,6 +1696,7 @@ rands = [
 game_system = "Yggdrasill"
 input = "allr"
 output = "オールレンジ判定 ＞ 5 ＞ 発動成功"
+success = true
 rands = [
   { sides = 6, value = 5 },
 ]
@@ -1692,6 +1705,7 @@ rands = [
 game_system = "Yggdrasill"
 input = "allr"
 output = "オールレンジ判定 ＞ 6 ＞ 発動成功"
+success = true
 rands = [
   { sides = 6, value = 6 },
 ]
@@ -1700,6 +1714,7 @@ rands = [
 game_system = "Yggdrasill"
 input = "pafe"
 output = "発動ロール ＞ 1 ＞ 発動失敗【通常命中・回避判定となり、発動時のアクション内の命中力＆回避力が半減する】"
+failure = true
 rands = [
   { sides = 6, value = 1 },
 ]
@@ -1708,6 +1723,7 @@ rands = [
 game_system = "Yggdrasill"
 input = "pafe"
 output = "発動ロール ＞ 2 ＞ 発動成功"
+success = true
 rands = [
   { sides = 6, value = 2 },
 ]
@@ -1716,6 +1732,7 @@ rands = [
 game_system = "Yggdrasill"
 input = "pafe"
 output = "発動ロール ＞ 3 ＞ 発動成功"
+success = true
 rands = [
   { sides = 6, value = 3 },
 ]
@@ -1724,6 +1741,7 @@ rands = [
 game_system = "Yggdrasill"
 input = "pafe"
 output = "発動ロール ＞ 4 ＞ 発動成功"
+success = true
 rands = [
   { sides = 6, value = 4 },
 ]
@@ -1732,6 +1750,7 @@ rands = [
 game_system = "Yggdrasill"
 input = "pafe"
 output = "発動ロール ＞ 5 ＞ 発動成功"
+success = true
 rands = [
   { sides = 6, value = 5 },
 ]
@@ -1740,6 +1759,7 @@ rands = [
 game_system = "Yggdrasill"
 input = "pafe"
 output = "発動ロール ＞ 6 ＞ 発動成功"
+success = true
 rands = [
   { sides = 6, value = 6 },
 ]

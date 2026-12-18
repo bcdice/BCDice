@@ -271,6 +271,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4CL6>=6 目標値付き 通常"
 output = "(4CL>=6) ＞ [2, 3, 5, 6] ＞ 成功 シフト6"
+success = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 2 },
@@ -282,6 +283,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4cL>=6"
 output = "(4CL>=6) ＞ [1, 4, 5, 5] ＞ 失敗 シフト4"
+failure = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 1 },
@@ -293,6 +295,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4cL7>=6"
 output = "(4CL7>=6) ＞ [1, 4, 5, 5] ＞ 失敗 シフト4"
+failure = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 1 },
@@ -304,6 +307,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4cL6>=7 1～6(7)に丸められる"
 output = "(4CL>=6) ＞ [1, 4, 5, 5] ＞ 失敗 シフト4"
+failure = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 1 },
@@ -315,6 +319,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4cL7>=7"
 output = "(4CL7>=7) ＞ [1, 4, 5, 5] ＞ 失敗 シフト4"
+failure = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 1 },
@@ -326,6 +331,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4cL>=0"
 output = "(4CL>=1) ＞ [1, 4, 5, 5] ＞ 成功 シフト1"
+success = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 1 },
@@ -337,6 +343,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4cL6>=0"
 output = "(4CL>=1) ＞ [1, 4, 5, 5] ＞ 成功 シフト1"
+success = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 1 },
@@ -348,6 +355,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4cL7>=0"
 output = "(4CL7>=1) ＞ [1, 4, 5, 5] ＞ 成功 シフト1"
+success = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 1 },
@@ -359,6 +367,7 @@ rands = [
 game_system = "OracleEngine"
 input = "2CL+1>=4 目標値付き 足し算"
 output = "(2CL+1>=4) ＞ [3, 4] ＞ 成功 シフト4"
+success = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 2 },
@@ -368,6 +377,7 @@ rands = [
 game_system = "OracleEngine"
 input = "2CL7+1>=4 成功でシフト＝＞目標値"
 output = "(2CL7+1>=4) ＞ [3, 4] ＞ 成功 シフト4"
+success = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 2 },
@@ -377,6 +387,7 @@ rands = [
 game_system = "OracleEngine"
 input = "2CL6+1>=4"
 output = "(2CL+1>=4) ＞ [3, 4] ＞ 成功 シフト4"
+success = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 2 },
@@ -386,6 +397,7 @@ rands = [
 game_system = "OracleEngine"
 input = "2CL+1>=4 失敗でシフト＝＞最大ダイス値-1"
 output = "(2CL+1>=4) ＞ [2, 3] ＞ 失敗 シフト2"
+failure = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 1 },
@@ -395,6 +407,7 @@ rands = [
 game_system = "OracleEngine"
 input = "2CL6+1>=4"
 output = "(2CL+1>=4) ＞ [2, 3] ＞ 失敗 シフト2"
+failure = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 1 },
@@ -404,6 +417,7 @@ rands = [
 game_system = "OracleEngine"
 input = "2CL7+1=>4 不等号は入れ替えヨシ"
 output = "(2CL7+1>=4) ＞ [2, 3] ＞ 失敗 シフト2"
+failure = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 1 },
@@ -413,6 +427,7 @@ rands = [
 game_system = "OracleEngine"
 input = "2CL+1>=12"
 output = "(2CL+1>=6) ＞ [5, 6] ＞ 成功 シフト6"
+success = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 6 },
@@ -422,6 +437,7 @@ rands = [
 game_system = "OracleEngine"
 input = "2CL6+1>=12"
 output = "(2CL+1>=6) ＞ [5, 6] ＞ 成功 シフト6"
+success = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 6 },
@@ -431,6 +447,7 @@ rands = [
 game_system = "OracleEngine"
 input = "2CL7+1>=12"
 output = "(2CL7+1>=7) ＞ [5, 7] ＞ 成功 シフト7"
+success = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 6 },
@@ -440,6 +457,7 @@ rands = [
 game_system = "OracleEngine"
 input = "2CL7+1+2+0>=12"
 output = "(2CL7+3>=7) ＞ [7, 7] ＞ 成功 シフト7"
+success = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 6 },
@@ -449,6 +467,7 @@ rands = [
 game_system = "OracleEngine"
 input = "2CL+0>=5"
 output = "(2CL>=5) ＞ [4, 6] ＞ 成功 シフト5"
+success = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 6 },
@@ -458,6 +477,7 @@ rands = [
 game_system = "OracleEngine"
 input = "3CL-1>=5 目標値付き 引き算"
 output = "(3CL-1>=5) ＞ [2, 3, 5] ＞ 成功 シフト5"
+success = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 6 },
@@ -468,6 +488,7 @@ rands = [
 game_system = "OracleEngine"
 input = "3CL6-1>=5"
 output = "(3CL-1>=5) ＞ [2, 3, 3] ＞ 失敗 シフト2"
+failure = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 4 },
@@ -478,6 +499,7 @@ rands = [
 game_system = "OracleEngine"
 input = "3CL6-1>=5"
 output = "(3CL-1>=5) ＞ [1, 1, 1] ＞ 失敗 シフト1"
+failure = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -488,6 +510,7 @@ rands = [
 game_system = "OracleEngine"
 input = "3CL6-0>=5"
 output = "(3CL>=5) ＞ [1, 3, 5] ＞ 成功 シフト5"
+success = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 1 },
@@ -498,6 +521,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4CL-1+1>=4 目標値付き 足し引き"
 output = "(4CL>=4) ＞ [1, 3, 4, 6] ＞ 成功 シフト4"
+success = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 6 },
@@ -509,6 +533,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4CL-1+1>=6"
 output = "(4CL>=6) ＞ [1, 3, 4, 5] ＞ 失敗 シフト4"
+failure = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 5 },
@@ -520,6 +545,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4CL+1-2>=4"
 output = "(4CL-1>=4) ＞ [1, 2, 3, 4] ＞ 成功 シフト4"
+success = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 5 },
@@ -531,6 +557,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4CL-2+1>=4"
 output = "(4CL-1>=4) ＞ [1, 2, 3, 4] ＞ 成功 シフト4"
+success = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 5 },
@@ -542,6 +569,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4CL-1+2>=6"
 output = "(4CL+1>=6) ＞ [2, 4, 5, 6] ＞ 成功 シフト6"
+success = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 5 },
@@ -553,6 +581,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4CL+2-1>=6"
 output = "(4CL+1>=6) ＞ [2, 4, 5, 6] ＞ 成功 シフト6"
+success = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 5 },
@@ -564,6 +593,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4CL6-2+1>=4"
 output = "(4CL-1>=4) ＞ [1, 2, 3, 4] ＞ 成功 シフト4"
+success = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 5 },
@@ -575,6 +605,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4CL7-1+2>=6"
 output = "(4CL7+1>=6) ＞ [2, 4, 5, 7] ＞ 成功 シフト6"
+success = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 6 },
@@ -586,6 +617,7 @@ rands = [
 game_system = "OracleEngine"
 input = "2R6 クリティカル"
 output = "(2R6) ＞ 12[6, 6] ＞ クリティカル!"
+critical = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
@@ -595,6 +627,7 @@ rands = [
 game_system = "OracleEngine"
 input = "2R6 ファンブル"
 output = "(2R6) ＞ 2[1, 1] ＞ ファンブル!"
+fumble = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -633,6 +666,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4R6 クリティカル,達成値がC値以上でクリティカル"
 output = "(4R6) ＞ 12[2, 4, 6, 6] ＞ クリティカル!"
+critical = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 4 },
@@ -644,6 +678,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4r6 ファンブル,達成値がF値以下でファンブル"
 output = "(4R6) ＞ 2[1, 1, 1, 1] ＞ ファンブル!"
+fumble = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -670,6 +705,7 @@ rands = [
 game_system = "OracleEngine"
 input = "8R6 クリティカル,達成値がC値以上でクリティカル"
 output = "(8R6) ＞ 12[2, 2, 3, 4, 4, 5, 6, 6] ＞ クリティカル!"
+critical = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
@@ -685,6 +721,7 @@ rands = [
 game_system = "OracleEngine"
 input = "8r6 ファンブル,達成値がF値以下でファンブル"
 output = "(8R6) ＞ 2[1, 1, 1, 1, 1, 1, 1, 1] ＞ ファンブル!"
+fumble = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -788,6 +825,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4r6+1 修正付き クリティカルだと達成値関係ない"
 output = "(4R6+1) ＞ 12[4, 5, 6, 6]+1 ＞ クリティカル!"
+critical = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 4 },
@@ -799,6 +837,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4r6+1 修正付き ファンブルでも達成値関係ない"
 output = "(4R6+1) ＞ 2[1, 1, 1, 1]+1 ＞ ファンブル!"
+fumble = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -821,6 +860,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4r6@10 C値付き C値以上のダイス合計でクリティカル"
 output = "(4R6c[10]) ＞ 10[1, 3, 4, 6] ＞ クリティカル!"
+critical = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 1 },
@@ -843,6 +883,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4r6@-2 C値付き @-nで12-nになる(下限2)"
 output = "(4R6c[10]) ＞ 10[1, 4, 4, 6] ＞ クリティカル!"
+critical = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 6 },
@@ -854,6 +895,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4r6@-99 C値付き @-nで12-nになる(下限2)"
 output = "(4R6c[2]) ＞ 3[1, 1, 1, 2] ＞ クリティカル!"
+critical = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -865,6 +907,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4r6@1 C値付き @-nで12-nになる(下限2)"
 output = "(4R6c[2]) ＞ 3[1, 1, 1, 2] ＞ クリティカル!"
+critical = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -887,6 +930,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4r6#4 修正付き F値以下のダイス合計でファンブル"
 output = "(4R6f[4]) ＞ 4[1, 2, 2, 2] ＞ ファンブル!"
+fumble = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 2 },
@@ -898,6 +942,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4r6#+2 F値付き #+nで2+nになる(上限12)"
 output = "(4R6f[4]) ＞ 4[1, 1, 1, 3] ＞ ファンブル!"
+fumble = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 3 },
@@ -909,6 +954,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4r6#+99 F値付き #+nで2+nになる(上限12)"
 output = "(4R6f[12]) ＞ 10[2, 4, 4, 6] ＞ ファンブル!"
+fumble = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 4 },
@@ -920,6 +966,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4r6#13 F値付き #+nで2+nになる(上限12)"
 output = "(4R6f[12]) ＞ 12[4, 4, 6, 6] ＞ ファンブル!"
+fumble = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 4 },
@@ -964,6 +1011,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4r6@7#10 C値F値付き C値以上F値以下でファンブル"
 output = "(4R6c[7]f[10]) ＞ 9[1, 3, 4, 5] ＞ ファンブル!"
+fumble = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 1 },
@@ -997,6 +1045,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4r6$3 ダイスブレイク付き ダイスの合計がファンブル値以下ならファンブルになる"
 output = "(4R6b[3]) ＞ 1[1]×[3, 5, 5] ＞ ファンブル!"
+fumble = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 1 },
@@ -1008,6 +1057,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4r6$4 ダイスブレイク付き 残るダイスがないときも = 絶対にファンブル"
 output = "(4R6b[4]) ＞ 0[]×[2, 4, 4, 5] ＞ ファンブル!"
+fumble = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 4 },
@@ -1019,6 +1069,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4r6$6 ダイスブレイク付き"
 output = "(4R6b[6]) ＞ 0[]×[2, 5, 6, 6] ＞ ファンブル!"
+fumble = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 2 },
@@ -1063,6 +1114,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4R6>=9 不等号付き"
 output = "(4R6>=9) ＞ 11[2, 4, 5, 6] ＞ 11 成功"
+success = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 5 },
@@ -1074,6 +1126,7 @@ rands = [
 game_system = "OracleEngine"
 input = "4R6=>9 不等号付き 逆でもよい"
 output = "(4R6>=9) ＞ 7[1, 1, 2, 5] ＞ 7 失敗"
+failure = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 5 },
@@ -1085,6 +1138,8 @@ rands = [
 game_system = "OracleEngine"
 input = "4R6>=9 不等号付き クリティカル、ファンブルでは関係なし"
 output = "(4R6>=9) ＞ 12[2, 4, 6, 6] ＞ クリティカル!"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 6 },
@@ -1096,6 +1151,8 @@ rands = [
 game_system = "OracleEngine"
 input = "4R6>=9 不等号付き クリティカル、ファンブルでは関係なし"
 output = "(4R6>=9) ＞ 2[1, 1, 1, 1] ＞ ファンブル!"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -1107,6 +1164,7 @@ rands = [
 game_system = "OracleEngine"
 input = "6r6+4@9#4$2>=9 全部乗せ"
 output = "(6R6+4c[9]f[4]b[2]>=9) ＞ 8[3, 3, 4, 4]×[5, 6]+4 ＞ 12 成功"
+success = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 3 },
@@ -1120,6 +1178,7 @@ rands = [
 game_system = "OracleEngine"
 input = "10R6+1@-2#3$4>=11 全部乗せ"
 output = "(10R6+1c[10]f[3]b[4]>=11) ＞ 9[1, 2, 3, 4, 4, 5]×[6, 6, 6, 6]+1 ＞ 10 失敗"
+failure = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 6 },

@@ -99,15 +99,17 @@ module BCDice
         # 成功度判定
         if dice_now <= fumble
           output += " ＞ ファンブル"
+          return Result.fumble(output)
         elsif dice_now >= crit
           output += " ＞ クリティカル ＞ " + get_hit_level_table(big_dice) + "(ダメージ+10) ＞ [#{dice_loc}]#{get_hit_location_table(dice_loc)}"
+          return Result.critical(output)
         elsif total_n >= diff
           output += " ＞ 成功 ＞ " + get_hit_level_table(big_dice) + " ＞ [#{dice_loc}]#{get_hit_location_table(dice_loc)}"
+          return Result.success(output)
         else
           output += " ＞ 失敗"
+          return Result.failure(output)
         end
-
-        return output
       end
 
       def eval_game_system_specific_command(command)

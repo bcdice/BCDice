@@ -98,7 +98,18 @@ module BCDice
           result
         ]
 
-        return sequence.compact.join(" ＞ ")
+        Result.new.tap do |r|
+          r.text = sequence.compact.join(" ＞ ")
+          r.fumble = dice == 1
+          r.critical = dice == 10
+          if r.fumble? || dice <= auto_failure_number
+            r.failure = true
+          elsif r.critical?
+            r.success = true
+          elsif target_number
+            r.condition = total >= target_number
+          end
+        end
       end
 
       # ダメージ算出+部位決定チャート

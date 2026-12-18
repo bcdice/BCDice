@@ -2,6 +2,7 @@
 game_system = "AFF2e"
 input = "FF8 ▼"
 output = "(2D6<=8) ＞ 5[4,1] ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 1 },
@@ -11,6 +12,7 @@ rands = [
 game_system = "AFF2e"
 input = "FF8 ▼"
 output = "(2D6<=8) ＞ 10[4,6] ＞ 失敗"
+failure = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 6 },
@@ -20,6 +22,7 @@ rands = [
 game_system = "AFF2e"
 input = "FF10-2 ▼"
 output = "(2D6<=8) ＞ 5[4,1] ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 1 },
@@ -29,6 +32,7 @@ rands = [
 game_system = "AFF2e"
 input = "FF10-2 ▼"
 output = "(2D6<=8) ＞ 10[4,6] ＞ 失敗"
+failure = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 6 },
@@ -38,6 +42,8 @@ rands = [
 game_system = "AFF2e"
 input = "FF10-2"
 output = "(2D6<=8) ＞ 2[1,1] ＞ 大成功！"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -47,6 +53,8 @@ rands = [
 game_system = "AFF2e"
 input = "FF10-2"
 output = "(2D6<=8) ＞ 12[6,6] ＞ 大失敗！"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
@@ -56,6 +64,7 @@ rands = [
 game_system = "AFF2e"
 input = "FF1"
 output = "(2D6<=1) ＞ 2[1,1] ＞ 成功（大成功ではない）"
+success = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -65,6 +74,7 @@ rands = [
 game_system = "AFF2e"
 input = "FF12"
 output = "(2D6<=12) ＞ 12[6,6] ＞ 失敗（大失敗ではない）"
+failure = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
@@ -92,6 +102,7 @@ rands = [
 game_system = "AFF2e"
 input = "FR8 ▼"
 output = "(2D6+8) ＞ 12[6,6]+8 ＞ 強打！ ＞ 20"
+critical = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
@@ -101,6 +112,7 @@ rands = [
 game_system = "AFF2e"
 input = "FR8 ▼"
 output = "(2D6+8) ＞ 2[1,1]+8 ＞ ファンブル！ ＞ 10"
+fumble = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },

@@ -74,7 +74,12 @@ module BCDice
             result_str(success, fumble, critical, diff)
           ]
 
-          return output_parts.join(' ＞ ')
+          return Result.new.tap do |r|
+                   r.text = output_parts.join(' ＞ ')
+                   r.condition = success
+                   r.critical = critical && !fumble
+                   r.fumble = fumble
+                 end
         end
 
         private

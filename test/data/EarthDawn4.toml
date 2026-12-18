@@ -11,6 +11,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "4E6"
 output = "ステップ4>=6 ＞ 1d6[5] ＞ 5 ＞ 失敗"
+failure = true
 rands = [
   { sides = 6, value = 5 },
 ]
@@ -19,6 +20,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "4E2"
 output = "ステップ4>=2 ＞ 1d6[5] ＞ 5 ＞ 成功 レベル：1"
+success = true
 rands = [
   { sides = 6, value = 5 },
 ]
@@ -27,6 +29,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "4E2"
 output = "ステップ4>=2 ＞ 1d6[7] ＞ 7 ＞ 成功 レベル：2"
+success = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 1 },
@@ -36,6 +39,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "6E2"
 output = "ステップ6>=2 ＞ 1d10[7] ＞ 7 ＞ 成功 レベル：2"
+success = true
 rands = [
   { sides = 10, value = 7 },
 ]
@@ -44,6 +48,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "7E1"
 output = "ステップ7>=1 ＞ 1d12[10] ＞ 10 ＞ 成功 レベル：2"
+success = true
 rands = [
   { sides = 12, value = 10 },
 ]
@@ -52,6 +57,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "7E1"
 output = "ステップ7>=1 ＞ 1d12[11] ＞ 11 ＞ 成功 レベル：3"
+success = true
 rands = [
   { sides = 12, value = 11 },
 ]
@@ -60,6 +66,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "8E2"
 output = "ステップ8>=2 ＞ 2d6[5,11] ＞ 16 ＞ 成功 レベル：3"
+success = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 6 },
@@ -70,6 +77,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "9E2"
 output = "ステップ9>=2 ＞ 1d8[7]+1d6[10] ＞ 17 ＞ 成功 レベル：4"
+success = true
 rands = [
   { sides = 8, value = 7 },
   { sides = 6, value = 6 },
@@ -80,6 +88,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "10E2"
 output = "ステップ10>=2 ＞ 2d8[5,5] ＞ 10 ＞ 成功 レベル：2"
+success = true
 rands = [
   { sides = 8, value = 5 },
   { sides = 8, value = 5 },
@@ -89,6 +98,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "11E2"
 output = "ステップ11>=2 ＞ 1d10[5]+1d8[5] ＞ 10 ＞ 成功 レベル：2"
+success = true
 rands = [
   { sides = 10, value = 5 },
   { sides = 8, value = 5 },
@@ -98,6 +108,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "12E2"
 output = "ステップ12>=2 ＞ 2d10[5,5] ＞ 10 ＞ 成功 レベル：2"
+success = true
 rands = [
   { sides = 10, value = 5 },
   { sides = 10, value = 5 },
@@ -107,6 +118,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "13E2"
 output = "ステップ13>=2 ＞ 1d12[5]+1d10[5] ＞ 10 ＞ 成功 レベル：2"
+success = true
 rands = [
   { sides = 12, value = 5 },
   { sides = 10, value = 5 },
@@ -116,6 +128,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "14E2"
 output = "ステップ14>=2 ＞ 2d12[5,5] ＞ 10 ＞ 成功 レベル：2"
+success = true
 rands = [
   { sides = 12, value = 5 },
   { sides = 12, value = 5 },
@@ -125,6 +138,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "15E2"
 output = "ステップ15>=2 ＞ 1d12[5]+2d6[5,5] ＞ 15 ＞ 成功 レベル：3"
+success = true
 rands = [
   { sides = 12, value = 5 },
   { sides = 6, value = 5 },
@@ -135,6 +149,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "16E2"
 output = "ステップ16>=2 ＞ 1d12[5]+1d8[2]+1d6[5] ＞ 12 ＞ 成功 レベル：3"
+success = true
 rands = [
   { sides = 12, value = 5 },
   { sides = 8, value = 2 },
@@ -145,6 +160,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "17E2"
 output = "ステップ17>=2 ＞ 1d12[5]+2d8[5,5] ＞ 15 ＞ 成功 レベル：3"
+success = true
 rands = [
   { sides = 12, value = 5 },
   { sides = 8, value = 5 },
@@ -155,6 +171,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "18E2"
 output = "ステップ18>=2 ＞ 1d12[11]+1d10[9]+1d8[7] ＞ 27 ＞ 成功 レベル：6"
+success = true
 rands = [
   { sides = 12, value = 11 },
   { sides = 10, value = 9 },
@@ -165,6 +182,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "19E2"
 output = "ステップ19>=2 ＞ 1d20[2]+2d6[2,2] ＞ 6 ＞ 成功 レベル：1"
+success = true
 rands = [
   { sides = 20, value = 2 },
   { sides = 6, value = 2 },
@@ -175,6 +193,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "20E2"
 output = "ステップ20>=2 ＞ 1d20[2]+1d8[2]+1d6[2] ＞ 6 ＞ 成功 レベル：1"
+success = true
 rands = [
   { sides = 20, value = 2 },
   { sides = 8, value = 2 },
@@ -185,6 +204,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "30E2"
 output = "ステップ30>=2 ＞ 2d20[2,2]+2d6[2,2] ＞ 8 ＞ 成功 レベル：2"
+success = true
 rands = [
   { sides = 20, value = 2 },
   { sides = 20, value = 2 },
@@ -196,6 +216,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "40E2"
 output = "ステップ40>=2 ＞ 2d20[2,2]+1d12[2]+1d10[2]+1d8[2] ＞ 10 ＞ 成功 レベル：2"
+success = true
 rands = [
   { sides = 20, value = 2 },
   { sides = 20, value = 2 },
@@ -208,6 +229,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "40E3"
 output = "ステップ40>=3 ＞ 2d20[1,1]+1d12[1]+1d10[1]+1d8[1] ＞ 5 ＞ 自動失敗"
+failure = true
 rands = [
   { sides = 20, value = 1 },
   { sides = 20, value = 1 },
@@ -220,6 +242,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "40E4"
 output = "ステップ40>=4 ＞ 2d20[2,1]+1d12[1]+1d10[1]+1d8[1] ＞ 6 ＞ 成功 レベル：1"
+success = true
 rands = [
   { sides = 20, value = 2 },
   { sides = 20, value = 1 },
@@ -232,6 +255,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "14E10"
 output = "ステップ14>=10 ＞ 2d12[1,1] ＞ 2 ＞ 自動失敗"
+failure = true
 rands = [
   { sides = 12, value = 1 },
   { sides = 12, value = 1 },
@@ -241,6 +265,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "14E10"
 output = "ステップ14>=10 ＞ 2d12[1,1] ＞ 2 ＞ 自動失敗"
+failure = true
 rands = [
   { sides = 12, value = 1 },
   { sides = 12, value = 1 },
@@ -259,6 +284,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "10E8"
 output = "ステップ10>=8 ＞ 2d8[2,2] ＞ 4 ＞ 失敗"
+failure = true
 rands = [
   { sides = 8, value = 2 },
   { sides = 8, value = 2 },
@@ -268,6 +294,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "10E8+1"
 output = "ステップ10>=8 ＞ 2d8[2,2]+1 ＞ 5 ＞ 失敗"
+failure = true
 rands = [
   { sides = 8, value = 2 },
   { sides = 8, value = 2 },
@@ -277,6 +304,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "10E8K"
 output = "ステップ10>=8 ＞ 2d8[2,3]+1d6[3] ＞ 8 ＞ 成功 レベル：1"
+success = true
 rands = [
   { sides = 8, value = 2 },
   { sides = 8, value = 3 },
@@ -287,6 +315,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "10E8k+1"
 output = "ステップ10>=8 ＞ 2d8[2,3]+1d6[3]+1 ＞ 9 ＞ 成功 レベル：1"
+success = true
 rands = [
   { sides = 8, value = 2 },
   { sides = 8, value = 3 },
@@ -329,6 +358,7 @@ rands = [
 game_system = "EarthDawn4"
 input = "10E16k+4E"
 output = "ステップ10+ステップ4>=16 ＞ (2d8[2,3]+1d6[3])+(1d6[8]) ＞ (8+8) ＞ 16 ＞ 成功 レベル：1"
+success = true
 rands = [
   { sides = 8, value = 2 },
   { sides = 8, value = 3 },

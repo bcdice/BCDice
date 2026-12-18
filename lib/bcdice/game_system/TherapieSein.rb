@@ -66,7 +66,7 @@ module BCDice
 
         if hasCritical && (dice == 12)
           result += " ＞ クリティカル！"
-          return result
+          return Result.critical(result)
         end
 
         result += " ＞ #{successValue}#{targetText}"
@@ -79,7 +79,7 @@ module BCDice
           result += " ＞ 【失敗】"
         end
 
-        return result
+        return successValue >= target ? Result.success(result) : Result.failure(result)
       end
 
       def getValueText(value)

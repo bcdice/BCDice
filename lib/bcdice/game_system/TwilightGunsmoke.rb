@@ -92,7 +92,18 @@ module BCDice
           result,
         ]
 
-        return sequence.join(" ＞ ")
+        Result.new.tap do |r|
+          r.text = sequence.join(" ＞ ")
+          r.critical = dice_value >= critical
+          r.fumble = !r.critical? && dice_value <= fumble
+          if r.critical?
+            r.success = true
+          elsif r.fumble?
+            r.failure = true
+          else
+            r.condition = total >= target
+          end
+        end
       end
 
       # オプニング, エンディング, 情報収集チャート用のテーブル

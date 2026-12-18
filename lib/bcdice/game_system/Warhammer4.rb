@@ -412,28 +412,31 @@ module BCDice
 
         target_number = m[1].to_i
         total = @randomizer.roll_once(100)
-        result = result_1d100(total, total, :<=, target_number)&.text
+        result = result_1d100(total, total, :<=, target_number)
 
         sequence = [
           "(#{command})",
           total,
-          result,
-          additional_result(total, target_number),
+          result.text,
+          additional_result(total, target_number, result),
         ].compact
 
-        return sequence.join(" ＞ ")
+        result.text = sequence.join(" ＞ ")
+        return result
       end
 
-      def additional_result(total, target_number)
+      def additional_result(total, target_number, result)
         tens, ones = split_d100(total)
         if (total > target_number) || (total > 95) # 自動失敗時のファンブル処理も
           if ones == tens
+            result.fumble = true
             "ファンブル"
           else
             # 一の位と十の位を入れ替えて参照する
             "(#{HIT_PARTS_TABLE.fetch(merge_d100(ones, tens)).content})"
           end
         elsif ones == tens
+          result.critical = true
           "クリティカル"
         else
           # 一の位と十の位を入れ替えて参照する

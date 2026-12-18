@@ -110,7 +110,7 @@ module BCDice
 
       # カオスフレア専用コマンド
       # @param command [String]
-      # @return [String, nil]
+      # @return [Result, nil]
       def cf_roll(command)
         parser = Command::Parser.new(/\d*CF/, round_type: round_type)
                                 .enable_critical
@@ -158,7 +158,14 @@ module BCDice
           ("差分値 #{difference(total)}" if @cmd.target_number),
         ].compact
 
-        return sequence.join(" ＞ ")
+        return Result.new.tap do |result|
+                 result.text = sequence.join(" ＞ ")
+                 result.critical = is_critical
+                 result.fumble = is_fumble
+                 if @cmd.target_number
+                   result.condition = total >= @cmd.target_number
+                 end
+               end
       end
 
       # @param total [Integer] 合計値

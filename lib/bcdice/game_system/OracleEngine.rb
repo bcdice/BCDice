@@ -82,7 +82,12 @@ MESSAGETEXT
           result_clutch(dice_list.last)
         ]
 
-        return sequence.join(' ＞ ')
+        output = sequence.join(' ＞ ')
+        return output if @cmd.cmp_op != :>=
+
+        Result.new(output).tap do |r|
+          r.condition = dice_list.last >= @cmd.target_number
+        end
       end
 
       def expr_clutch()
@@ -150,7 +155,12 @@ MESSAGETEXT
           result_r(dice_total, total)
         ]
 
-        return sequence.join(' ＞ ')
+        Result.new.tap do |r|
+          r.text = sequence.join(' ＞ ')
+          r.fumble = dice_total <= @fumble
+          r.critical = !r.fumble? && dice_total >= @critical
+          r.condition = total >= @cmd.target_number if @cmd.cmp_op == :>=
+        end
       end
 
       def expr_r()

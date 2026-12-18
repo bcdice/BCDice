@@ -17,6 +17,8 @@ rands = [
 game_system = "GoblinSlayer"
 input = "GS"
 output = "(GS) ＞ 12[6,6] ＞ 12 ＞ 大成功"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
@@ -26,6 +28,8 @@ rands = [
 game_system = "GoblinSlayer"
 input = "GS"
 output = "(GS) ＞ 2[1,1] ＞ 2 ＞ 大失敗"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -44,6 +48,8 @@ rands = [
 game_system = "GoblinSlayer"
 input = "GS10"
 output = "(GS10) ＞ 10 + 12[6,6] ＞ 22 ＞ 大成功"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
@@ -53,6 +59,8 @@ rands = [
 game_system = "GoblinSlayer"
 input = "GS10"
 output = "(GS10) ＞ 10 + 2[1,1] ＞ 12 ＞ 大失敗"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -62,6 +70,7 @@ rands = [
 game_system = "GoblinSlayer"
 input = "GS>=5"
 output = "(GS>=5) ＞ 5[2,3] ＞ 5 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -71,6 +80,7 @@ rands = [
 game_system = "GoblinSlayer"
 input = "GS>=5"
 output = "(GS>=5) ＞ 4[1,3] ＞ 4 ＞ 失敗"
+failure = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 3 },
@@ -80,6 +90,8 @@ rands = [
 game_system = "GoblinSlayer"
 input = "GS>=5"
 output = "(GS>=5) ＞ 12[6,6] ＞ 12 ＞ 大成功"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
@@ -89,6 +101,8 @@ rands = [
 game_system = "GoblinSlayer"
 input = "GS>=5"
 output = "(GS>=5) ＞ 2[1,1] ＞ 2 ＞ 大失敗"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -98,6 +112,7 @@ rands = [
 game_system = "GoblinSlayer"
 input = "GS10>=15"
 output = "(GS10>=15) ＞ 10 + 5[2,3] ＞ 15 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -107,6 +122,7 @@ rands = [
 game_system = "GoblinSlayer"
 input = "GS10>=15"
 output = "(GS10>=15) ＞ 10 + 4[1,3] ＞ 14 ＞ 失敗"
+failure = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 3 },
@@ -116,6 +132,8 @@ rands = [
 game_system = "GoblinSlayer"
 input = "GS10>=15"
 output = "(GS10>=15) ＞ 10 + 12[6,6] ＞ 22 ＞ 大成功"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
@@ -125,6 +143,8 @@ rands = [
 game_system = "GoblinSlayer"
 input = "GS10>=15"
 output = "(GS10>=15) ＞ 10 + 2[1,1] ＞ 12 ＞ 大失敗"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -134,6 +154,8 @@ rands = [
 game_system = "GoblinSlayer"
 input = "GS@10"
 output = "(GS@10) ＞ 10[5,5] ＞ 10 ＞ 大成功"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 5 },
@@ -143,6 +165,8 @@ rands = [
 game_system = "GoblinSlayer"
 input = "GS@10>=9"
 output = "(GS@10>=9) ＞ 10[5,5] ＞ 10 ＞ 大成功"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 5 },
@@ -161,6 +185,7 @@ rands = [
 game_system = "GoblinSlayer"
 input = "GS@10>=9"
 output = "(GS@10>=9) ＞ 9[4,5] ＞ 9 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 5 },
@@ -179,6 +204,8 @@ rands = [
 game_system = "GoblinSlayer"
 input = "GS#3"
 output = "(GS#3) ＞ 3[1,2] ＞ 3 ＞ 大失敗"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 2 },
@@ -197,6 +224,8 @@ rands = [
 game_system = "GoblinSlayer"
 input = "GS1#3"
 output = "(GS1#3) ＞ 1 + 3[1,2] ＞ 4 ＞ 大失敗"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 2 },
@@ -206,6 +235,8 @@ rands = [
 game_system = "GoblinSlayer"
 input = "GS@9#4"
 output = "(GS@9#4) ＞ 9[4,5] ＞ 9 ＞ 大成功"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 5 },
@@ -215,6 +246,8 @@ rands = [
 game_system = "GoblinSlayer"
 input = "GS@9#4"
 output = "(GS@9#4) ＞ 4[2,2] ＞ 4 ＞ 大失敗"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 2 },
@@ -224,6 +257,8 @@ rands = [
 game_system = "GoblinSlayer"
 input = "GS#4@9"
 output = "(GS#4@9) ＞ 4[2,2] ＞ 4 ＞ 大失敗"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 2 },
@@ -233,6 +268,7 @@ rands = [
 game_system = "GoblinSlayer"
 input = "GS>5"
 output = "(GS>5) ＞ 5[2,3] ＞ 5 ＞ 失敗"
+failure = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -242,6 +278,7 @@ rands = [
 game_system = "GoblinSlayer"
 input = "GS>5"
 output = "(GS>5) ＞ 6[3,3] ＞ 6 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 3 },
@@ -251,6 +288,7 @@ rands = [
 game_system = "GoblinSlayer"
 input = "GS10>15"
 output = "(GS10>15) ＞ 10 + 5[2,3] ＞ 15 ＞ 失敗"
+failure = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -260,6 +298,7 @@ rands = [
 game_system = "GoblinSlayer"
 input = "GS10>15"
 output = "(GS10>15) ＞ 10 + 6[3,3] ＞ 16 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 3 },
@@ -269,6 +308,7 @@ rands = [
 game_system = "GoblinSlayer"
 input = "GS+2>5"
 output = "(GS+2>5) ＞ 2 + 5[2,3] ＞ 7 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -278,6 +318,7 @@ rands = [
 game_system = "GoblinSlayer"
 input = "GS+2>5"
 output = "(GS+2>5) ＞ 2 + 6[3,3] ＞ 8 ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 3 },
@@ -299,6 +340,7 @@ rands = []
 game_system = "GoblinSlayer"
 input = "MCPI$3"
 output = "祈念(2d6) ＞ 2[1,1] ＞ 2 ＞ 失敗, 因果点：3点 → 4点"
+failure = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -308,6 +350,7 @@ rands = [
 game_system = "GoblinSlayer"
 input = "MCPI$4"
 output = "祈念(2d6) ＞ 3[1,2] ＞ 3 ＞ 失敗, 因果点：4点 → 5点"
+failure = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 2 },
@@ -317,6 +360,7 @@ rands = [
 game_system = "GoblinSlayer"
 input = "MCPI$5"
 output = "祈念(2d6) ＞ 5[2,3] ＞ 5 ＞ 成功, 因果点：5点 → 6点"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 3 },
@@ -326,6 +370,7 @@ rands = [
 game_system = "GoblinSlayer"
 input = "MCPI$6"
 output = "祈念(2d6) ＞ 12[6,6] ＞ 12 ＞ 成功, 因果点：6点 → 7点"
+success = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
@@ -335,6 +380,7 @@ rands = [
 game_system = "GoblinSlayer"
 input = "MCPI1$7"
 output = "祈念(2d6+1) ＞ 6[3,3]+1 ＞ 7 ＞ 成功, 因果点：7点 → 8点"
+success = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 3 },
@@ -344,6 +390,7 @@ rands = [
 game_system = "GoblinSlayer"
 input = "MCPI+1$7"
 output = "祈念(2d6+1) ＞ 6[3,3]+1 ＞ 7 ＞ 成功, 因果点：7点 → 8点"
+success = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 3 },
@@ -353,6 +400,7 @@ rands = [
 game_system = "GoblinSlayer"
 input = "MCPI(1)$8"
 output = "祈念(2d6+1) ＞ 2[1,1]+1 ＞ 3 ＞ 失敗, 因果点：8点 → 9点"
+failure = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -362,6 +410,7 @@ rands = [
 game_system = "GoblinSlayer"
 input = "MCPI(2)$9"
 output = "祈念(2d6+2) ＞ 4[2,2]+2 ＞ 6 ＞ 失敗, 因果点：9点 → 10点"
+failure = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 2 },
@@ -371,6 +420,7 @@ rands = [
 game_system = "GoblinSlayer"
 input = "MCPI(2)$10"
 output = "祈念(2d6+2) ＞ 8[4,4]+2 ＞ 10 ＞ 成功, 因果点：10点 → 11点"
+success = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 4 },
@@ -380,6 +430,7 @@ rands = [
 game_system = "GoblinSlayer"
 input = "MCPI(3)$11"
 output = "祈念(2d6+3) ＞ 12[6,6]+3 ＞ 15 ＞ 成功, 因果点：11点 → 12点"
+success = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
@@ -501,6 +552,8 @@ rands = [
 game_system = "GoblinSlayer"
 input = "SGS"
 output = "(GS) ＞ 12[6,6] ＞ 12 ＞ 大成功"
+success = true
+critical = true
 secret = true
 rands = [
   { sides = 6, value = 6 },

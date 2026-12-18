@@ -210,6 +210,7 @@ rands = [
 game_system = "MeikyuKingdomBasic"
 input = "1MK>=2"
 output = "(1R6>=2) ＞ 6 ＞ 成功 ＆ 《気力》1点獲得"
+success = true
 rands = [
   { sides = 6, value = 6 },
 ]
@@ -218,6 +219,7 @@ rands = [
 game_system = "MeikyuKingdomBasic"
 input = "1MK+2>=2"
 output = "(1R6+2>=2) ＞ 6[6]+2 ＞ 8 ＞ 成功 ＆ 《気力》1点獲得"
+success = true
 rands = [
   { sides = 6, value = 6 },
 ]
@@ -226,6 +228,7 @@ rands = [
 game_system = "MeikyuKingdomBasic"
 input = "3MK+4>=10"
 output = "(3R6+4>=10) ＞ 9[1,3,6]+4 ＞ 13 ＞ 成功 ＆ 《気力》1点獲得"
+success = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 3 },
@@ -236,6 +239,8 @@ rands = [
 game_system = "MeikyuKingdomBasic"
 input = "4MK+1>=8"
 output = "(4R6+1>=8) ＞ 12[6,6,6,6]+1 ＞ 13 ＞ 絶対成功 ＆ 《気力》4点獲得"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
@@ -247,6 +252,8 @@ rands = [
 game_system = "MeikyuKingdomBasic"
 input = "4MK+1>=8"
 output = "(4R6+1>=8) ＞ 12[1,6,6,6]+1 ＞ 13 ＞ 絶対成功 ＆ 《気力》3点獲得"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 6 },
@@ -258,6 +265,8 @@ rands = [
 game_system = "MeikyuKingdomBasic"
 input = "4MK+1>=8"
 output = "(4R6+1>=8) ＞ 12[1,1,6,6]+1 ＞ 13 ＞ 絶対成功 ＆ 《気力》2点獲得"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },

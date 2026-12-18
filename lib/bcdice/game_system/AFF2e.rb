@@ -70,6 +70,9 @@ module BCDice
       end
 
       def eval_game_system_specific_command(command)
+        condition = nil
+        is_critical = false
+        is_fumble = false
         case command
         when /\AFF/
           # 対抗なしロール
@@ -87,6 +90,9 @@ module BCDice
           dice_str = dice_list.join(",")
           expr = "#{total}[#{dice_str}]"
           succ = successful_or_failed(total, diff)
+          condition = total == 2 || (total != 12 && total <= diff)
+          is_critical = total == 2 && diff > 1
+          is_fumble = total == 12 && diff < 12
           sequence = [parentheses(dice_command), expr, succ]
         when /\AFR/
           # 対抗ロール
@@ -104,6 +110,9 @@ module BCDice
           dice_str = dice_list.join(",")
           expr = "#{total}[#{dice_str}]#{explicit_sign corr}"
           crit = critical(total)
+          is_critical = total == 12
+          is_fumble = total == 2
+
           sequence = [parentheses(dice_command), expr, crit, total + corr].compact
         when /\AFD/
           # 武器防具ロール
@@ -134,7 +143,13 @@ module BCDice
         end
 
         result = sequence.join(' ＞ ')
-        return result
+        return result if condition.nil? && !is_critical && !is_fumble
+
+        Result.new(result).tap do |r|
+          r.condition = condition unless condition.nil?
+          r.critical = is_critical
+          r.fumble = is_fumble
+        end
       end
     end
   end

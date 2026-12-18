@@ -59,7 +59,12 @@ module BCDice
 
         result = "#{output}#{roundCountText}#{specialText}#{successText}#{fumbleText}"
 
-        return result
+        return result if successCount > 0
+
+        Result.new(result).tap do |r|
+          r.condition = false
+          r.fumble = fumbleCount == 1
+        end
       end
 
       def getDiceRollResult(diceCount, targetNumber, criticalValue, specialValue)

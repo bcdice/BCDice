@@ -2,6 +2,7 @@
 game_system = "MetalHeadExtream"
 input = "AR50"
 output = "AR1(ACC:96)：1D100<=50 ＞ [30] 成功 達成値：30"
+success = true
 rands = [
   { sides = 100, value = 30 },
 ]
@@ -10,6 +11,7 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "aR50"
 output = "AR1(ACC:96)：1D100<=50 ＞ [60] 失敗 達成値：0"
+failure = true
 rands = [
   { sides = 100, value = 60 },
 ]
@@ -18,6 +20,8 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "Ar50"
 output = "AR1(ACC:96)：1D100<=50 ＞ [1] 成功（クリティカル） 達成値：1"
+success = true
+critical = true
 rands = [
   { sides = 100, value = 1 },
 ]
@@ -26,6 +30,8 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "ar50"
 output = "AR1(ACC:96)：1D100<=50 ＞ [96] 失敗（アクシデント） 達成値：0"
+failure = true
+fumble = true
 rands = [
   { sides = 100, value = 96 },
 ]
@@ -34,6 +40,7 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "SR20"
 output = "SR1(ACC:96)：1D100<=20 ＞ [30] 失敗 達成値：0"
+failure = true
 rands = [
   { sides = 100, value = 30 },
 ]
@@ -42,6 +49,7 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "sR150"
 output = "SR1(ACC:96)：1D100<=150 ＞ [60] 成功 達成値：60"
+success = true
 rands = [
   { sides = 100, value = 60 },
 ]
@@ -50,6 +58,7 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "Sr30"
 output = "SR1(ACC:96)：1D100<=30 ＞ [31] 失敗 達成値：0"
+failure = true
 rands = [
   { sides = 100, value = 31 },
 ]
@@ -58,6 +67,8 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "sr50"
 output = "SR1(ACC:96)：1D100<=50 ＞ [100] 失敗（アクシデント） 達成値：0"
+failure = true
+fumble = true
 rands = [
   { sides = 100, value = 100 },
 ]
@@ -66,6 +77,7 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "AR50*2"
 output = "AR2(ACC:96)：1D100<=100[50*2] ＞ [30] 成功 達成値：30"
+success = true
 rands = [
   { sides = 100, value = 30 },
 ]
@@ -74,6 +86,7 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "SR50*4"
 output = "SR4(ACC:96)：1D100<=200[50*4] ＞ [30] 成功 達成値：30"
+success = true
 rands = [
   { sides = 100, value = 30 },
 ]
@@ -82,6 +95,7 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "SR50/2"
 output = "SR1/2(ACC:96)：1D100<=25[50/2] ＞ [30] 失敗 達成値：0"
+failure = true
 rands = [
   { sides = 100, value = 30 },
 ]
@@ -90,6 +104,7 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "AR50/4"
 output = "AR1/4(ACC:96)：1D100<=12[50/4] ＞ [30] 失敗 達成値：0"
+failure = true
 rands = [
   { sides = 100, value = 30 },
 ]
@@ -98,6 +113,7 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "AR50*2*2*2"
 output = "AR8(ACC:96)：1D100<=400[50*8] ＞ [30] 成功 達成値：30"
+success = true
 rands = [
   { sides = 100, value = 30 },
 ]
@@ -106,6 +122,7 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "AR50*2*2/2"
 output = "AR2(ACC:96)：1D100<=100[50*2] ＞ [30] 成功 達成値：30"
+success = true
 rands = [
   { sides = 100, value = 30 },
 ]
@@ -114,6 +131,7 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "AR50/2*2"
 output = "AR1(ACC:96)：1D100<=50 ＞ [30] 成功 達成値：30"
+success = true
 rands = [
   { sides = 100, value = 30 },
 ]
@@ -122,6 +140,7 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "AR50*2/2/2"
 output = "AR1/2(ACC:96)：1D100<=25[50/2] ＞ [30] 失敗 達成値：0"
+failure = true
 rands = [
   { sides = 100, value = 30 },
 ]
@@ -130,6 +149,7 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "AR100@90"
 output = "AR1(ACC:90)：1D100<=100 ＞ [30] 成功 達成値：30"
+success = true
 rands = [
   { sides = 100, value = 30 },
 ]
@@ -138,6 +158,8 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "AR100@90"
 output = "AR1(ACC:90)：1D100<=100 ＞ [61] 成功（クリティカル） 達成値：61"
+success = true
+critical = true
 rands = [
   { sides = 100, value = 61 },
 ]
@@ -146,6 +168,8 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "AR100@90"
 output = "AR1(ACC:90)：1D100<=100 ＞ [92] 失敗（アクシデント） 達成値：0"
+failure = true
+fumble = true
 rands = [
   { sides = 100, value = 92 },
 ]
@@ -154,6 +178,7 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "AR80A2"
 output = "AR1(ACC:96, ADV:*2)：1D100<=40[80/2] ＞ [30] 成功 達成値：60"
+success = true
 rands = [
   { sides = 100, value = 30 },
 ]
@@ -162,6 +187,7 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "AR80a4"
 output = "AR1(ACC:96, ADV:*4)：1D100<=20[80/4] ＞ [30] 失敗 達成値：0"
+failure = true
 rands = [
   { sides = 100, value = 30 },
 ]
@@ -170,6 +196,7 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "AR80A8"
 output = "AR1(ACC:96, ADV:*8)：1D100<=10[80/8] ＞ [10] 成功 達成値：80"
+success = true
 rands = [
   { sides = 100, value = 10 },
 ]
@@ -178,6 +205,7 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "AR80a6"
 output = "AR1(ACC:96)：1D100<=80 ＞ [30] 成功 達成値：30"
+success = true
 rands = [
   { sides = 100, value = 30 },
 ]
@@ -186,6 +214,7 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "AR20L1"
 output = "AR1(ACC:96, LUC:1)：1D100<=40[20*2] ＞ [50] 失敗 達成値：0"
+failure = true
 rands = [
   { sides = 100, value = 50 },
 ]
@@ -194,6 +223,7 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "AR20l2"
 output = "AR1(ACC:96, LUC:2)：1D100<=80[20*4] ＞ [50] 成功 達成値：50"
+success = true
 rands = [
   { sides = 100, value = 50 },
 ]
@@ -202,6 +232,7 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "AR20L3"
 output = "AR1(ACC:96, LUC:3)：1D100<=160[20*8] ＞ [50] 成功 達成値：50"
+success = true
 rands = [
   { sides = 100, value = 50 },
 ]
@@ -210,6 +241,7 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "AR80/2@95A2L2"
 output = "AR1/2(ACC:95, ADV:*2, LUC:2)：1D100<=80[80/2/2*4] ＞ [50] 成功 達成値：100"
+success = true
 rands = [
   { sides = 100, value = 50 },
 ]
@@ -218,6 +250,7 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "AR80/2L2@95A2"
 output = "AR1/2(ACC:95, ADV:*2, LUC:2)：1D100<=80[80/2/2*4] ＞ [50] 成功 達成値：100"
+success = true
 rands = [
   { sides = 100, value = 50 },
 ]
@@ -226,6 +259,7 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "AR80/2A2L2@95"
 output = "AR1/2(ACC:95, ADV:*2, LUC:2)：1D100<=80[80/2/2*4] ＞ [50] 成功 達成値：100"
+success = true
 rands = [
   { sides = 100, value = 50 },
 ]
@@ -234,6 +268,7 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "AR80/2A2A1A4"
 output = "AR1/2(ACC:96, ADV:*4)：1D100<=10[80/2/4] ＞ [50] 失敗 達成値：0"
+failure = true
 rands = [
   { sides = 100, value = 50 },
 ]
@@ -242,6 +277,7 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "AR80/2L2L1L4"
 output = "AR1/2(ACC:96, LUC:4)：1D100<=640[80/2*16] ＞ [50] 成功 達成値：50"
+success = true
 rands = [
   { sides = 100, value = 50 },
 ]
@@ -250,6 +286,7 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "AR80/2@90@80@98"
 output = "AR1/2(ACC:98)：1D100<=40[80/2] ＞ [50] 失敗 達成値：0"
+failure = true
 rands = [
   { sides = 100, value = 50 },
 ]
@@ -258,6 +295,8 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "AR50!M"
 output = "AR1(ACC:96)：1D100<=50 ＞ [30] 成功（クリティカル） 達成値：30 《ミューズ》"
+success = true
+critical = true
 rands = [
   { sides = 100, value = 30 },
 ]
@@ -266,6 +305,8 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "AR50!m"
 output = "AR1(ACC:96)：1D100<=50 ＞ [31] 成功（クリティカル） 達成値：31 《ミューズ》"
+success = true
+critical = true
 rands = [
   { sides = 100, value = 31 },
 ]
@@ -274,6 +315,7 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "AR50!M"
 output = "AR1(ACC:96)：1D100<=50 ＞ [32] 成功 達成値：32 《ミューズ》"
+success = true
 rands = [
   { sides = 100, value = 32 },
 ]
@@ -282,6 +324,8 @@ rands = [
 game_system = "MetalHeadExtream"
 input = "SR80/2@95A2L2!M"
 output = "SR1/2(ACC:95, ADV:*2, LUC:2)：1D100<=80[80/2/2*4] ＞ [50] 成功（クリティカル） 達成値：100 《ミューズ》"
+success = true
+critical = true
 rands = [
   { sides = 100, value = 50 },
 ]

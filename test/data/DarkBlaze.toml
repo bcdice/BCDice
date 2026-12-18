@@ -22,6 +22,8 @@ rands = [
 game_system = "DarkBlaze"
 input = "DB33"
 output = "(3R6[3,3]) ＞ 0[6,6,6] ＞ ファンブル"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
@@ -223,6 +225,8 @@ rands = [
 game_system = "DarkBlaze"
 input = "DB@3@1#1"
 output = "(3R6+1[3,1]) ＞ 7[1,2,2,3] ＞ クリティカル"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 2 },
@@ -422,6 +426,8 @@ rands = [
 game_system = "DarkBlaze"
 input = "DB23#1>=4"
 output = "(3R6+1[2,3]>=4) ＞ 9[1,2,2,5] ＞ クリティカル ＞ 成功"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 1 },
@@ -433,6 +439,7 @@ rands = [
 game_system = "DarkBlaze"
 input = "DB23#1>=4"
 output = "(3R6+1[2,3]>=4) ＞ 3[1,3,4,5] ＞ 失敗"
+failure = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 1 },
@@ -444,6 +451,7 @@ rands = [
 game_system = "DarkBlaze"
 input = "DB23#1>=4"
 output = "(3R6+1[2,3]>=4) ＞ 4[2,3,3,4] ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 4 },
@@ -455,6 +463,7 @@ rands = [
 game_system = "DarkBlaze"
 input = "DB23#1>=4"
 output = "(3R6+1[2,3]>=4) ＞ 3[2,3,4,5] ＞ 失敗"
+failure = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 2 },
@@ -466,6 +475,7 @@ rands = [
 game_system = "DarkBlaze"
 input = "DB23#1>=4"
 output = "(3R6+1[2,3]>=4) ＞ 2[2,4,5,6] ＞ 失敗"
+failure = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 2 },
@@ -477,6 +487,7 @@ rands = [
 game_system = "DarkBlaze"
 input = "DB23#1>=4"
 output = "(3R6+1[2,3]>=4) ＞ 4[1,2,5,5] ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 2 },
@@ -488,6 +499,7 @@ rands = [
 game_system = "DarkBlaze"
 input = "DB23#1>=4"
 output = "(3R6+1[2,3]>=4) ＞ 3[2,3,5,6] ＞ 失敗"
+failure = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 3 },
@@ -499,6 +511,7 @@ rands = [
 game_system = "DarkBlaze"
 input = "DB23#1>=4"
 output = "(3R6+1[2,3]>=4) ＞ 1[3,4,6,6] ＞ 失敗"
+failure = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 4 },
@@ -510,6 +523,7 @@ rands = [
 game_system = "DarkBlaze"
 input = "DB23#1>=4"
 output = "(3R6+1[2,3]>=4) ＞ 1[3,5,5,6] ＞ 失敗"
+failure = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 5 },
@@ -521,6 +535,7 @@ rands = [
 game_system = "DarkBlaze"
 input = "DB23#1>=4"
 output = "(3R6+1[2,3]>=4) ＞ 4[2,2,5,6] ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 6 },
@@ -532,6 +547,7 @@ rands = [
 game_system = "DarkBlaze"
 input = "3R6+1[3,3]>=4"
 output = "(3R6+1[3,3]>=4) ＞ 4[2,3,5,5] ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 5 },
@@ -543,6 +559,7 @@ rands = [
 game_system = "DarkBlaze"
 input = "3R6+1[3,3]>=4"
 output = "(3R6+1[3,3]>=4) ＞ 6[1,2,3,5] ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 5 },
@@ -554,6 +571,7 @@ rands = [
 game_system = "DarkBlaze"
 input = "3R6+1[3,3]>=4"
 output = "(3R6+1[3,3]>=4) ＞ 4[2,3,4,5] ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 5 },
@@ -565,6 +583,7 @@ rands = [
 game_system = "DarkBlaze"
 input = "3R6+1[3,3]>=4"
 output = "(3R6+1[3,3]>=4) ＞ 6[1,2,3,4] ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 4 },
@@ -576,6 +595,7 @@ rands = [
 game_system = "DarkBlaze"
 input = "3R6+1[3,3]>=4"
 output = "(3R6+1[3,3]>=4) ＞ 6[1,3,3,4] ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 4 },
@@ -587,6 +607,7 @@ rands = [
 game_system = "DarkBlaze"
 input = "3R6+1[3,3]>=4"
 output = "(3R6+1[3,3]>=4) ＞ 6[2,2,3,4] ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 2 },
@@ -598,6 +619,7 @@ rands = [
 game_system = "DarkBlaze"
 input = "3R6+1[3,3]>=4"
 output = "(3R6+1[3,3]>=4) ＞ 6[1,2,3,4] ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 4 },
@@ -609,6 +631,7 @@ rands = [
 game_system = "DarkBlaze"
 input = "3R6+1[3,3]>=4"
 output = "(3R6+1[3,3]>=4) ＞ 6[2,3,3,5] ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 2 },
@@ -620,6 +643,7 @@ rands = [
 game_system = "DarkBlaze"
 input = "3R6+1[3,3]>=4"
 output = "(3R6+1[3,3]>=4) ＞ 4[2,3,4,5] ＞ 成功"
+success = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 2 },
@@ -631,6 +655,7 @@ rands = [
 game_system = "DarkBlaze"
 input = "3R6+1[3,3]>=4"
 output = "(3R6+1[3,3]>=4) ＞ 2[2,5,6,6] ＞ 失敗"
+failure = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 5 },
@@ -678,6 +703,8 @@ rands = [
 game_system = "DarkBlaze"
 input = "DB53#2"
 output = "(3R6+2[5,3]) ＞ 9[1,1,1,6,6] ＞ クリティカル"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -702,6 +729,8 @@ rands = [
 game_system = "DarkBlaze"
 input = "DB53#2"
 output = "(3R6+2[5,3]) ＞ 9[1,1,2,2,4] ＞ クリティカル"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 1 },
   { sides = 6, value = 1 },
@@ -750,6 +779,8 @@ rands = [
 game_system = "DarkBlaze"
 input = "DB53#2"
 output = "(3R6+2[5,3]) ＞ 9[1,1,2,3,6] ＞ クリティカル"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 1 },

@@ -49,12 +49,19 @@ module BCDice
 
         yakuResult = getYaku(diceList)
         unless yakuResult.nil?
-          return getResultTextByDice(diceList, "【役】#{yakuResult}")
+          text = getResultTextByDice(diceList, "【役】#{yakuResult}")
+          if diceList == [1, 2, 3]
+            return Result.failure(text)
+          elsif diceList == [4, 5, 6]
+            return Result.success(text)
+          else
+            return Result.critical(text)
+          end
         end
 
         deme, zorome = getDemeZorome(diceList)
         if deme == 0
-          return getResultTextByDice(diceList, "失敗")
+          return Result.failure(getResultTextByDice(diceList, "失敗"))
         end
 
         yp = (zorome == 1 ? " YPが1増加" : "")
@@ -74,7 +81,7 @@ module BCDice
       end
 
       def getChombaResultText()
-        getResultText("チョムバ！！")
+        Result.fumble(getResultText("チョムバ！！"))
       end
 
       def getYaku(diceList)

@@ -75,7 +75,18 @@ module BCDice
 
         result = getCheckResult(dice_list, total, target)
 
-        return "(3d6<=#{target}) ＞ 出目#{diceText}＝合計#{total} ＞ #{result}"
+        Result.new.tap do |r|
+          r.text = "(3d6<=#{target}) ＞ 出目#{diceText}＝合計#{total} ＞ #{result}"
+          r.fumble = isFamble(dice_list.sort)
+          r.critical = isCritical(dice_list.sort)
+          if r.fumble?
+            r.failure = true
+          elsif r.critical?
+            r.success = true
+          else
+            r.condition = total <= target
+          end
+        end
       end
 
       def getCheckResult(diceList, total, target)
@@ -118,7 +129,18 @@ module BCDice
 
         result = getCheckResult(dice_list, total, target)
 
-        return "(あなたの値#{yourValue}、相手の値#{enemyValue}、3d6<=#{target}) ＞ 出目#{diceText}＝合計#{total} ＞ #{result}"
+        Result.new.tap do |r|
+          r.text = "(あなたの値#{yourValue}、相手の値#{enemyValue}、3d6<=#{target}) ＞ 出目#{diceText}＝合計#{total} ＞ #{result}"
+          r.fumble = isFamble(dice_list.sort)
+          r.critical = isCritical(dice_list.sort)
+          if r.fumble?
+            r.failure = true
+          elsif r.critical?
+            r.success = true
+          else
+            r.condition = total <= target
+          end
+        end
       end
 
       def getTargetFromValue(yourValue, enemyValue)
@@ -149,10 +171,16 @@ module BCDice
 
         result = getResistCheckResult(yourResult, enemyResult)
 
-        return "あなたの値#{yourValue}、相手の値#{enemyValue}
-(あなたのロール 3d6<=#{yourTarget}) ＞ #{yourDiceText}=#{yourTotal} ＞ #{yourResult}
-(相手のロール 3d6<=#{enemyTarget}) ＞ #{enemyDiceText}=#{enemyTotal} ＞ #{enemyResult}
-＞#{result}"
+        Result.new.tap do |r|
+          r.text = "あなたの値#{yourValue}、相手の値#{enemyValue}\n(あなたのロール 3d6<=#{yourTarget}) ＞ #{yourDiceText}=#{yourTotal} ＞ #{yourResult}\n(相手のロール 3d6<=#{enemyTarget}) ＞ #{enemyDiceText}=#{enemyTotal} ＞ #{enemyResult}\n＞#{result}"
+          r.fumble = isFamble(your_dice_list.sort)
+          r.critical = isCritical(your_dice_list.sort)
+          if getResultRank(yourResult) > getResultRank(enemyResult)
+            r.success = true
+          elsif getResultRank(yourResult) < getResultRank(enemyResult)
+            r.failure = true
+          end
+        end
       end
 
       def getResistCheckResult(yourResult, enemyResult)

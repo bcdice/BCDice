@@ -89,7 +89,10 @@ module BCDice
 
         result += getCheckFlagResult(total, flag)
 
-        return result
+        Result.new.tap do |r|
+          r.text = result
+          r.condition = total >= target
+        end
       end
 
       def getRollResult(skill)

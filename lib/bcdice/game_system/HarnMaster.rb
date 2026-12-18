@@ -70,7 +70,7 @@ module BCDice
         result = (dice <= toughness ? '成功' : '失敗')
 
         text = "ショック判定(ダメージ:#{damage}, 耐久力:#{toughness}) ＞ (#{dice}[#{diceText}]) ＞ #{result}"
-        return text
+        return dice <= toughness ? Result.success(text) : Result.failure(text)
       end
 
       def getStrikeLocationHuman(type)

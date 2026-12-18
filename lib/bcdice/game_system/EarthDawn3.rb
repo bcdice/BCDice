@@ -92,7 +92,9 @@ module BCDice
 
         output = "ステップ#{step}>=#{targetNumber} ＞ #{@string}"
 
-        return output
+        Result.new(output).tap do |r|
+          r.condition = !@isFailed && stepTotal >= targetNumber
+        end
       end
 
       def getModifyText(modify)

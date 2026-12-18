@@ -63,11 +63,14 @@ module BCDice
 
         total = dice_value + modify_number
 
+        is_fumble = dice_list.count(1) == dice_count
+        is_critical = !is_fumble && dice_list.count(6) >= 2
+        total = 0 if is_fumble
+
         result =
-          if dice_list.count(1) == dice_count
-            total = 0
+          if is_fumble
             "ファンブル"
-          elsif dice_list.count(6) >= 2
+          elsif is_critical
             "クリティカル"
           elsif target
             total >= target ? "成功" : "失敗"
@@ -80,7 +83,14 @@ module BCDice
           result
         ].compact
 
-        return sequence.join(" ＞ ")
+        return Result.new.tap do |r|
+          r.text = sequence.join(" ＞ ")
+          r.critical = is_critical
+          r.fumble = is_fumble
+          if is_critical || is_fumble || target
+            r.condition = is_critical || (!is_fumble && total >= target)
+          end
+        end
       end
 
       TEXTS = {

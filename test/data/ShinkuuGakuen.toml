@@ -2,6 +2,7 @@
 game_system = "ShinkuuGakuen"
 input = "RL0>=51"
 output = "(判定：0>=51) ＞ 1D100+0 ＞ 49+0 ＞ 49 ＞ 失敗"
+failure = true
 rands = [
   { sides = 100, value = 49 },
 ]
@@ -10,6 +11,7 @@ rands = [
 game_system = "ShinkuuGakuen"
 input = "RL0>=51"
 output = "(判定：0>=51) ＞ 1D100+0 ＞ 117[50,67]+0 ＞ 117 ＞ 成功"
+success = true
 rands = [
   { sides = 100, value = 50 },
   { sides = 100, value = 67 },
@@ -19,6 +21,7 @@ rands = [
 game_system = "ShinkuuGakuen"
 input = "RL0>=120"
 output = "(判定：0>=120) ＞ 1D100+0 ＞ 119[50,69]+0 ＞ 119 ＞ 失敗"
+failure = true
 rands = [
   { sides = 100, value = 50 },
   { sides = 100, value = 69 },
@@ -28,6 +31,7 @@ rands = [
 game_system = "ShinkuuGakuen"
 input = "RL0>=201"
 output = "(判定：0>=201) ＞ 1D100+0 ＞ 201[50,60,90,1]+0 ＞ 201 ＞ 成功"
+success = true
 rands = [
   { sides = 100, value = 50 },
   { sides = 100, value = 60 },
@@ -39,6 +43,7 @@ rands = [
 game_system = "ShinkuuGakuen"
 input = "RL1>=203"
 output = "(判定：1>=203) ＞ 1D100+1 ＞ 201[50,60,90,1]+1 ＞ 202 ＞ 失敗"
+failure = true
 rands = [
   { sides = 100, value = 50 },
   { sides = 100, value = 60 },
@@ -50,6 +55,7 @@ rands = [
 game_system = "ShinkuuGakuen"
 input = "RL2>=203"
 output = "(判定：2>=203) ＞ 1D100+2 ＞ 201[50,60,90,1]+2 ＞ 203 ＞ 成功"
+success = true
 rands = [
   { sides = 100, value = 50 },
   { sides = 100, value = 60 },
@@ -80,6 +86,8 @@ rands = [
 game_system = "ShinkuuGakuen"
 input = "RL9>=21"
 output = "(判定：9>=21) ＞ 1D100+9 ＞ 9+9 ＞ 18 ＞ ファンブル"
+failure = true
+fumble = true
 rands = [
   { sides = 100, value = 9 },
 ]
@@ -106,6 +114,7 @@ rands = [
 game_system = "ShinkuuGakuen"
 input = "RL9>=20"
 output = "(判定：9>=20) ＞ 1D100+9 ＞ 11+9 ＞ 20 ＞ 成功"
+success = true
 rands = [
   { sides = 100, value = 11 },
 ]
@@ -306,6 +315,7 @@ rands = [
 game_system = "ShinkuuGakuen"
 input = "MA1>=50"
 output = "(体術：1>=50) ＞ 1D100+1 ＞ 66+1 ＞ 67 ＞ 成功 ＞ 「バベルクランプル」盾受け不可、Ｂ・Ｄ"
+success = true
 rands = [
   { sides = 100, value = 66 },
 ]
