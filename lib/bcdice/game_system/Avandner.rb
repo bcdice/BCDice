@@ -93,7 +93,10 @@ module BCDice
 
         result += " / #{totalCriticalCount}クリティカル" if totalCriticalCount > 0
 
-        return result
+        Result.new(result).tap do |r|
+          r.condition = totalSuccessCount > 0
+          r.critical = totalCriticalCount > 0
+        end
       end
     end
   end
