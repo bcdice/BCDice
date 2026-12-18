@@ -78,6 +78,7 @@ module BCDice
         return {
           dice_count: dice_count,
           target: target,
+          target_specified: !m[3].nil?,
           damage: damage,
           critical_trigger: critical_trigger,
           critical_number: critical_number,
@@ -133,7 +134,10 @@ module BCDice
 
         result += " / #{translate('Airgetlamh.critical', count: total_critical_count)}" if total_critical_count > 0
 
-        return result
+        Result.new(result).tap do |r|
+          r.condition = total_success_count > 0 if parsed[:target_specified]
+          r.critical = total_critical_count > 0
+        end
       end
     end
   end

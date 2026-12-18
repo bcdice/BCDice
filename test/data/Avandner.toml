@@ -2,6 +2,7 @@
 game_system = "Avandner"
 input = "6AV3"
 output = "(6D10<=3) ＞ 0[10,10,10,10,10,10] ＞ 成功数：0"
+failure = true
 rands = [
   { sides = 10, value = 10 },
   { sides = 10, value = 10 },
@@ -15,6 +16,7 @@ rands = [
 game_system = "Avandner"
 input = "6AV3"
 output = "(6D10<=3) ＞ 2[2,3,4,5,6,6] ＞ 成功数：2"
+success = true
 rands = [
   { sides = 10, value = 2 },
   { sides = 10, value = 3 },
@@ -28,6 +30,8 @@ rands = [
 game_system = "Avandner"
 input = "6AV3"
 output = "(6D10<=3) ＞ 3[1,2,3,4,5,6]+0[6] ＞ 成功数：3 / 1クリティカル"
+success = true
+critical = true
 rands = [
   { sides = 10, value = 1 },
   { sides = 10, value = 2 },
@@ -42,6 +46,8 @@ rands = [
 game_system = "Avandner"
 input = "6AV3"
 output = "(6D10<=3) ＞ 3[1,1,3,4,5,6]+1[3,6] ＞ 成功数：4 / 2クリティカル"
+success = true
+critical = true
 rands = [
   { sides = 10, value = 1 },
   { sides = 10, value = 1 },
@@ -57,6 +63,8 @@ rands = [
 game_system = "Avandner"
 input = "6AV3"
 output = "(6D10<=3) ＞ 3[1,1,3,4,5,6]+1[1,6]+1[3] ＞ 成功数：5 / 3クリティカル"
+success = true
+critical = true
 rands = [
   { sides = 10, value = 1 },
   { sides = 10, value = 1 },
@@ -73,6 +81,7 @@ rands = [
 game_system = "Avandner"
 input = "6AV4C0"
 output = "(6D10<=4) ＞ 4[1,2,3,4,5,6] ＞ 成功数：4"
+success = true
 rands = [
   { sides = 10, value = 1 },
   { sides = 10, value = 2 },
@@ -86,6 +95,8 @@ rands = [
 game_system = "Avandner"
 input = "6AV4c2"
 output = "(6D10<=4) ＞ 4[1,2,3,4,5,6]+1[3,6] ＞ 成功数：5 / 2クリティカル"
+success = true
+critical = true
 rands = [
   { sides = 10, value = 1 },
   { sides = 10, value = 2 },
@@ -101,6 +112,8 @@ rands = [
 game_system = "Avandner"
 input = "6AV4c3" # クリティカル閾値の上限が 2 である（ 2 以下に丸められる）ことのテスト
 output = "(6D10<=4) ＞ 4[1,2,3,4,5,6]+1[3,6] ＞ 成功数：5 / 2クリティカル"
+success = true
+critical = true
 rands = [
   { sides = 10, value = 1 },
   { sides = 10, value = 2 },
@@ -116,6 +129,7 @@ rands = [
 game_system = "Avandner"
 input = "4AV3*5"
 output = "(4D10<=3) ＞ 0[6,6,6,6] ＞ Hits：0*5 ＞ 0ダメージ"
+failure = true
 rands = [
   { sides = 10, value = 6 },
   { sides = 10, value = 6 },
@@ -127,6 +141,7 @@ rands = [
 game_system = "Avandner"
 input = "4AV3x5"
 output = "(4D10<=3) ＞ 0[6,6,6,6] ＞ Hits：0*5 ＞ 0ダメージ"
+failure = true
 rands = [
   { sides = 10, value = 6 },
   { sides = 10, value = 6 },
@@ -138,6 +153,7 @@ rands = [
 game_system = "Avandner"
 input = "4AV3X5"
 output = "(4D10<=3) ＞ 0[6,6,6,6] ＞ Hits：0*5 ＞ 0ダメージ"
+failure = true
 rands = [
   { sides = 10, value = 6 },
   { sides = 10, value = 6 },
@@ -149,6 +165,7 @@ rands = [
 game_system = "Avandner"
 input = "4av3*5"
 output = "(4D10<=3) ＞ 2[2,3,4,5] ＞ Hits：2*5 ＞ 10ダメージ"
+success = true
 rands = [
   { sides = 10, value = 2 },
   { sides = 10, value = 3 },
@@ -160,6 +177,8 @@ rands = [
 game_system = "Avandner"
 input = "4Av3*5"
 output = "(4D10<=3) ＞ 2[1,1,6,6]+1[3,6] ＞ Hits：3*5 ＞ 15ダメージ / 2クリティカル"
+success = true
+critical = true
 rands = [
   { sides = 10, value = 1 },
   { sides = 10, value = 1 },
@@ -173,6 +192,7 @@ rands = [
 game_system = "Avandner"
 input = "5aV4*10"
 output = "(5D10<=4) ＞ 0[6,6,6,6,6] ＞ Hits：0*10 ＞ 0ダメージ"
+failure = true
 rands = [
   { sides = 10, value = 6 },
   { sides = 10, value = 6 },
@@ -185,6 +205,7 @@ rands = [
 game_system = "Avandner"
 input = "5AV4x10"
 output = "(5D10<=4) ＞ 3[2,3,4,5,6] ＞ Hits：3*10 ＞ 30ダメージ"
+success = true
 rands = [
   { sides = 10, value = 2 },
   { sides = 10, value = 3 },
@@ -197,6 +218,8 @@ rands = [
 game_system = "Avandner"
 input = "5AV4X10"
 output = "(5D10<=4) ＞ 4[1,2,3,4,5]+0[6] ＞ Hits：4*10 ＞ 40ダメージ / 1クリティカル"
+success = true
+critical = true
 rands = [
   { sides = 10, value = 1 },
   { sides = 10, value = 2 },
@@ -210,6 +233,8 @@ rands = [
 game_system = "Avandner"
 input = "5AV4*10"
 output = "(5D10<=4) ＞ 3[1,1,1,6,6]+2[1,1,6]+1[4,6] ＞ Hits：6*10 ＞ 60ダメージ / 5クリティカル"
+success = true
+critical = true
 rands = [
   { sides = 10, value = 1 },
   { sides = 10, value = 1 },
@@ -227,6 +252,7 @@ rands = [
 game_system = "Avandner"
 input = "5av3*5+10"
 output = "(5D10<=3) ＞ 0[6,6,6,6,6] ＞ Hits：0*5 + Trigger：0*10 ＞ 0ダメージ"
+failure = true
 rands = [
   { sides = 10, value = 6 },
   { sides = 10, value = 6 },
@@ -239,6 +265,7 @@ rands = [
 game_system = "Avandner"
 input = "5av3*5+10"
 output = "(5D10<=3) ＞ 2[2,3,4,5,6] ＞ Hits：2*5 + Trigger：0*10 ＞ 10ダメージ"
+success = true
 rands = [
   { sides = 10, value = 2 },
   { sides = 10, value = 3 },
@@ -251,6 +278,8 @@ rands = [
 game_system = "Avandner"
 input = "5av3*5+10"
 output = "(5D10<=3) ＞ 3[1,2,3,4,5]+1[3] ＞ Hits：4*5 + Trigger：1*10 ＞ 30ダメージ / 1クリティカル"
+success = true
+critical = true
 rands = [
   { sides = 10, value = 1 },
   { sides = 10, value = 2 },
@@ -264,6 +293,7 @@ rands = [
 game_system = "Avandner"
 input = "5av3*5+10c0"
 output = "(5D10<=3) ＞ 3[1,2,3,4,5] ＞ Hits：3*5 + Trigger：0*10 ＞ 15ダメージ"
+success = true
 rands = [
   { sides = 10, value = 1 },
   { sides = 10, value = 2 },

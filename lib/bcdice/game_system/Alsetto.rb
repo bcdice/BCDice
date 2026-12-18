@@ -75,6 +75,7 @@ module BCDice
           enable_critical: enable_critical,
           critical_number: critical_number,
           target: target,
+          target_specified: !m[3].nil?,
           damage: damage,
         }
       end
@@ -130,7 +131,10 @@ module BCDice
           result += translate("Alsetto.triumph", critical_count: total_critical_count)
         end
 
-        return result
+        Result.new(result).tap do |r|
+          r.condition = total_success_count > 0 if parsed[:target_specified]
+          r.critical = total_critical_count > 0
+        end
       end
     end
   end
