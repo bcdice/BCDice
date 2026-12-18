@@ -81,7 +81,9 @@ module BCDice
           output += ",セット#{set}" if set > 0
         end
 
-        return output
+        Result.new(output).tap do |r|
+          r.condition = suc > 1
+        end
       end
 
       def roll_barna_kronika(dice_n, criticalCallDice)
