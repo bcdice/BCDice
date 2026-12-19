@@ -65,10 +65,11 @@ module BCDice
         parser = Command::Parser.new("2D6", round_type: round_type)
                                 .enable_critical
                                 .enable_fumble
+                                .enable_question_target
                                 .restrict_cmp_op_to(nil, :>=)
         cmd = parser.parse(command)
         return nil unless cmd
-        return nil if cmd.modify_number.zero? && cmd.critical.nil? && cmd.fumble.nil? && cmd.target_number.nil? && legacy.nil?
+        return nil if cmd.modify_number.zero? && cmd.critical.nil? && cmd.fumble.nil? && cmd.target_number.nil? && legacy.nil? && !cmd.question_target?
 
         critical_value ||= cmd.critical || 12
         fumble_value ||= cmd.fumble || 2
@@ -82,7 +83,7 @@ module BCDice
             Result.critical("クリティカル（自動成功）")
           elsif dice_total <= fumble_value
             Result.fumble("ファンブル（自動失敗）")
-          elsif cmd.target_number.nil?
+          elsif cmd.target_number.nil? || cmd.question_target?
             Result.new
           elsif total >= cmd.target_number
             Result.success("成功")
@@ -91,7 +92,7 @@ module BCDice
           end
 
         result.text = [
-          "(#{command})",
+          "(#{legacy ? legacy[0] : command})",
           "#{dice_total}[#{dice_list.join(',')}]#{Format.modifier(cmd.modify_number)}",
           total,
           result.text,
