@@ -88,7 +88,7 @@ module BCDice
           elsif dice_value >= critical
             Result.critical(translate("MonotoneMuseum.automatic_success"))
           elsif target == 0
-            Result.success(nil)
+            Result.new
           elsif total >= target
             Result.success(translate("success"))
           else
