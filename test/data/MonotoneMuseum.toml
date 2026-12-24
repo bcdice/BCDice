@@ -142,7 +142,6 @@ rands = [
 game_system = "MonotoneMuseum"
 input = "2D6>=?"
 output = "(2D6>=?) ＞ 7[2,5] ＞ 7"
-success = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 2 },
@@ -152,7 +151,6 @@ rands = [
 game_system = "MonotoneMuseum"
 input = "2D6+1>=0"
 output = "(2D6+1>=0) ＞ 5[1,4]+1 ＞ 6"
-success = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 1 },
@@ -184,7 +182,6 @@ rands = [
 game_system = "MonotoneMuseum"
 input = "2D6+1>=?[11,3]"
 output = "(2D6+1>=?[11,3]) ＞ 6[2,4]+1 ＞ 7"
-success = true
 rands = [
   { sides = 6, value = 2 },
   { sides = 6, value = 4 },
