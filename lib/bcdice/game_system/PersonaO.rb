@@ -3,7 +3,7 @@
 module BCDice
   module GameSystem
     class PersonaO < Base
-      # ゲームシステムのの識別子
+      # ゲームシステムの識別子
       ID = 'PersonaO'
 
       # ゲームシステム名
