@@ -136,11 +136,7 @@ module BCDice
       end
 
       def select_uniqs(array)
-        # TODO: Ruby 2.7以降のみサポートするようになった場合に Enumerable#tally で書く
-        array.group_by(&:itself)
-             .to_a
-             .select { |_, arr| arr.size == 1 }
-             .map { |key, _| key }
+        array.tally.select { |_, count| count == 1 }.keys
       end
 
       # シンフォニー
