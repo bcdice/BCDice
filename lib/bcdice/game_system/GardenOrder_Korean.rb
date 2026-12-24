@@ -5,7 +5,7 @@ require 'bcdice/game_system/GardenOrder'
 module BCDice
   module GameSystem
     class GardenOrder_Korean < GardenOrder
-      # ゲームシステムのの識別子
+      # ゲームシステムの識別子
       ID = 'GardenOrder:Korean'
 
       # ゲームシステム名

@@ -5,7 +5,7 @@ require 'bcdice/game_system/GardenOrder'
 module BCDice
   module GameSystem
     class GardenOrderReEdit < GardenOrder
-      # ゲームシステムのの識別子
+      # ゲームシステムの識別子
       ID = 'GardenOrderReEdit'
 
       # ゲームシステム名

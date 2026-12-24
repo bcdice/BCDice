@@ -3,7 +3,7 @@
 module BCDice
   module GameSystem
     class GardenOrder < Base
-      # ゲームシステムのの識別子
+      # ゲームシステムの識別子
       ID = 'GardenOrder'
 
       # ゲームシステム名
