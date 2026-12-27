@@ -822,6 +822,7 @@ rands = [
 game_system = "KillDeathBusiness:Korean"
 input = "JD5"
 output = "판정【난이도5、보정0、펌블치2】 ＞ 주사위 눈(3,1) ＞ 달성치4、난이도미만이므로 판정 실패!"
+failure = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 1 },
@@ -831,6 +832,7 @@ rands = [
 game_system = "KillDeathBusiness:Korean"
 input = "JD5"
 output = "판정【난이도5、보정0、펌블치2】 ＞ 주사위 눈(4,1) ＞ 달성치5、난이도이상이므로 판정 성공!"
+success = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 1 },
@@ -840,6 +842,7 @@ rands = [
 game_system = "KillDeathBusiness:Korean"
 input = "JD6+1"
 output = "판정【난이도6、보정1、펌블치2】 ＞ 주사위 눈(3,1) ＞ 달성치5、난이도미만이므로 판정 실패!"
+failure = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 1 },
@@ -849,6 +852,7 @@ rands = [
 game_system = "KillDeathBusiness:Korean"
 input = "JD6+1"
 output = "판정【난이도6、보정1、펌블치2】 ＞ 주사위 눈(4,1) ＞ 달성치6、난이도이상이므로 판정 성공!"
+success = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 1 },
@@ -858,6 +862,7 @@ rands = [
 game_system = "KillDeathBusiness:Korean"
 input = "JD6-1"
 output = "판정【난이도6、보정-1、펌블치2】 ＞ 주사위 눈(5,1) ＞ 달성치5、난이도미만이므로 판정 실패!"
+failure = true
 rands = [
   { sides = 6, value = 5 },
   { sides = 6, value = 1 },
@@ -867,6 +872,7 @@ rands = [
 game_system = "KillDeathBusiness:Korean"
 input = "JD6-1"
 output = "판정【난이도6、보정-1、펌블치2】 ＞ 주사위 눈(6,1) ＞ 달성치6、난이도이상이므로 판정 성공!"
+success = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 1 },
@@ -876,6 +882,7 @@ rands = [
 game_system = "KillDeathBusiness:Korean"
 input = "JD5,4"
 output = "판정【난이도5、보정0、펌블치4】 ＞ 주사위 눈(4,1) ＞ 달성치5、난이도이상이므로 판정 성공!"
+success = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 1 },
@@ -885,6 +892,8 @@ rands = [
 game_system = "KillDeathBusiness:Korean"
 input = "JD6,5"
 output = "판정【난이도6、보정0、펌블치5】 ＞ 주사위 눈(4,1) ＞ 주사위 눈이\t  펌블율 이하이므로 펌블!(판정 실패.【시청률】이 20%감소)"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 1 },
@@ -894,6 +903,8 @@ rands = [
 game_system = "KillDeathBusiness:Korean"
 input = "JD5,5"
 output = "판정【난이도5、보정0、펌블치5】 ＞ 주사위 눈(4,1) ＞ 주사위 눈이\t  펌블율 이하이므로 펌블!(판정 실패.【시청률】이 20%감소)"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 1 },
@@ -903,6 +914,8 @@ rands = [
 game_system = "KillDeathBusiness:Korean"
 input = "JD6,5"
 output = "판정【난이도6、보정0、펌블치5】 ＞ 주사위 눈(4,1) ＞ 주사위 눈이\t  펌블율 이하이므로 펌블!(판정 실패.【시청률】이 20%감소)"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 1 },
@@ -912,6 +925,7 @@ rands = [
 game_system = "KillDeathBusiness:Korean"
 input = "JD5-1,4"
 output = "판정【난이도5、보정-1、펌블치4】 ＞ 주사위 눈(4,1) ＞ 달성치4、난이도미만이므로 판정 실패!"
+failure = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 1 },
@@ -921,6 +935,8 @@ rands = [
 game_system = "KillDeathBusiness:Korean"
 input = "JD5-1,5"
 output = "판정【난이도5、보정-1、펌블치5】 ＞ 주사위 눈(4,1) ＞ 주사위 눈이\t  펌블율 이하이므로 펌블!(판정 실패.【시청률】이 20%감소)"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 4 },
   { sides = 6, value = 1 },
@@ -930,6 +946,7 @@ rands = [
 game_system = "KillDeathBusiness:Korean"
 input = "JD5+1,3"
 output = "판정【난이도5、보정1、펌블치3】 ＞ 주사위 눈(3,1) ＞ 달성치5、난이도이상이므로 판정 성공!"
+success = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 1 },
@@ -939,6 +956,8 @@ rands = [
 game_system = "KillDeathBusiness:Korean"
 input = "JD5+1,4"
 output = "판정【난이도5、보정1、펌블치4】 ＞ 주사위 눈(3,1) ＞ 주사위 눈이\t  펌블율 이하이므로 펌블!(판정 실패.【시청률】이 20%감소)"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 1 },
@@ -948,6 +967,8 @@ rands = [
 game_system = "KillDeathBusiness:Korean"
 input = "JD12,4"
 output = "판정【난이도12、보정0、펌블치4】 ＞ 주사위 눈(3,1) ＞ 주사위 눈이\t  펌블율 이하이므로 펌블!(판정 실패.【시청률】이 20%감소)"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 3 },
   { sides = 6, value = 1 },
@@ -957,6 +978,8 @@ rands = [
 game_system = "KillDeathBusiness:Korean"
 input = "JD12,4"
 output = "판정【난이도12、보정0、펌블치4】 ＞ 주사위 눈(6,6) ＞ 주사위 눈이 12이므로 스페셜!(판정 성공.【시청률】이 10%증가)"
+success = true
+critical = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 6 },
@@ -966,6 +989,7 @@ rands = [
 game_system = "KillDeathBusiness:Korean"
 input = "JD13,2"
 output = "판정【JD13,2】 ＞ 난이도가 12이상은 스페셜만 성공.\n【난이도12、보정0、펌블치2】 ＞ 주사위 눈(6,1) ＞ 달성치7、난이도미만이므로 판정 실패!"
+failure = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 1 },
@@ -975,6 +999,7 @@ rands = [
 game_system = "KillDeathBusiness:Korean"
 input = "JD4,2"
 output = "판정【JD4,2】 ＞ 난이도의 최저치는 5.\n【난이도5、보정0、펌블치2】 ＞ 주사위 눈(6,1) ＞ 달성치7、난이도이상이므로 판정 성공!"
+success = true
 rands = [
   { sides = 6, value = 6 },
   { sides = 6, value = 1 },
@@ -984,6 +1009,8 @@ rands = [
 game_system = "KillDeathBusiness:Korean"
 input = "JD12,12"
 output = "판정【JD12,12】 ＞ 스페셜을 내면 반드시 성공이므로, 펌블치은 11으로 한다.\n【난이도12、보정0、펌블치11】 ＞ 주사위 눈(7,1) ＞ 주사위 눈이\t  펌블율 이하이므로 펌블!(판정 실패.【시청률】이 20%감소)"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 7 },
   { sides = 6, value = 1 },
@@ -993,6 +1020,8 @@ rands = [
 game_system = "KillDeathBusiness:Korean"
 input = "JD13,13"
 output = "판정【JD13,13】 ＞ 난이도가 12이상은 스페셜만 성공.\n【JD13,13】 ＞ 스페셜을 내면 반드시 성공이므로, 펌블치은 11으로 한다.\n【난이도12、보정0、펌블치11】 ＞ 주사위 눈(7,1) ＞ 주사위 눈이\t  펌블율 이하이므로 펌블!(판정 실패.【시청률】이 20%감소)"
+failure = true
+fumble = true
 rands = [
   { sides = 6, value = 7 },
   { sides = 6, value = 1 },
