@@ -1102,6 +1102,17 @@ rands = [
 
 [[ test ]]
 game_system = "KillDeathBusiness"
+input = "JD5"
+output = "判定【難易度5、補正0、ファンブル率2】 ＞ 出目(1,1) ＞ 出目が2なのでファンブル！(判定失敗。【視聴率】が20％減少)"
+fumble = true
+failure = true
+rands = [
+  { sides = 6, value = 1 },
+  { sides = 6, value = 1 },
+]
+
+[[ test ]]
+game_system = "KillDeathBusiness"
 input = "ERT"
 output = "蘇生副作用表(11) ＞ おいしそうな匂いがするようになった"
 rands = [
