@@ -117,6 +117,7 @@ module BCDice
         number = dice_list.sum()
         diceText = dice_list.join(",")
 
+        r = Result.new
         result += [
           translate("KillDeathBusiness.JD.options", target: target, modifier: modify, fumble: fumble),
           " ＞ ",
@@ -126,20 +127,29 @@ module BCDice
 
         if number == 2
           result += translate("KillDeathBusiness.JD.fumble")
+          r.fumble = true
+          r.failure = true
         elsif number == 12
           result += translate("KillDeathBusiness.JD.special")
+          r.critical = true
+          r.success = true
         elsif number <= fumble
           result += translate("KillDeathBusiness.JD.less_than_fumble_target")
+          r.fumble = true
+          r.failure = true
         else
           number += modify
           if number < target
             result += translate("KillDeathBusiness.JD.failure", value: number)
+            r.failure = true
           else
             result += translate("KillDeathBusiness.JD.success", value: number)
+            r.success = true
           end
         end
 
-        return translate("KillDeathBusiness.JD.name") + result
+        r.text = translate("KillDeathBusiness.JD.name") + result
+        r
       end
 
       def judge_expr(target, modifier, fumble)
